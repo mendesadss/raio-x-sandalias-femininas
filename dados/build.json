@@ -1,0 +1,210 @@
+{
+  "marca": {
+    "nome": "Arcelle",
+    "pais": "US",
+    "moeda": "USD",
+    "idioma": "en",
+    "paleta": {
+      "bg": "#FBF6F1",
+      "bg2": "#F3E7DC",
+      "primary": "#C2694F",
+      "accent": "#E8927C",
+      "ink": "#3A2E28",
+      "good": "#6B8E5A",
+      "line": "#E4D5C7"
+    },
+    "fontes": {
+      "titulo": { "nome": "Cormorant Garamond", "handle": "cormorant_n5" },
+      "corpo": { "nome": "Inter", "handle": "inter_n4" }
+    },
+    "logo": null,
+    "announcement": "Free US Shipping Over $40 · 30-Day Comfort Guarantee"
+  },
+
+  "colecoes": [
+    {
+      "handle": "comfort-sandals",
+      "titulo": "Comfort Sandals",
+      "descricao_html": "<p>The core of Arcelle: sandals built around real arch support and a wide, unpinched toe box — styled so nobody can tell they're doing your feet a favor.</p>"
+    },
+    {
+      "handle": "wedges-mules",
+      "titulo": "Wedges & Mules",
+      "descricao_html": "<p>Same comfort-first build, dressed up for the days you want a little lift or a slip-on you can step into without looking down.</p>"
+    }
+  ],
+
+  "produtos": [
+    {
+      "handle": "arch-ease-thong-sandal",
+      "titulo": "Arch Ease Thong Sandal",
+      "tipo": "Sandals",
+      "tags": ["Arch Support", "Everyday"],
+      "colecao": "comfort-sandals",
+      "preco": "39.90",
+      "de": "68.00",
+      "sku": "AR-01",
+      "status": "active",
+      "descricao_html": "<p>A simple thong sandal with one job: get you through a full day on your feet without the ache. The footbed is built to cradle the natural arches of your foot instead of flattening them out, and the toe post sits soft against the skin instead of digging in.</p><ul><li>Contoured footbed with built-in arch support</li><li>Soft, cushioned toe post — no pinching between the toes</li><li>Lightweight, flexible outsole with non-slip tread</li><li>Wipes clean, holds up to everyday wear</li></ul><p>Looks like a regular strappy sandal. Feels like the ones your podiatrist would actually approve of, if you asked.</p>",
+      "seo_titulo": "Arch Ease Thong Sandal – Women's Arch Support Sandals | Arcelle",
+      "seo_descricao": "Everyday thong sandal with real arch support and a soft, no-pinch toe post. Comfort that doesn't look orthopedic. Free US shipping over $40.",
+      "pdp": {
+        "eyebrow": "Everyday Arch Support",
+        "lede": "The sandal you reach for on the days your feet do the most walking, soft strap, real arch support, nothing about it looks orthopedic.",
+        "proof": "\"Sufficient support for comfortable wear\" — the exact line shoppers reach for when an arch-support sandal actually works (PowerStep ArchWear Orthotic Sandals review, Amazon).",
+        "season": "Summer Comfort Sale, ends when the season does"
+      },
+      "imagens": []
+    },
+    {
+      "handle": "cushion-strap-slide",
+      "titulo": "Cushion Strap Slide",
+      "tipo": "Sandals",
+      "tags": ["Slide", "Cushioned"],
+      "colecao": "comfort-sandals",
+      "preco": "36.90",
+      "de": "62.00",
+      "sku": "AR-02",
+      "status": "active",
+      "descricao_html": "<p>The slip-on you keep by the door. One wide strap over a thick, cushioned footbed, so you can go from the driveway to the grocery store without ever bending down to buckle anything.</p><ul><li>Single wide strap, easy on and off</li><li>Thick cushioned footbed to soften every step on hard floors</li><li>Textured, non-slip outsole</li><li>True-to-size fit</li></ul><p>Not a shower slide. Not a house shoe. The one pair that quietly does both jobs well.</p>",
+      "seo_titulo": "Cushion Strap Slide – Women's Cushioned Slide Sandals | Arcelle",
+      "seo_descricao": "One-strap slide sandal with a thick cushioned footbed and non-slip sole. Easy on, easy off, comfortable all day. Free US shipping over $40.",
+      "pdp": {
+        "eyebrow": "Grab-and-Go Comfort",
+        "lede": "The pair by the door you never have to think about, slip it on and your feet stop being part of the decision.",
+        "proof": "",
+        "season": "Summer Comfort Sale, ends when the season does"
+      },
+      "imagens": []
+    },
+    {
+      "handle": "wide-fit-ankle-wrap-sandal",
+      "titulo": "Wide Fit Ankle Wrap Sandal",
+      "tipo": "Sandals",
+      "tags": ["Wide Fit", "Adjustable"],
+      "colecao": "comfort-sandals",
+      "preco": "42.90",
+      "de": "72.00",
+      "sku": "AR-03",
+      "status": "active",
+      "descricao_html": "<p>Built for feet that have never quite fit the standard sandal: a wide toe box that doesn't squeeze, plus an adjustable ankle wrap so you can loosen it past a bunion or a wider instep instead of fighting a fixed strap all day.</p><ul><li>Wide, rounded toe box, room for the toes to sit flat</li><li>Adjustable ankle wrap strap, dial in your own fit</li><li>Cushioned insole with light arch support</li><li>Soft strap lining, no rubbing on the top of the foot</li></ul><p>We sized this one generously on purpose. If you've ever sized up just to survive a strap, this is the sandal that doesn't ask you to.</p>",
+      "seo_titulo": "Wide Fit Ankle Wrap Sandal – Adjustable Comfort Sandal | Arcelle",
+      "seo_descricao": "Wide toe box sandal with an adjustable ankle wrap and cushioned insole. Room to breathe, support where it counts. Free US shipping over $40.",
+      "pdp": {
+        "eyebrow": "For Wider, Wider-Than-Average Feet",
+        "lede": "Adjustable enough to loosen past a bunion or a wide instep, so the strap fits your foot instead of the other way around.",
+        "proof": "",
+        "season": "Summer Comfort Sale, ends when the season does"
+      },
+      "imagens": []
+    },
+    {
+      "handle": "cork-wedge-sandal",
+      "titulo": "Cork Wedge Sandal",
+      "tipo": "Sandals",
+      "tags": ["Wedge", "Occasion"],
+      "colecao": "wedges-mules",
+      "preco": "44.90",
+      "de": "76.00",
+      "sku": "AR-04",
+      "status": "active",
+      "descricao_html": "<p>Height without the trade-off. The cork wedge molds to your foot over time instead of staying stiff, and it absorbs impact the way a flat sandal never can, so you get the lift of a heel with the forgiveness of a flat.</p><ul><li>Cork wedge sole, shock-absorbing, shapes to your foot with wear</li><li>Adjustable buckle strap across the ankle</li><li>Padded footbed under the ball of the foot</li><li>Stable, wider wedge base, easier to walk in than a heel</li></ul><p>The sandal you can actually wear from lunch to standing through dinner.</p>",
+      "seo_titulo": "Cork Wedge Sandal – Women's Comfortable Wedge Sandals | Arcelle",
+      "seo_descricao": "Cork wedge sandal with a padded footbed and adjustable strap. Comfortable enough to wear all day, dressy enough for going out. Free US shipping over $40.",
+      "pdp": {
+        "eyebrow": "Dressed-Up, Still Comfortable",
+        "lede": "Enough lift to feel dressed up, enough cushion that your feet don't file a complaint by 6pm.",
+        "proof": "\"Comfortable to walk in despite the high heel because of the wedge design\" — Amazon Essentials Wedge Sandals review, 4.1 stars.",
+        "season": "New Season Introductory Price"
+      },
+      "imagens": []
+    },
+    {
+      "handle": "woven-slip-on-mule",
+      "titulo": "Woven Slip-On Mule",
+      "tipo": "Mules",
+      "tags": ["Mule", "Slip-On"],
+      "colecao": "wedges-mules",
+      "preco": "38.90",
+      "de": "65.00",
+      "sku": "AR-05",
+      "status": "active",
+      "descricao_html": "<p>A backless mule with a woven upper, cushioned footbed, and a low block heel that keeps it stable enough for a full day of errands, not just a photo.</p><ul><li>Woven upper, breathable, flexes with your foot</li><li>Cushioned insole under the ball of the foot</li><li>Low, stable block heel, easy to walk in</li><li>Snug enough at the heel to stay on without a strap</li></ul><p>Step in, go. No buckle, no strap, no bending down.</p>",
+      "seo_titulo": "Woven Slip-On Mule – Women's Comfortable Mule Sandals | Arcelle",
+      "seo_descricao": "Woven slip-on mule with a cushioned footbed and stable low heel. No strap, no buckle, just step in and go. Free US shipping over $40.",
+      "pdp": {
+        "eyebrow": "No Strap, No Buckle",
+        "lede": "The pair you can step into on your way out the door and still look like you planned the outfit.",
+        "proof": "",
+        "season": "New Season Introductory Price"
+      },
+      "imagens": []
+    }
+  ],
+
+  "_nota_pdp_proof": "3 dos 5 produtos ficaram com pdp.proof vazio (\"\") de proposito: a Voz do Mercado coletada nesta pesquisa trouxe citacoes reais aplicaveis ao produto 1 (arch support) e ao produto 4 (cork wedge), mas nao trouxe citacao literal especifica sobre slide, sandalia de tira ajustavel larga ou mule vazada. Preencher esses 3 com uma passada por /copywriting ou nova pesquisa de review antes do lancamento, em vez de inventar aspas.",
+
+  "addons": [
+    {
+      "handle": "extra-cushion-insoles",
+      "titulo": "Extra Cushion Insole Pair",
+      "preco": "12.90",
+      "de": "19.90",
+      "sku": "AR-INS"
+    },
+    {
+      "handle": "sole-protector-kit",
+      "titulo": "Sole Protector Kit (Adhesive Traction Pads)",
+      "preco": "9.90",
+      "de": "14.90",
+      "sku": "AR-PRO"
+    },
+    {
+      "handle": "suede-fabric-protector-spray",
+      "titulo": "Suede & Fabric Protector Spray",
+      "preco": "14.90",
+      "de": "19.90",
+      "sku": "AR-SPR"
+    }
+  ],
+
+  "bump_pdp": { "handle": "extra-cushion-insoles" },
+
+  "paginas": [
+    {
+      "handle": "contact",
+      "titulo": "Contact Us",
+      "corpo_html": "<p>We're here to help with sizing, orders, or anything else about your Arcelle sandals.</p><p><strong>Email:</strong> support@arcelleshoes.com<br><strong>Hours:</strong> Monday–Friday, 9am–5pm EST<br><strong>Response time:</strong> within 24 hours on business days</p><p>For order status or returns, please include your order number so we can help faster.</p>"
+    },
+    {
+      "handle": "shipping-policy",
+      "titulo": "Shipping Policy",
+      "corpo_html": "<p>Arcelle ships to addresses across the United States.</p><ul><li><strong>Processing time:</strong> 1–3 business days before your order ships</li><li><strong>Delivery time:</strong> 10–20 business days from shipment, depending on your location</li><li><strong>Free shipping</strong> on all US orders over $40</li><li>You will receive a tracking number by email as soon as your order ships</li></ul><p>Delivery times are estimates and can vary due to carrier delays outside our control. If your order is taking longer than expected, reach out at support@arcelleshoes.com and we'll track it down for you.</p>"
+    },
+    {
+      "handle": "refund-policy",
+      "titulo": "Refund Policy",
+      "corpo_html": "<p>We want your Arcelle sandals to actually fit and feel good. If they don't, we back that with a 30-Day Comfort Guarantee.</p><ul><li>Returns accepted within 30 days of delivery</li><li>Items must be unworn, in original condition, with original packaging</li><li>Once your return is received and inspected, refunds are issued to your original payment method within 5–7 business days</li><li>Return shipping costs are the customer's responsibility unless the item arrived damaged or incorrect</li></ul><p>To start a return, email support@arcelleshoes.com with your order number and reason for return.</p>"
+    },
+    {
+      "handle": "privacy-policy",
+      "titulo": "Privacy Policy",
+      "corpo_html": "<p>Arcelle respects your privacy. This policy explains what information we collect and how we use it.</p><ul><li><strong>Information we collect:</strong> name, email, shipping address, and payment details necessary to process your order</li><li><strong>How we use it:</strong> to fulfill orders, provide customer support, and, if you opt in, send updates about products and promotions</li><li><strong>Sharing:</strong> we do not sell your personal information. We share only what's needed with payment processors and shipping carriers to complete your order</li><li><strong>Your rights:</strong> you can request access to, correction of, or deletion of your personal data at any time by emailing support@arcelleshoes.com</li></ul><p>This site uses cookies to keep your cart working and to understand how shoppers use the store.</p>"
+    },
+    {
+      "handle": "terms-of-service",
+      "titulo": "Terms of Service",
+      "corpo_html": "<p>By using arcelleshoes.com and placing an order, you agree to the following terms.</p><ul><li>All product descriptions and pricing are subject to change without notice</li><li>Orders are confirmed once payment is successfully processed</li><li>Prices are listed in USD and do not include applicable taxes unless stated at checkout</li><li>We reserve the right to refuse or cancel any order at our discretion, including in cases of suspected fraud</li><li>Arcelle is not liable for delays caused by shipping carriers or events outside our reasonable control</li></ul><p>Questions about these terms can be sent to support@arcelleshoes.com.</p>"
+    }
+  ],
+
+  "menu": [
+    { "tipo": "frontpage", "titulo": "Home" },
+    { "tipo": "collection", "titulo": "Comfort Sandals", "handle": "comfort-sandals" },
+    { "tipo": "collection", "titulo": "Wedges & Mules", "handle": "wedges-mules" }
+  ],
+
+  "tema": {
+    "settings": {}
+  }
+}

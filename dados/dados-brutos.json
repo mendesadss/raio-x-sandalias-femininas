@@ -1,0 +1,468 @@
+{
+  "meta": {
+    "nicho": "Sandálias femininas / calçado de conforto feminino (comparado contra Calçados em geral e Bijuteria feminina, para achar a melhor entrada de nível iniciante)",
+    "mercado_alvo_primario": "US",
+    "mercados_expansao": [
+      "GB",
+      "CA"
+    ],
+    "data_pesquisa": "2026-08-04",
+    "modo": "profundo",
+    "escopo": "nicho",
+    "direcao": "direcionada — perfil: operador iniciante no mercado global; objetivo: estrutura simplificada, competitiva e atraente, já começar a vender; critério extra: alta demanda + coisas validadas rodando anúncio + sofisticação de criativo/mercado bem abaixo",
+    "contexto_comparativo": "Pedido original comparava 3 territórios: Calçados (geral), Sandálias femininas, Bijuteria (anéis/brincos/colares). Calçados e Bijuteria já tinham pesquisas anteriores nesta pasta (Pesquisa Mentorados); Sandálias femininas era o único recorte nunca pesquisado, então esta pesquisa nova focou nele. A comparação final usa os 3 conjuntos de dados.",
+    "benchmark_irp_commerce": {
+      "mes_referencia": "junho/2026",
+      "setor_usado": "Fashion, Clothing & Accessories (não existe categoria separada de Footwear no IRP; calçado de moda entra aqui, não em Health, mesmo quando o ângulo do anúncio é dor)",
+      "conversao_pct": 1.7,
+      "ticket_medio_gbp": 85.58,
+      "cpa_pct_receita": 10.62,
+      "crescimento_yoy_pct": 6.52
+    },
+    "benchmark_cpm_cpc_meta_2026": {
+      "apparel_cpm_usd": 9.23,
+      "apparel_cpc_usd": 0.45,
+      "ecommerce_geral_cpm_usd": 10.42,
+      "ecommerce_geral_cpc_usd": 0.67,
+      "media_todas_industrias_cpm_usd": 14.19,
+      "media_todas_industrias_cpc_usd": 0.78
+    }
+  },
+  "momentum": {
+    "demanda_trends": {
+      "fonte": "Google Trends via trends-playwright.js, geo US, janela 5 anos",
+      "termos": [
+        {
+          "termo": "women's sandals",
+          "direcao": "crescente (mas ver ressalva)",
+          "razao_90d": 18.93,
+          "pico_data": "2026-04-12",
+          "pico_valor": 100,
+          "ressalva": "a razão alta é majoritariamente efeito de SAZONALIDADE — primeiros 90 dias da janela de 5 anos caem no inverno (interesse baixíssimo por sandália), últimos 90 dias pegam a pré-temporada de verão (pico). Não é prova de tendência estrutural ano-a-ano crescente, é o padrão sazonal normal do produto se repetindo, com pico consistente em abril (~30-60 dias antes do verão do hemisfério norte)."
+        },
+        {
+          "termo": "orthopedic sandals",
+          "direcao": "crescente mas volume absoluto muito baixo",
+          "razao_90d": 1.54,
+          "pico_valor": 2,
+          "ressalva": "no mesmo eixo 0-100 do termo genérico, o pico deste termo específico é só 2 — é ruído comparado ao termo amplo, não um sub-nicho com demanda de busca própria relevante"
+        },
+        {
+          "termo": "arch support sandals",
+          "direcao": "crescente mas volume absoluto muito baixo",
+          "razao_90d": 2.38,
+          "pico_valor": 3
+        }
+      ],
+      "leitura": "A demanda por sandália feminina é ALTA e SAZONAL (não é modinha passageira — se repete todo ano, pico em abril/maio, antes do verão). Termos de nicho específico (ortopédico, suporte de arco) têm volume de busca residual — as pessoas não procuram 'sandália ortopédica' no Google, procuram 'sandália' e decidem pela dor/conforto quando já estão comprando. Isso é um dado importante pra copy: o ângulo de dor/conforto entra na comunicação do anúncio e da PDP, não na palavra-chave de topo de funil."
+    },
+    "saturacao_midia": {
+      "sinal_principal": "Das 7 lojas coletadas em profundidade, 4 têm MENOS DE 3 MESES de operação real (Grace & Ease: 14 dias: Elunvo: 5 semanas; Coastavelle: 10 semanas; Bijone: 11 semanas). Isso é sinal forte de mercado sendo testado ativamente AGORA por múltiplos operadores pequenos, não um nicho maduro dominado por poucos players grandes.",
+      "domínios_aged_generalizado": "PADRÃO REPETIDO em 4 das 7 lojas: domínio 'aged' comprado (velho, indexado há anos) sobre o qual uma loja NOVA foi montada em semanas — Bijone (domínio de 2007, parked 2021-22, loja desde mai/2026), Elunvo (domínio de 2024, loja desde jun/2026), Grace & Ease (domínio de 2017, era blog de câncer→spam de cassino, loja desde jul/2026), Dritnow (múltiplos aliases WILDVOY/ECOSUSIINC, pixel já vendeu ferramenta/jardinagem/EDC antes de virar sandália). Isso é uma tática de baixo custo pra ganhar confiança de algoritmo — replicável, mas também mostra que NENHUMA dessas operações tem histórico de marca real, é tudo fachada recente.",
+      "leitura": "Nicho ESCALANDO: muitos anunciantes pequenos entrando agora, nenhum consolidado/dominante nos dados coletados, criativo simples ainda funcionando (não precisou virar corrida de produção cara)."
+    },
+    "voz_do_mercado_cruzamento": "Reddit/Amazon/Zappos confirmam demanda real e recorrente por: suporte de arco genuíno (sem ser rígido/desconfortável), toe box largo, ajuste correto (queixa nº1 é tamanho/largura errados), durabilidade da sola. O ângulo 'esconder o problema (bunion/fascite) numa sandália bonita, não clinicamente feia' aparece validado tanto na voz do consumidor quanto no produto de maior ticket da pesquisa (Calla).",
+    "ciclo_de_vida_selo": "ESCALANDO",
+    "leitura_para_mentorado": "Demanda alta e sazonalmente confiável (se repete todo ano) + saturação ainda baixa/madura (muitos players pequenos e recentes, nenhum gigante consolidado nos dados) + sofisticação de criativo baixíssima (título padronizado + imagem de fornecedor, sem produção cara) = janela boa para entrar AGORA, mas o timing de lançamento importa: preparar a loja com 60 dias de antecedência do pico de abril para não perder a temporada."
+  },
+  "mercados": {
+    "metodo": "Duas medições por país na Ad Library (mcp oficial): termo amplo 'women's sandals' (ou tradução nativa) vs termo de ângulo 'orthopedic sandals' (ou tradução nativa), ad_active_status=ACTIVE",
+    "ressalva_metodologica": "O termo amplo em inglês está contaminado por ruído (romances, SHEIN) em todo país — mas a contagem é usada só como proxy relativo de tamanho de mercado entre países, não como número absoluto de lojas de sandália.",
+    "paises": [
+      {
+        "pais": "US",
+        "idioma": "inglês",
+        "amplo": 67168,
+        "angulo": 4341,
+        "razao_pct": 6.5,
+        "leitura": "maior mercado absoluto de longe, razão de ângulo saudável — alvo primário"
+      },
+      {
+        "pais": "GB",
+        "idioma": "inglês",
+        "amplo": 26079,
+        "angulo": 828,
+        "razao_pct": 3.2,
+        "leitura": "segundo maior mercado, mesmo idioma do US — expansão natural e barata"
+      },
+      {
+        "pais": "CA",
+        "idioma": "inglês",
+        "amplo": 22708,
+        "angulo": 650,
+        "razao_pct": 2.9,
+        "leitura": "volume similar ao GB, mesmo idioma — expansão natural"
+      },
+      {
+        "pais": "AU",
+        "idioma": "inglês",
+        "amplo": 21965,
+        "angulo": 343,
+        "razao_pct": 1.6,
+        "leitura": "volume similar a CA mas razão de ângulo mais baixa — terceira opção de expansão em inglês"
+      },
+      {
+        "pais": "DE",
+        "idioma": "alemão (nativo: 'sandalen damen' / 'orthopädische sandalen damen')",
+        "amplo": 375,
+        "angulo": 8,
+        "razao_pct": 2.1,
+        "leitura": "volume MUITO menor que os países anglófonos — mercado pouco testado nesse ângulo via Meta, não recomendado como entrada"
+      },
+      {
+        "pais": "MX",
+        "idioma": "espanhol (nativo: 'sandalias mujer' / 'sandalias ortopedicas mujer')",
+        "amplo": 1233,
+        "angulo": 12,
+        "razao_pct": 1.0,
+        "leitura": "volume pequeno, não recomendado como primeira entrada"
+      }
+    ],
+    "decisao": "US é o mercado primário (maior volume absoluto + razão de ângulo saudável + toda a coleta de concorrentes qualificados já opera em USD/US). Sequência de expansão recomendada: US → GB → CA → AU, todos em inglês (custo de tradução zero, mesma copy funciona com ajuste de moeda/frete). DE e MX ficam de fora da primeira fase — volume via Meta ainda não sustenta prioridade.",
+    "moeda_recomendada": "USD",
+    "idioma_recomendado": "inglês"
+  },
+  "lojas": [
+    {
+      "brand": "Dritnow",
+      "dominio": "dritnow.com",
+      "page_id": "101273125559540",
+      "plataforma": "Shopline (não Shopify)",
+      "ativos": 42,
+      "historico": 208,
+      "sobrevivencia_pct": 20.0,
+      "porte": "enxuta",
+      "idade_operacao": "sitemap de produtos com lastmod concentrado em 2026 (catálogo girando); domínio no Wayback desde 2022-08-25, mas é reaproveitamento — pixel/página já vendeu ferramenta de cerca, canivete EDC, jardinagem antes de virar sandália. Aliases anteriores: WILDVOY, ECOSUSIINC.",
+      "champion": "Vintage Triple Strap Mary Jane Flats (atual); vencedor evergreen real por longevidade é 'Women's Breathable Cutout Comfort Mules' (28 dias ativo)",
+      "catalogo_ads": "sandálias, Mary Jane flats, mules vazados, sapatilha balé com laço — família 'conforto + estética vintage/retro'",
+      "ticket": "mono-preço ~$29.99 (compare-at $55.99-59, 46-49% off)",
+      "formato": "imagem de produto real (modelo em cenário lifestyle), sem produção pesada",
+      "sofisticacao": "baixa (título padronizado + foto simples de fornecedor)",
+      "ritmo_criativo": {
+        "ads_por_dia": 1.5,
+        "titulos_unicos_ativos": 7,
+        "fator_duplicacao": 6.0
+      },
+      "trafego": {
+        "visitas_mes": "12K",
+        "fonte": "medido (SimilarWeb)",
+        "bounce_pct": 92.59,
+        "paises": "100% US",
+        "leitura": "bounce extremamente alto — tráfego frio de clique de anúncio isolado, quase ninguém navega pra 2ª página"
+      },
+      "google_ads": "não anuncia (0 confirmado)",
+      "prova_social": "ZERO reviews reais nos produtos-âncora (JSON-LD 0/0). Reputação externa: Trustpilot 27 reviews majoritariamente negativas (pedido não entregue, reembolso parcial), ScamDoc trust score 1%, Scam Detector classifica como suspeito.",
+      "angulo_dominante": "conforto/suporte de arco (fascite plantar) + estética vintage/retro (Mary Jane, mules bordados)",
+      "modelo": "DROPSHIP PURO",
+      "veredito": "MODELAR — com ressalva forte: copiar o ÂNGULO de comunicação e o catálogo mono-preço, NUNCA a operação/reputação de atendimento (reembolso negado, identidade trocada várias vezes)",
+      "nivel_execucao": "INICIANTE",
+      "scorecard": {
+        "sourcing_simples": 2,
+        "ticket_sem_escada": 1,
+        "criativo_simples": 2,
+        "mecanismo_urgencia": 2,
+        "investimento_baixo": 2,
+        "sem_dependencia_marca": 2,
+        "total": 11
+      },
+      "defensabilidade": "ARBITRAGEM (100% tráfego pago, zero social próprio, zero prova social real, sem catálogo com história)",
+      "momentum_loja": "operação segue ativa apesar da reputação ruim — testando novos criativos continuamente (lote novo lançado em 2026-08-03/04)",
+      "slug": "dritnow"
+    },
+    {
+      "brand": "Bijone",
+      "dominio": "bijone.com",
+      "page_id": "945096938682491",
+      "plataforma": "Shopify",
+      "ativos": 87,
+      "historico": 1097,
+      "sobrevivencia_pct": 7.9,
+      "porte": "média",
+      "idade_operacao": "domínio aged desde 2007 (parked/à venda em 2021-2022); loja Shopify real no ar desde 2026-05-16 (~11 semanas até a coleta)",
+      "champion_citado_no_briefing": "Black Cork Wedge Sandals — NÃO é vencedor comprovado, criado horas antes da coleta",
+      "champion_real_por_longevidade": "Non-Slip Sneakers (10 dias contínuo sem relançar, sinal mais forte de evergreen) + Soft Closed-Toe Sandals (9 dias) + Cute Bow Clogs (5 relançamentos em 10 dias)",
+      "catalogo_ads": "calçado feminino multi-tipo: sandália/slide/flip-flop (331 de 582 produtos), flat/loafer (178), salto (168), wedge (120), tênis (62), bota (12)",
+      "ticket": "$19.99–$125.99, mediana $42.99",
+      "formato": "imagem simples de fornecedor (51% dos arquivos com padrão Alibaba/1688 'O1CN...')",
+      "sofisticacao": "baixa (títulos '[Descritor] [Produto] [emoji]' uniformes, achado de arquivo 'FB_Ad_Copy_Title_for_Product_5' expõe pipeline automatizado de geração de anúncio em massa)",
+      "ritmo_criativo": {
+        "ads_por_dia_amostra": 5,
+        "titulos_unicos_amostra": 41,
+        "fator_duplicacao_amostra": 1.22,
+        "observacao": "upload em lote quase diário, lote do próprio dia da coleta teve 24 anúncios novos"
+      },
+      "trafego": {
+        "status": "SimilarWeb falhou tecnicamente 2x (erro de execução no script) — dado não obtido, tentativas: rodada em lote com as outras 6 lojas + retry isolado"
+      },
+      "google_ads": "não anuncia (0 confirmado)",
+      "prova_social": "praticamente zero — produto campeão tem 1.5★/2 reviews; sandália wedge cork tem 0 reviews. Links sociais no rodapé são o placeholder padrão @shopify, nunca configurados de verdade.",
+      "angulo_dominante": "majoritariamente ESTÉTICO/tendência (bow, chunky, cork) com uma fatia funcional (non-slip, closed-toe soft) — menos foco em dor pesada que Dritnow",
+      "modelo": "DROPSHIP PURO",
+      "veredito": "MODELAR — pontos fracos claramente exploráveis: prova social praticamente inexistente, sem garantia visível, frete de devolução pago pelo cliente. Fácil de superar com um mínimo de polimento.",
+      "nivel_execucao": "INICIANTE",
+      "scorecard": {
+        "sourcing_simples": 2,
+        "ticket_sem_escada": 2,
+        "criativo_simples": 2,
+        "mecanismo_urgencia": 1,
+        "investimento_baixo": 2,
+        "sem_dependencia_marca": 2,
+        "total": 11
+      },
+      "defensabilidade": "ARBITRAGEM (100% tráfego pago, zero social próprio real, catálogo despejado sem curadoria)",
+      "momentum_loja": "crescendo — produção de anúncio em ritmo alto e contínuo, sem sinal de desaceleração",
+      "slug": "bijone"
+    },
+    {
+      "brand": "Elunvo",
+      "dominio": "elunvo.com",
+      "page_id": "1157348687466974",
+      "plataforma": "Shopify",
+      "ativos": 35,
+      "historico": 668,
+      "sobrevivencia_pct": 5.2,
+      "porte": "enxuta",
+      "idade_operacao": "domínio aged desde 2024-09-26; loja/catálogo real no ar desde 2026-06-29 (~5 semanas até a coleta)",
+      "champion_citado_no_briefing": "A New Take On Summer Elegance — NÃO é vencedor comprovado, lançado no dia da coleta junto com leva de ~20 criativos novos",
+      "champion_real_por_longevidade": "🌿 From City Walks to Vacation Days (32 dias ativo, nasceu junto com a conta — vencedor evergreen mais provável)",
+      "catalogo_ads": "sandálias, flats, loafers, mules, saltos — 373 produtos, 15 com handle duplicado (-copy/-1/-2, sinal de reimportação por app de automação)",
+      "ticket": "$25.99–$111.99, mediana $44.99",
+      "formato": "fotos reais do fornecedor (padrão Alibaba Cloud OSS 'O1CN0...'), sem produção própria",
+      "sofisticacao": "baixa (mesmo padrão de imagem de fornecedor + desconto uniforme de 50% em todo o catálogo)",
+      "ritmo_criativo": {
+        "ads_por_dia": 1.09,
+        "titulos_unicos_ativos": 18,
+        "fator_duplicacao": 1.9
+      },
+      "trafego": {
+        "status": "SEM DADOS no SimilarWeb — abaixo do limiar de detecção, coerente com loja de 5 semanas"
+      },
+      "google_ads": "não anuncia (0 confirmado)",
+      "prova_social": "5.0★/8 reviews no produto campeão — amostra baixa demais e cravada em 5 estrelas, sinal de review importado/plantado, não orgânico",
+      "angulo_dominante": "predominantemente ESTÉTICO (elegância/estética de verão, 'Comfort That Looks Beautiful' como slogan fixo) — comfort aparece como coadjuvante, não como dor específica",
+      "modelo": "DROPSHIP PURO",
+      "veredito": "MODELAR — execução capenga e fácil de superar: placeholders não preenchidos (endereço de devolução '[INSERT RETURN ADDRESS]', campo empresa vazio), texto residual em alemão não traduzido, links sociais apontando pro Shopify de demonstração",
+      "nivel_execucao": "INICIANTE",
+      "scorecard": {
+        "sourcing_simples": 2,
+        "ticket_sem_escada": 2,
+        "criativo_simples": 2,
+        "mecanismo_urgencia": 1,
+        "investimento_baixo": 2,
+        "sem_dependencia_marca": 2,
+        "total": 11
+      },
+      "defensabilidade": "ARBITRAGEM (mesmo padrão dos outros — 100% pago, zero social real, catálogo despejado)",
+      "momentum_loja": "crescendo — refresh grande de ~20 criativos disparado no dia da coleta",
+      "slug": "elunvo"
+    },
+    {
+      "brand": "Grace & Ease",
+      "dominio": "graceease.com",
+      "page_id": "100380093026697",
+      "plataforma": "Shopify",
+      "ativos": 258,
+      "historico": 258,
+      "sobrevivencia_pct": 100.0,
+      "porte": "gigante (por volume de ativos, mas ressalva abaixo)",
+      "ressalva_porte": "os 258 ativos = 258 histórico NÃO é sinal de operação madura/vencedora — é sinal de operação com no MÁXIMO 14 dias de vida (produto mais antigo criado em 2026-07-21), sem tempo ainda de sofrer o primeiro ciclo natural de desativação de anúncio fraco. Domínio é 'aged' de propósito: era blog pessoal sobre câncer de mama (2017-2021), depois redirecionou pra sites chineses de spam/cassino (2024-2025), comprado e relançado como esta loja em jul/2026.",
+      "champion": "'No More Foot Pain!' (calçado) rodando lado a lado com 'Tank Top with Built-In Bra' (shapewear) — duas linhas de produto bem diferentes na mesma conta",
+      "catalogo_ads": "catálogo minúsculo: só 3 produtos (tank top, calçado 'shoes', e um clone do tank top criado no dia da coleta pra rodar pixel limpo)",
+      "ticket": "calçado $79.90 (sem desconto ancorado, preço único, mais alto que as outras 3 lojas dropship); tank top $24.99 (de $50, 50% off)",
+      "formato": "mix de foto de fornecedor (nome de produto 'cloud-walk' revela origem) + imagem lifestyle gerada por IA (Higgsfield, arquivos 'hf_...')",
+      "sofisticacao": "baixa-média (usa garantia de 90 dias e prova social — mas a prova social é suspeita, ver abaixo)",
+      "ritmo_criativo": {
+        "ads_por_dia_amostra": 28.6,
+        "titulos_unicos_amostra": 3,
+        "observacao": "burst extremo: 258 anúncios em no máximo 14 dias de operação — ritmo de teste muito mais agressivo que as outras 3 lojas"
+      },
+      "trafego": {
+        "visitas_mes": "20K",
+        "fonte": "medido mas parcial (SimilarWeb só devolveu visitas, resto dos campos vazio)"
+      },
+      "google_ads": "não anuncia (0 confirmado)",
+      "prova_social": "90 reviews / 4.61★ num produto de calçado criado há só 7 dias — MATEMATICAMENTE INCOMPATÍVEL com volume orgânico nesse prazo, quase certamente reviews importadas via Judge.me. Home ainda alega '10,000+ Happy Women' e logos 'Forbes/ELLE/NBC' não licenciados/confirmados.",
+      "angulo_dominante": "dor física direta ('No More Foot Pain', wide toe box, alívio após dias longos) — o ângulo de dor mais direto e simples da amostra inteira",
+      "modelo": "DROPSHIP PURO",
+      "veredito": "MODELAR com monitoramento — é teste ativo recém-lançado, ainda não passou pelo primeiro ciclo de churn de criativo; a tática (domínio aged + reviews importadas + garantia de 90 dias + burst de anúncio) é o que vale replicar, não a validação de longo prazo (que ainda não existe)",
+      "nivel_execucao": "INICIANTE",
+      "scorecard": {
+        "sourcing_simples": 2,
+        "ticket_sem_escada": 2,
+        "criativo_simples": 2,
+        "mecanismo_urgencia": 2,
+        "investimento_baixo": 1,
+        "sem_dependencia_marca": 2,
+        "total": 11
+      },
+      "defensabilidade": "ARBITRAGEM (catálogo de 3 produtos, prova social fraudada, zero social orgânico)",
+      "momentum_loja": "crescendo agressivamente — mas dado recente demais para prever se sustenta",
+      "slug": "graceease"
+    },
+    {
+      "brand": "Coastavelle",
+      "dominio": "coastavelle.com",
+      "page_id": "1315308691670234",
+      "plataforma": "Shopify",
+      "ativos": 119,
+      "historico": 494,
+      "sobrevivencia_pct": 24.1,
+      "porte": "média",
+      "contaminacao_amostra": true,
+      "pct_catalogo_sandalia": 3.8,
+      "idade_operacao": "~10 semanas (desde 2026-05-25)",
+      "champion": "'SKECHERS Summer Best Seller — Women's Summer Fisherman Sandals' — 100% da amostra recente de 50 anúncios, todos criados no dia da coleta num burst de 67 segundos",
+      "catalogo_ads": "92,5% do catálogo (49/53) é vestido de coquetel/formatura/festa; só 2 produtos são calçado (a sandália fisherman e um sapato ortopédico que nunca recebeu anúncio)",
+      "ticket": "sandália $29.98 (de $59.98, 50% off)",
+      "formato": "imagens 100% GERADAS POR IA (ChatGPT_Image_...), zero fotografia real ou do fornecedor",
+      "sofisticacao": "baixa, mas com um achado tático forte: BRAND-JACKING explícito do nome 'SKECHERS' no título do anúncio, enquanto o schema.org do produto declara marca genérica 'Morgansc' sem relação nenhuma com a Skechers real",
+      "trafego": {
+        "status": "SEM DADOS no SimilarWeb"
+      },
+      "google_ads": "não anuncia (0 confirmado)",
+      "prova_social": "zero (sem app de review, sem aggregateRating)",
+      "angulo_dominante": "brand-jacking + preço âncora 50% off, sem claim de conforto/dor",
+      "modelo": "DROPSHIP PURO (mas contaminação de categoria)",
+      "veredito": "FORA DO ESCOPO como referência de loja de nicho (92,5% do catálogo é vestido, não calçado) — mantido na pesquisa como registro de UM ACHADO TÁTICO válido: mesmo uma loja generalista pode rodar 100% da mídia paga histórica (494 anúncios) num único produto de sandália, provando que o produto sozinho sustenta escala mesmo sem curadoria de loja ao redor",
+      "nivel_execucao": "não aplicável (fora do escopo)",
+      "defensabilidade": "ARBITRAGEM",
+      "slug": "coastavelle"
+    },
+    {
+      "brand": "Solesocietyhub",
+      "dominio": "solesocietyhub.com",
+      "page_id": "639626562577958",
+      "plataforma": "ShopLine",
+      "ativos": 78,
+      "historico": 57044,
+      "sobrevivencia_pct": 0.14,
+      "porte": "gigante (por histórico), mas ver ressalva",
+      "contaminacao_amostra": true,
+      "idade_operacao": "domínio com ~8 meses (Wayback)",
+      "catalogo_ads": "239 produtos via sitemap; ~172 são calçado MASCULINO (mocassim/bota); coleção 'Women Shoes' tem só 21 itens e dentro dela só 1 sandália feminina real",
+      "sofisticacao": "operação de agência de teste em volume massivo (57 mil anúncios históricos, todos os 50 mais recentes da amostra criados numa janela de só 4,3 dias) — não é curadoria de marca, é spray-and-test contínuo",
+      "trafego": {
+        "visitas_mes": "20K",
+        "fonte": "medido",
+        "bounce_pct": 48.01,
+        "paises": "81% US / 19% Canadá"
+      },
+      "google_ads": "não anuncia (0 confirmado)",
+      "evidencia_fraude_operacional": "página Contato/Sobre é boilerplate de template de JARDINAGEM não editado (cita marca 'Norater', fala em 'green world'); política de frete da PDP ainda cita 'shoeeszone.co', nome de outra loja",
+      "modelo": "DROPSHIP PURO (agência multi-nicho)",
+      "veredito": "FORA DO ESCOPO — não é especialista em sandália feminina (catálogo majoritariamente masculino, só 1 sandália feminina real). Mantido como registro do padrão operacional (volume de mídia paga em escala de agência, plataforma ShopLine, catálogo template reaproveitado).",
+      "nivel_execucao": "não aplicável (fora do escopo)",
+      "defensabilidade": "ARBITRAGEM",
+      "slug": "solesocietyhub"
+    },
+    {
+      "brand": "Calla",
+      "dominio": "callashoes.com",
+      "page_id": "819330194828569",
+      "tipo": "MARCA REAL — não dropship",
+      "fundacao": "2016, por Jennifer Bailey (sofredora de bunion)",
+      "producao": "fabricação artesanal em Porto, Portugal, couro europeu",
+      "premio": "Oprah Daily 2025 Footwear O-Wards (categoria Best for Bunions)",
+      "ativos": 214,
+      "ativos_us": 89,
+      "historico": 746,
+      "catalogo_ads": "duas linhas de sandália: 'comfy-sandals' (46 produtos, salto de ocasião, $119-349) e 'sandals' (linha rasa pra bunion/pé largo, $96-299)",
+      "ticket": "premium, nenhum produto de sandália abaixo de $96; flagship 'Ruby' $279-299",
+      "trafego": {
+        "visitas_mes": "40.5K",
+        "fonte": "medido",
+        "bounce_pct": 56,
+        "paises": "87% US, 4% UK, 4% Canadá"
+      },
+      "angulo_vencedor": "'Hidden moleskin hallux panel' — mecanismo nomeado (quase proprietário) que esconde o bunion numa sandália de tira fina, combinado com sistema de largura próprio W-WW e selo 'approved by podiatrists'. Resolve o conflito 'sandália bonita e minimalista' vs 'esconder a deformidade' — o ângulo mais forte encontrado em toda a pesquisa.",
+      "prova_social": "4.3★/7 reviews por SKU; Trustpilot ~4★ (18-32 reviews conforme a fonte)",
+      "objecoes_da_voz_do_mercado": "preço alto ($150-300) gera expectativa que parte dos clientes sente não cumprida: sola fina/desconfortável no primeiro uso, desgaste rápido, caimento inconsistente",
+      "oportunidade_para_mentorado": "prometer o mesmo conforto/discrição pro bunion, com prova de acolchoamento mais crível, a um ticket bem menor que o de uma marca médica britânica — o meio-termo entre a Calla (cara, real, mas com fricção) e o dropship raso (barato, mas sem prova nenhuma) está vazio",
+      "modelo": "MARCA (não replicável — estoque próprio, produção artesanal, fundadora real, prêmio de imprensa)",
+      "veredito": "OBSERVAR — teto de veredito é OBSERVAR por ser marca real; usar só como fonte do ÂNGULO a copiar, nunca da operação",
+      "defensabilidade": "CONSTRUÍVEL (marca real, tráfego com parcela orgânica, catálogo com história e prêmio)",
+      "slug": "calla"
+    }
+  ],
+  "ranking_oportunidades": [
+    {
+      "loja": "elunvo",
+      "forca": 1,
+      "motivo": "nível iniciante confirmado (11/12), execução mais capenga do grupo = mais fácil de superar, ângulo estético validado"
+    },
+    {
+      "loja": "bijone",
+      "forca": 2,
+      "motivo": "nível iniciante confirmado (11/12), catálogo mais amplo já mapeado por categoria, prova social quase nula = fácil de superar"
+    },
+    {
+      "loja": "graceease",
+      "forca": 3,
+      "motivo": "nível iniciante (11/12), ângulo de dor mais direto e ticket mais alto ($79.90), mas dado muito recente pra confiar na validação"
+    },
+    {
+      "loja": "dritnow",
+      "forca": 4,
+      "motivo": "nível iniciante (11/12) e melhor ângulo combinado (dor + estética vintage), mas reputação de atendimento péssima — copiar só o ângulo, nunca a operação"
+    }
+  ],
+  "angulo_dominante_do_nicho": "Dois eixos se repetem em toda a amostra: (1) DOR/CONFORTO funcional — fascite plantar, bunion, suporte de arco, 'no more foot pain' — urgência alta, compra por necessidade; (2) ESTÉTICA — elegância de verão, vintage/retro, cork/wedge — urgência baixa, compra por desejo. As lojas mais rasas tendem a escolher só um dos dois. A síntese que mais converte (validada pela Calla, a única com prova de tráfego pago sustentado por anos) é COMBINAR os dois: sandália que resolve um problema real do pé mas não parece ortopédica/clínica — 'linda por fora, funcional por dentro'. Nenhuma das 4 lojas dropship qualificadas MODELAR está fazendo essa combinação bem; é a brecha para o mentorado ocupar.",
+  "defensabilidade_geral": "Nenhuma das 4 lojas dropship qualificadas é 'dropship de marca' (a categoria que a skill considera o alvo ideal). Todas são ARBITRAGEM pura: domínio aged, zero social orgânico, prova social ausente ou fraudada, tráfego 100% pago. Isso significa que a barreira pra se diferenciar é baixíssima — bastaria ter (a) prova social real desde o dia 1, (b) garantia clara e cumprida, (c) alguma identidade visual consistente, (d) catálogo com uma curadoria mínima, para já superar toda a concorrência mapeada.",
+  "comparacao_final_3_territorios": {
+    "calcados_geral": {
+      "fonte": "6 pesquisas anteriores desta pasta (Calçados Masculinos, Calçados Ortopédicos v1 e v2, Calçados Performance, Clogs Conforto, Loafers Veludo Masculino)",
+      "nivel_iniciante_encontrado": false,
+      "piso_de_nivel": "médio (nenhuma das ~30 lojas avaliadas nessas 6 pesquisas recebeu selo NÍVEL INICIANTE — o corte mais fácil encontrado foi 9/12 em Clogs Conforto)",
+      "leitura": "território maduro, com marcas reais competindo lado a lado com dropship (Beckett, Thursday, Aurélien, Project Cloud), estrutura de oferta mais pesada (BOGO obrigatório em ortopédico), catálogo maior necessário"
+    },
+    "bijuteria_feminina": {
+      "fonte": "pesquisa anterior 'Joias Femininas Minimalista' desta pasta",
+      "nivel_iniciante_encontrado": true,
+      "lojas_iniciante": [
+        "Tulas",
+        "Frankly Collective (10/12)"
+      ],
+      "leitura": "nível iniciante confirmado, mas o próprio raio-x avisa que o ÂNGULO ÓBVIO está SATURADO — só entra bem quem tiver um mecanismo diferenciado, não é 'chegar e copiar'"
+    },
+    "sandalias_femininas": {
+      "fonte": "esta pesquisa",
+      "nivel_iniciante_encontrado": true,
+      "lojas_iniciante": [
+        "Elunvo (11/12)",
+        "Bijone (11/12)",
+        "Grace & Ease (11/12)",
+        "Dritnow (11/12, com ressalva de reputação)"
+      ],
+      "leitura": "nível iniciante confirmado em 4 lojas diferentes (mais consistência que bijuteria), recorte NUNCA pesquisado antes (sem saturação de ângulo conhecida), barreira de qualidade da concorrência excepcionalmente baixa (domínios aged, prova social fraudada/ausente, catálogo sem curadoria em quase toda a amostra), maior mercado absoluto dos 3 territórios (US 67 mil anúncios no termo amplo)"
+    },
+    "veredito_final": "SANDÁLIAS FEMININAS é a melhor oportunidade dos 3 para um operador iniciante. Bate os 4 critérios do pedido: (1) nível iniciante confirmado com mais consistência que os outros 2 territórios; (2) alta demanda validada (maior volume absoluto, demanda sazonal confiável, não é modinha); (3) coisas validadas rodando anúncio há semanas/meses (múltiplos concorrentes ativos, ninguém em zero); (4) sofisticação de criativo/mercado visivelmente abaixo — títulos padronizados, fotos de fornecedor, sem produção cara, e a barreira de confiança da concorrência é tão baixa (reviews fraudados, domínios aged, sem redes sociais reais) que um mentorado com um mínimo de polimento profissional já sai na frente. O recorte recomendado dentro do nicho: sandália de conforto/suporte real (fascite plantar, bunion, arco) com estética não-clínica — a combinação que só a marca premium (Calla) está fazendo bem hoje, e que nenhum concorrente dropship replicável ocupa."
+  },
+  "dados_nao_obtidos_nivel_nicho": [
+    {
+      "dado": "Tráfego (SimilarWeb) de Bijone",
+      "motivo": "erro técnico do script em 2 tentativas (execution context destroyed)",
+      "tentativas": [
+        "rodada em lote com as outras 6 lojas",
+        "retry isolado só para bijone.com"
+      ],
+      "impacto": "faturamento estimado de Bijone usa só o proxy de mídia (ranking de força relativa), sem número de tráfego medido"
+    },
+    {
+      "dado": "Tráfego (SimilarWeb) de Elunvo e Coastavelle",
+      "motivo": "abaixo do limiar de detecção pública do SimilarWeb — esperado para lojas de 5-10 semanas de vida",
+      "tentativas": [
+        "rodada em lote",
+        "consulta ao print salvo"
+      ],
+      "impacto": "faturamento dessas duas usa só o proxy de mídia"
+    },
+    {
+      "dado": "Volume de busca absoluto via Google Ads Keyword Planner",
+      "motivo": "não configurado nesta sessão (DEVELOPER_TOKEN_NOT_APPROVED ou não tentado por prioridade de tempo)",
+      "tentativas": [
+        "nenhuma — sustentado no Google Trends"
+      ],
+      "impacto": "momentum sustentado só em Trends + saturação de mídia, sem volume absoluto de busca"
+    }
+  ]
+}

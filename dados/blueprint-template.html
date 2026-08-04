@@ -1,0 +1,113 @@
+<!-- ====================================================================
+     BLUEPRINT DA LOJA DO MENTORADO — SNIPPET CANONICO (copie no plano-de-acao.html)
+     ====================================================================
+     PADRAO VISUAL FIXO. Nao mude o layout, o CSS nem o script: eles sao o
+     padrao da skill. O que muda por pesquisa e SO o conteudo:
+       - a copy da intro, do "Como ler" e da nota final (texto entre [[ ]])
+       - o numero da secao (<span class="n">)
+       - o dominio ficticio e a URL da PDP na barra do navegador (.url)
+       - o miolo dos mockups (mockup-home.html / mockup-pdp.html), livre por nicho
+
+     COMO FUNCIONA (nao editar):
+       - DESKTOP vem primeiro: duas janelas de navegador lado a lado (home + PDP).
+         Cada janela tem ALTURA FIXA (440px) e a pagina de 1280px e reduzida via JS
+         pra caber na coluna. Rola-se DENTRO de cada janela pra ver a pagina inteira.
+       - CELULAR vem depois, marcado como prioridade (90% do trafego): duas molduras
+         de celular renderizando em LARGURA REAL (390px, SEM scale = responsividade de
+         verdade), altura fixa 660px, rolagem interna.
+       - So os frames .shot.desk sao escalados (data-base="1280"); os de celular
+         (data-base="390") ficam nativos.
+     Depende das vars do estilo.css canonico (--line/--bg2/--bg/--dim/--dim2/--acc).
+     Passa no revisor (revisar.py check 12/12b + revisar-responsivo.js).
+     ==================================================================== -->
+
+<section><div class="wrap">
+<h2><span class="n">07</span>Blueprint da sua loja <span style="color:var(--acc)">monte a SUA assim</span></h2>
+<p class="lead">[[A planta visual da SUA loja: a home e a pagina de produto ja desenhadas na identidade da marca <b>[[MARCA]]</b>, com a copy no idioma do mercado nos lugares certos. E o layout pra reproduzir no Shopify.]]</p>
+<div class="note"><b>Como ler.</b> [[Os blocos com fundo claro e um rotulo no canto (ex: "IMAGEM · direcao de arte") sao onde entram as imagens. Todo o resto (textos, botoes, preco, personalizador) ja esta no lugar final. A copy esta no idioma do mercado; pra traduzir depois, troca-se o texto sem mudar o layout.]]</div>
+
+<style>
+.bpv h3{margin-top:6px}
+.bpv .cap{font-size:13px;color:var(--dim);margin:2px 0 14px}
+.bprow{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin:12px 0 28px}
+.bpcol{min-width:0;display:flex;flex-direction:column;align-items:center}
+.bplbl{text-align:center;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--acc);margin-top:11px;font-weight:700}
+.bplbl a{color:var(--dim2);font-weight:600;text-decoration:none;letter-spacing:.02em;text-transform:none;font-size:11.5px}
+/* moldura de navegador (desktop) */
+.browser{width:100%;border:1px solid var(--line);border-radius:11px;overflow:hidden;background:#fff;box-shadow:0 10px 30px rgba(0,0,0,.20)}
+.bar{display:flex;align-items:center;gap:6px;padding:8px 11px;background:var(--bg2);border-bottom:1px solid var(--line)}
+.bar .dot{width:9px;height:9px;border-radius:50%;background:#d9534f;flex:none}
+.bar .dot.y{background:#f0ad4e}.bar .dot.g{background:#5cb85c}
+.bar .url{flex:1;background:var(--bg);border:1px solid var(--line);border-radius:5px;padding:4px 9px;font-size:10.5px;color:var(--dim2);font-family:ui-monospace,Menlo,monospace;text-align:center;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+/* moldura de celular — renderiza na largura REAL de um celular (sem encolher) */
+.phone{width:380px;max-width:100%;border:8px solid #17181c;border-radius:36px;background:#17181c;box-shadow:0 14px 36px rgba(0,0,0,.30);position:relative;padding-top:20px}
+.phone::before{content:'';position:absolute;top:8px;left:50%;transform:translateX(-50%);width:82px;height:5px;border-radius:3px;background:#3a3b40}
+.shot{position:relative;overflow:hidden;background:var(--bg2)}
+/* desktop: palco de 1280 reduzido via JS pra caber lado a lado */
+.shot.desk{height:440px}
+.shot.desk iframe{border:0;display:block}
+/* celular: iframe em tamanho nativo, responsividade de verdade, SEM scale */
+.phone .shot{height:660px;border-radius:0 0 26px 26px}
+.phone .shot iframe{width:100%;height:100%;border:0;display:block}
+@media(max-width:720px){.bprow{grid-template-columns:1fr;gap:26px}.shot.desk{height:380px}}
+</style>
+
+<div class="bpv">
+<!-- DESKTOP -->
+<h3>1 · Layout desktop <span style="color:var(--dim2);font-size:13px;font-weight:400">· Home à esquerda, página de produto à direita</span></h3>
+<p class="cap">Como as duas páginas ficam no computador. É o mesmo site: o que muda no celular é só o empilhamento dos blocos. Role dentro de cada janela pra ver a página inteira.</p>
+<div class="bprow">
+  <div class="bpcol">
+    <div class="browser">
+      <div class="bar"><span class="dot"></span><span class="dot y"></span><span class="dot g"></span><span class="url">[[DOMINIO]]</span></div>
+      <div class="shot desk" data-base="1280"><iframe src="mockup-home.html" title="Home desktop" loading="lazy"></iframe></div>
+    </div>
+    <div class="bplbl">Home &nbsp;·&nbsp; <a href="mockup-home.html" target="_blank">tela cheia ↗</a></div>
+  </div>
+  <div class="bpcol">
+    <div class="browser">
+      <div class="bar"><span class="dot"></span><span class="dot y"></span><span class="dot g"></span><span class="url">[[DOMINIO/products/URL-PDP]]</span></div>
+      <div class="shot desk" data-base="1280"><iframe src="mockup-pdp.html" title="PDP desktop" loading="lazy"></iframe></div>
+    </div>
+    <div class="bplbl">Página de produto &nbsp;·&nbsp; <a href="mockup-pdp.html" target="_blank">tela cheia ↗</a></div>
+  </div>
+</div>
+
+<!-- CELULAR (prioridade) -->
+<h3 style="margin-top:24px">2 · Layout celular <span style="color:var(--acc);font-size:13px;font-weight:700">· a prioridade — 90% do tráfego é mobile</span></h3>
+<p class="cap">É <b>aqui</b> que o layout tem que estar impecável. 9 em cada 10 clientes veem a loja assim, no celular. Desenhe pensando primeiro nesta tela; o desktop é a consequência.</p>
+<div class="bprow">
+  <div class="bpcol">
+    <div class="phone"><div class="shot" data-base="390"><iframe src="mockup-home.html" title="Home celular" loading="lazy"></iframe></div></div>
+    <div class="bplbl">Home &nbsp;·&nbsp; <a href="mockup-home.html" target="_blank">tela cheia ↗</a></div>
+  </div>
+  <div class="bpcol">
+    <div class="phone"><div class="shot" data-base="390"><iframe src="mockup-pdp.html" title="PDP celular" loading="lazy"></iframe></div></div>
+    <div class="bplbl">Página de produto &nbsp;·&nbsp; <a href="mockup-pdp.html" target="_blank">tela cheia ↗</a></div>
+  </div>
+</div>
+</div>
+
+<div class="note good"><b>[[A ordem dos blocos não é estética, é psicológica.]]</b> [[Resuma aqui a sequência de blocos da home/PDP destilada das lojas MODELAR + a Voz do Mercado, e por que o add-to-cart fixo no rodapé no mobile importa.]]</div>
+</div></section>
+
+<script>
+(function(){
+  // so os frames DESKTOP sao escalados (1280 -> largura da coluna).
+  // os frames de CELULAR renderizam nativos, sem scale = responsividade real.
+  function fit(){
+    document.querySelectorAll('.bpv .shot.desk').forEach(function(sh){
+      var base=+sh.getAttribute('data-base'), w=sh.clientWidth, h=sh.clientHeight;
+      if(!w||!h) return;
+      var s=w/base, ifr=sh.querySelector('iframe');
+      ifr.style.width=base+'px';
+      ifr.style.height=Math.ceil(h/s)+'px';
+      ifr.style.transform='scale('+s+')';
+      ifr.style.transformOrigin='top left';
+    });
+  }
+  window.addEventListener('load',fit);
+  window.addEventListener('resize',fit);
+  setTimeout(fit,250); setTimeout(fit,900);
+})();
+</script>

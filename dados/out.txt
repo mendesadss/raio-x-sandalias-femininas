@@ -1,0 +1,240 @@
+=== coleta-elunvo.json ===
+{
+  "fonte": "Meta Ads Library oficial via ads_library_search, page_id 1157348687466974, ad_active_status=ACTIVE, limit=50",
+  "ads_ativos_retornados": 35,
+  "ads_historico_total_conhecido": 668,
+  "taxa_sobrevivencia_conhecida": "~5.2%",
+  "janela_dias_ads_ativos": 32,
+  "janela_datas": {
+    "ad_creation_time_min": "2026-07-03",
+    "ad_creation_time_max": "2026-08-04",
+    "ad_delivery_start_min": "2026-07-03",
+    "ad_delivery_start_max": "2026-08-04"
+  },
+  "ads_por_dia_ativos": 1.09,
+  "titulos_unicos_criativos": 18,
+  "fator_duplicacao": "35 ads ativos / 18 títulos únicos = ~1.9x (cada conceito de criativo roda em ~2 variações de ad, ex: com/sem emoji, título simples/duplicado no link)",
+  "top5_criativos_maior_longevidade": [
+    {
+      "titulo": "🌿 From City Walks to Vacation Days",
+      "rodando_desde": "2026-07-03",
+      "dias_ativo": 32,
+      "qtd_variantes_ativas": 3,
+      "ad_ids": [
+        "1055914940290003",
+        "4390381707895261",
+        "1081327121173633"
+      ],
+      "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1055914940290003",
+      "angulo_hook": "ângulo de versatilidade/lifestyle: sandália para 'do passeio na cidade aos dias de férias', foco em uso contínuo (city + vacation), não em dor/problema específico do pé. É o criativo mais antigo da conta (nasceu junto com a loja) e o de maior longevidade ativa."
+    },
+    {
+      "titulo": "🎀 The Sweetest Summer Mules",
+      "rodando_desde": "2026-07-17",
+      "dias_ativo": 18,
+      "qtd_variantes_ativas": 2,
+      "ad_ids": [
+        "3444410352403857",
+        "1353455376893655"
+      ],
+      "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=3444410352403857",
+      "angulo_hook": "ângulo estético/fofura ('sweetest'), sem menção a conforto ou dor; venda por desejo estético de verão."
+    },
+    {
+      "titulo": "Comfort That Looks Beautiful (carrossel com 6 produtos: Platform Chunky Loafers, Bow Pointed-Toe Stiletto Pumps, Platform Block Heel Slide Sandals, Comfort Thong Slide Sandals, Mesh Ballet Mary Jane Flats, Cut-Out Block Heel Mule Sandals)",
+      "rodando_desde": "2026-07-28",
+      "dias_ativo": 7,
+      "qtd_variantes_ativas": 1,
+      "ad_ids": [
+        "1008215335338798"
+      ],
+      "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1008215335338798",
+      "angulo_hook": "ângulo catálogo/carrossel: testa 6 produtos diferentes num único ad para ver qual puxa mais clique; slogan fixo 'Comfort That Looks Beautiful' repetido em cada card. Padrão clássico de teste de criativo em escala de dropship."
+    },
+    {
+      "titulo": "💎 Crystal Elegance. Effortless Summer Style.",
+      "rodando_desde": "2026-07-29",
+      "dias_ativo": 6,
+      "qtd_variantes_ativas": 3,
+      "ad_ids": [
+        "1745667366584279",
+        "2052845298696908",
+        "2787866091612722"
+      ],
+      "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=2787866091612722",
+      "angulo_hook": "ângulo de brilho/luxo acessível (crystal/glam), maior duplicação (3 variantes simultâneas) entre os criativos recentes = maior aposta/confiança da conta nesse conceito no momento da coleta."
+    },
+    {
+      "titulo": "Classic Mary Jane Flats / Strappy Comfort Sandals",
+      "rodando_desde": "2026-07-31",
+      "dias_ativo": 4,
+      "qtd_variantes_ativas": 2,
+      "ad_ids": [
+        "1287846491072074",
+        "792090177299148"
+      ],
+      "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1287846491072074",
+      "angulo_hook": "produto isolado, nome do produto como headline (menos storytelling, mais catálogo direto)."
+    }
+  ],
+  "criativo_citado_pelo_usuario": {
+    "titulo": "✨ A New Take On Summer Elegance.",
+    "ad_ids": [
+      "1769599937506779",
+      "27583131934713645"
+    ],
+    "rodando_desde": "2026-08-04",
+    "observacao": "é um criativo recém-lançado no dia da coleta (mesmo dia), não está entre os de maior longevidade — grande leva de ~20 criativos novos foi disparada toda no mesmo dia (2026-08-04), indicando um 'refresh' grande de criativos no dia da coleta."
+  },
+  "observacao_geral": "tentativa de abrir os ad_snapshot_url via WebFetch falhou (socket hang up) — Meta Ads Library exige JS/sessão para renderizar corpo do anúncio, não obtido corpo de texto completo/CTA/preview visual dos ads; ângulo foi decodificado a partir do ad_creative_link_title, que é dado oficial da própria Ads Library."
+}
+
+=== coleta-bijone.json ===
+{
+  "fonte": "mcp ads_library_search, page_ids=945096938682491, ad_active_status=ACTIVE, limit=50 (máximo da chamada)",
+  "total_ativo_confirmado_pela_ferramenta": 87,
+  "total_historico_conhecido_previamente": 1097,
+  "sobrevivencia_historica": "~7.9% (87/1097) — rotação agressiva confirmada pelos dados coletados",
+  "amostra_coletada": "50 de 87 anúncios ativos (57% da conta ativa; ferramenta não expõe paginação/offset pra puxar o restante)",
+  "janela_observada_na_amostra": {
+    "primeira_data_criacao_na_amostra": "2026-07-25",
+    "ultima_data_criacao_na_amostra": "2026-08-04 (dia da coleta)",
+    "janela_dias": 10,
+    "ads_por_dia_media_na_amostra": "5 anúncios/dia em média (50 em 10 dias), mas distribuição é em RAJADAS por lote, não constante: 07-25=6, 07-26=5, 07-30=2, 08-01=3, 08-02=1, 08-03=9, 08-04=24 (lote do próprio dia da coleta)",
+    "leitura": "Padrão de upload em lote quase diário (não um punhado de anúncios artesanais, e sim produção contínua tipo catálogo dinâmico/teste em massa). Lote de hoje (08-04) sozinho tem 24 anúncios novos, quase metade da amostra."
+  },
+  "titulos_unicos_na_amostra": 41,
+  "fator_duplicacao_na_amostra": "50/41 ≈ 1.22x (nota: é fator dentro da amostra de 50; o fator real da conta inteira com 87 ativos pode ser diferente, não foi possível puxar os 37 restantes)",
+  "formato_do_texto_do_anuncio": "Só o campo ad_creative_link_title foi retornado pela API (sem corpo/primary text). Padrão 100% consistente: '[Descritor/Cor] [Produto] [emoji]' — ex: 'Non-Slip Sneakers 👟✨', 'Soft Buckle Ankle Boots 🤎✨'. Nenhum anúncio na amostra trouxe preço, desconto, urgência ou prova social no título — sugere que a copy pesada (se existir) está só na imagem/vídeo do criativo, não no texto indexado pela API.",
+  "anuncio_black_cork_wedge_sandals": {
+    "encontrado": true,
+    "ad_id": "1574185077736496",
+    "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1574185077736496",
+    "titulo_verbatim": "Black Cork Wedge Sandals 🖤✨",
+    "criado_em": "2026-08-04 08:45 UTC",
+    "inicio_veiculacao": "2026-08-04 17:54 UTC",
+    "ALERTA": "Este criativo NÃO é um vencedor comprovado de longevidade — foi criado horas antes da coleta (mesmo dia), faz parte do lote de 24 anúncios novos publicados hoje. É um teste em andamento, não um anúncio provado. Cruzar com catálogo: produto mais próximo em nome é 'Women's Platform Wedge Sandals with Crisscross Straps – Cork Wedge Summer Shoes' (handle womens-platform-wedge-sandals-with-crisscross-straps-cork-wedge-summer-shoes, $49.99, cores Black/White/Brown) — sem reviews (aggregateRating nulo no JSON-LD)."
+  },
+  "criativos_de_maior_longevidade_prováveis_vencedores": [
+    {
+      "titulo": "Cute Bow Clogs ✨",
+      "relancamentos": 5,
+      "janela_ativa_dias": 10,
+      "status": "ainda ativo hoje",
+      "ad_snapshot_urls": [
+        "https://www.facebook.com/ads/library/?id=3350961458416574",
+        "https://www.facebook.com/ads/library/?id=2231634671022487"
+      ],
+      "angulo": "Estético/impulso (bow decorativo + emoji), sem claim de conforto/dor — provável produto de catálogo dinâmico"
+    },
+    {
+      "titulo": "Super Comfy Chunky Sneakers 👟✨",
+      "relancamentos": 4,
+      "janela_ativa_dias": 9,
+      "status": "ainda ativo hoje",
+      "ad_snapshot_urls": [
+        "https://www.facebook.com/ads/library/?id=2052526925385200",
+        "https://www.facebook.com/ads/library/?id=2274974916666429"
+      ],
+      "angulo": "Híbrido conforto + tendência (chunky/dad-shoe)"
+    },
+    {
+      "titulo": "Non-Slip Sneakers 👟✨",
+      "relancamentos": 0,
+      "janela_ativa_dias": 10,
+      "status": "único ad_id ativo continuamente há 10 dias sem precisar relançar — sinal mais forte de 'evergreen winner' da amostra",
+      "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1057868056722206",
+      "angulo": "Funcional/segurança (antiderrapante), não estético"
+    },
+    {
+      "titulo": "Soft Closed-Toe Sandals 🖤✨",
+      "relancamentos": 0,
+      "janela_ativa_dias": 9,
+      "status": "ativo continuamente",
+      "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1055764687413545",
+      "angulo": "Conforto ('soft') + cobertura (closed-toe)"
+    },
+    {
+      "titulo": "Soft Buckle Ankle Boots 🤎✨",
+      "relancamentos": 2,
+      "janela_ativa_dias": 5,
+      "status": "ativo",
+      "ad_snapshot_urls": [
+        "https://www.facebook.com/ads/library/?id=1809447350040169",
+        "https://www.facebook.com/ads/library/?id=1368643915424860"
+      ],
+      "angulo": "Conforto + detalhe de estilo (fivela); bota sendo empurrada fora de temporada (verão no hemisfério norte), pode ser geo-targeting pro hemisfério sul"
+    }
+  ],
+  "google_ads": {
+    "anuncia_no_google": false,
+    "fonte": "gads-transparency.js — Central de Transparência de Anúncios Google, domínio bijone.com, 0 anúncio encontrado (confirmado pelo próprio contador da página)",
+    "leitura": "Estratégia 100% Meta Ads, sem presença no Google Ads"
+  }
+}
+
+=== coleta-dritnow.json ===
+{
+  "fonte": "mcp ads_library_search, page_ids=[101273125559540]",
+  "ads_ativos_confirmados": 42,
+  "ads_historico_informado_pelo_usuario": 208,
+  "taxa_sobrevivencia_informada": "20%",
+  "janela_dias_ativos": 27.99,
+  "ads_por_dia": 1.5,
+  "titulos_unicos_no_conjunto_ativo": 7,
+  "fator_duplicacao": 6.0,
+  "observacao_duplicacao": "Cada criativo ativo roda sob ~6 ad IDs distintos em media (mesmo titulo/link, IDs diferentes) — padrao tipico de teste de posicionamento/publico ou Advantage+ criando multiplas entradas para o mesmo creative, nao 42 criativos unicos.",
+  "top_longevidade_vencedores_provaveis": [
+    {
+      "titulo": "Women's Breathable Cutout Comfort Mules – Lightweight Slip-On Walking Clogs",
+      "criacao": "2026-07-07",
+      "dias_rodando": 28,
+      "ad_id": "27993777540215676",
+      "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=27993777540215676",
+      "angulo": "Mule vazado/respiravel, foco em conforto + facilidade de calcar (slip-on), e o criativo mais antigo ainda ativo — provavel vencedor evergreen atual"
+    },
+    {
+      "titulo": "Vintage Triple Strap Mary Jane Flats – Round Toe Fall Shoes for Women",
+      "criacao": "2026-07-28",
+      "dias_rodando": 7,
+      "ad_id": "859515610378850",
+      "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=859515610378850",
+      "angulo": "Estetica vintage/retro (Mary Jane com 3 tiras) + gatilho sazonal 'Fall' (outono) — produto campeao citado no briefing"
+    },
+    {
+      "titulo": "Bohemian Beaded Mary Jane Flats – Vintage Soft Sole Comfort Shoes for Women",
+      "criacao": "2026-07-31",
+      "dias_rodando": 4,
+      "ad_id": "850284951356109",
+      "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=850284951356109",
+      "angulo": "Variacao boho/artesanal da mesma familia Mary Jane vintage"
+    },
+    {
+      "titulo": "Women's Vintage Bow Ballet Flats",
+      "criacao": "2026-07-31",
+      "dias_rodando": 4,
+      "ad_id": "1283989114791381",
+      "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1283989114791381",
+      "angulo": "Sapatilha balé com laco, mesma estetica vintage/feminina"
+    },
+    {
+      "titulo": "Women's Warm Slip-On Winter Shoes – Soft Lining, Lightweight & Supportive; Women's Comfortable Embroidered Walking Flats-Autumn Vintage Floral Flats; Women's Retro Floral Embroidery Shoes",
+      "criacao": "2026-08-03 (lote lancado em bloco, refrescado novamente em 2026-08-04)",
+      "dias_rodando": "1-2",
+      "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1000116932982784",
+      "angulo": "Leque de testes recentes: inverno/forro quente, bordado floral outonal, sapato retro floral — testagem ativa de multiplas variantes visuais da mesma proposta 'conforto + estetica vintage'"
+    }
+  ],
+  "achado_importante": "O produto 'Summer Comfort Sandals cross-strap', citado no briefing como campeao observado anteriormente (pesquisa Clogs Conforto), NAO aparece no conjunto de 42 ads ATIVOS atuais. Busca historica (ad_active_status=ALL) encontrou uma familia de anuncios similares — 'Women's Summer Wedge Sandals – New Arrival Comfort Slip-Ons' — mas com ad_creation_time entre 2025-09-20 e 2025-09-24, ja INATIVOS ha quase um ano. Ou seja, o angulo de sandalia de verao ja girou e foi substituido pela familia Mary Jane/Mules/vintage como atual foco de teste.",
+  "titulos_unicos_lista_completa": [
+    "Women's Breathable Cutout Comfort Mules – Lightweight Slip-On Walking Clogs",
+    "Vintage Triple Strap Mary Jane Flats – Round Toe Fall Shoes for Women",
+    "Bohemian Beaded Mary Jane Flats – Vintage Soft Sole Comfort Shoes for Women",
+    "Women's Vintage Bow Ballet Flats",
+    "Women's Warm Slip-On Winter Shoes – Soft Lining, Lightweight & Supportive",
+    "Women's Comfortable Embroidered Walking Flats-Autumn Vintage Floral Flats",
+    "Women's Retro Floral Embroidery Shoes"
+  ],
+  "google_ads_transparency": "Rodado via gads-transparency.js — resultado: dritnow.com NAO anuncia no Google Ads (contador = 0, confirmado). Canal exclusivo de midia paga e Meta."
+}
+

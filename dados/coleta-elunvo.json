@@ -1,0 +1,255 @@
+{
+  "loja": "Elunvo",
+  "dominio": "elunvo.com",
+  "page_id_meta": "1157348687466974",
+  "nicho": "sandálias / calçado de conforto feminino (sandals, flats, loafers, mules, saltos, botas)",
+  "data_coleta": "2026-08-04",
+  "bloco1_identificacao": {
+    "http_headers": {
+      "status": 200,
+      "server": "cloudflare",
+      "powered_by": "Shopify",
+      "theme_id": "189966352706",
+      "shopify_complexity_score": 2650,
+      "cdn_edge_observado": "GIG (Rio de Janeiro) - apenas roteamento de borda Cloudflare, não indica localização da empresa"
+    },
+    "idade_dominio_wayback": {
+      "primeiro_snapshot": "2024-09-26",
+      "observacao": "domínio tem quase 2 anos de idade no Wayback (registrado/indexado bem antes da loja atual existir), mas o catálogo da loja (products.json) só começou a ser publicado em 2026-06-29. Forte indício de DOMÍNIO ENVELHECIDO/REAPROVEITADO (comprado já com histórico) para a loja atual, prática comum em dropshipping para ganhar confiança de crawlers/algoritmos de ads com um domínio 'maduro'."
+    },
+    "primeiro_produto_publicado": {
+      "titulo": "Suede Platform Peep Toe Sandals",
+      "handle": "suede-platform-peep-toe-sandals",
+      "published_at": "2026-06-29T17:49:36+08:00",
+      "observacao": "loja no ar operando há ~5 semanas até a data da coleta (04/08/2026); timezone +08:00 no published_at sugere operação/fuso do time (China/Ásia, típico de dropship)"
+    },
+    "empresa_endereco": {
+      "email_contato": "service@elunvo.com",
+      "telefone": null,
+      "endereco_fisico": null,
+      "razao_social": null,
+      "observacao": "página /pages/contact-us só tem e-mail e horário de atendimento (Mon-Fri 9AM-6PM), sem endereço físico nem CNPJ/EIN/razão social. Contém texto residual em alemão não traduzido ('Sonntag: 10.00 Uhr bis 06.00 Uhr') dentro do bloco de horário de atendimento em inglês — indício de tema/app de FAQ multi-idioma mal configurado, nunca revisado. Na política de reembolso (/policies/refund-policy) o campo de endereço de devolução está LITERALMENTE com o placeholder não preenchido: 'address: [INSERT RETURN ADDRESS]', e o campo de razão social aparece como placeholder 'COMPANY' não preenchido. Sinal forte de loja montada rápido, sem polimento operacional básico."
+    }
+  },
+  "bloco2_midia_paga": {
+    "fonte": "Meta Ads Library oficial via ads_library_search, page_id 1157348687466974, ad_active_status=ACTIVE, limit=50",
+    "ads_ativos_retornados": 35,
+    "ads_historico_total_conhecido": 668,
+    "taxa_sobrevivencia_conhecida": "~5.2%",
+    "janela_dias_ads_ativos": 32,
+    "janela_datas": {
+      "ad_creation_time_min": "2026-07-03",
+      "ad_creation_time_max": "2026-08-04",
+      "ad_delivery_start_min": "2026-07-03",
+      "ad_delivery_start_max": "2026-08-04"
+    },
+    "ads_por_dia_ativos": 1.09,
+    "titulos_unicos_criativos": 18,
+    "fator_duplicacao": "35 ads ativos / 18 títulos únicos = ~1.9x (cada conceito de criativo roda em ~2 variações de ad, ex: com/sem emoji, título simples/duplicado no link)",
+    "top5_criativos_maior_longevidade": [
+      {
+        "titulo": "🌿 From City Walks to Vacation Days",
+        "rodando_desde": "2026-07-03",
+        "dias_ativo": 32,
+        "qtd_variantes_ativas": 3,
+        "ad_ids": ["1055914940290003", "4390381707895261", "1081327121173633"],
+        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1055914940290003",
+        "angulo_hook": "ângulo de versatilidade/lifestyle: sandália para 'do passeio na cidade aos dias de férias', foco em uso contínuo (city + vacation), não em dor/problema específico do pé. É o criativo mais antigo da conta (nasceu junto com a loja) e o de maior longevidade ativa."
+      },
+      {
+        "titulo": "🎀 The Sweetest Summer Mules",
+        "rodando_desde": "2026-07-17",
+        "dias_ativo": 18,
+        "qtd_variantes_ativas": 2,
+        "ad_ids": ["3444410352403857", "1353455376893655"],
+        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=3444410352403857",
+        "angulo_hook": "ângulo estético/fofura ('sweetest'), sem menção a conforto ou dor; venda por desejo estético de verão."
+      },
+      {
+        "titulo": "Comfort That Looks Beautiful (carrossel com 6 produtos: Platform Chunky Loafers, Bow Pointed-Toe Stiletto Pumps, Platform Block Heel Slide Sandals, Comfort Thong Slide Sandals, Mesh Ballet Mary Jane Flats, Cut-Out Block Heel Mule Sandals)",
+        "rodando_desde": "2026-07-28",
+        "dias_ativo": 7,
+        "qtd_variantes_ativas": 1,
+        "ad_ids": ["1008215335338798"],
+        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1008215335338798",
+        "angulo_hook": "ângulo catálogo/carrossel: testa 6 produtos diferentes num único ad para ver qual puxa mais clique; slogan fixo 'Comfort That Looks Beautiful' repetido em cada card. Padrão clássico de teste de criativo em escala de dropship."
+      },
+      {
+        "titulo": "💎 Crystal Elegance. Effortless Summer Style.",
+        "rodando_desde": "2026-07-29",
+        "dias_ativo": 6,
+        "qtd_variantes_ativas": 3,
+        "ad_ids": ["1745667366584279", "2052845298696908", "2787866091612722"],
+        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=2787866091612722",
+        "angulo_hook": "ângulo de brilho/luxo acessível (crystal/glam), maior duplicação (3 variantes simultâneas) entre os criativos recentes = maior aposta/confiança da conta nesse conceito no momento da coleta."
+      },
+      {
+        "titulo": "Classic Mary Jane Flats / Strappy Comfort Sandals",
+        "rodando_desde": "2026-07-31",
+        "dias_ativo": 4,
+        "qtd_variantes_ativas": 2,
+        "ad_ids": ["1287846491072074", "792090177299148"],
+        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1287846491072074",
+        "angulo_hook": "produto isolado, nome do produto como headline (menos storytelling, mais catálogo direto)."
+      }
+    ],
+    "criativo_citado_pelo_usuario": {
+      "titulo": "✨ A New Take On Summer Elegance.",
+      "ad_ids": ["1769599937506779", "27583131934713645"],
+      "rodando_desde": "2026-08-04",
+      "observacao": "é um criativo recém-lançado no dia da coleta (mesmo dia), não está entre os de maior longevidade — grande leva de ~20 criativos novos foi disparada toda no mesmo dia (2026-08-04), indicando um 'refresh' grande de criativos no dia da coleta."
+    },
+    "observacao_geral": "tentativa de abrir os ad_snapshot_url via WebFetch falhou (socket hang up) — Meta Ads Library exige JS/sessão para renderizar corpo do anúncio, não obtido corpo de texto completo/CTA/preview visual dos ads; ângulo foi decodificado a partir do ad_creative_link_title, que é dado oficial da própria Ads Library."
+  },
+  "bloco4_catalogo": {
+    "num_produtos_total": 373,
+    "obs_paginacao": "products.json?limit=250 retornou 250 no page 1 + 123 no page 2 + 0 no page 3 = 373 produtos confirmados",
+    "num_variantes_total_amostra_250": 6131,
+    "preco_min": 25.99,
+    "preco_mediana": 44.99,
+    "preco_max": 111.99,
+    "moeda": "USD",
+    "product_type_campo": "vazio em 100% dos produtos (250/250) — loja não usa o campo product_type do Shopify, provavelmente organiza só por coleção/tag",
+    "vendor": "100% dos produtos com vendor = 'Elunvo' (marca própria da loja, não expõe fornecedor real)",
+    "tags_mais_usadas": "Best-Sellers (247/250 = 98,8%) e New Arrivals (247/250 = 98,8%) — tag 'Best-Sellers' está em quase todo o catálogo, não é um filtro real de produtos mais vendidos, é auto-tag de import em massa",
+    "produtos_com_handle_duplicado_relistado": {
+      "qtd": 15,
+      "exemplos": ["breathable-knit-slip-on-sneakers-copy", "colorful-bohemian-print-flat-sandals-1", "platform-wedge-slide-sandals-1", "platform-wedge-slide-sandals-2"],
+      "observacao": "sufixos -copy/-1/-2 indicam o mesmo produto listado múltiplas vezes (reimportação/teste de listing), padrão comum de ferramenta de import automático (Zendrop/AutoDS/DSers) rodando repetidamente sobre o mesmo catálogo de fornecedor"
+    },
+    "campeao_best_sellers": {
+      "metodo": "/collections/best-sellers/products.json?limit=20 (assumindo sort_by=best-selling padrão da coleção automática 'Best Sellers' do Shopify, já que a tag 'Best-Sellers' está em 98,8% do catálogo e não serve como filtro)",
+      "produto": "Pearl Flower Closed Toe Mule Flats",
+      "handle": "pearl-flower-closed-toe-mule-flats",
+      "preco": 36.99,
+      "compare_at_price": 73.98,
+      "desconto_pct": 50,
+      "sku": "MYF20260717-G1 (padrão prefixo+data 20260717 = provável data de importação do produto, típico de app de dropship import)",
+      "variantes": 32,
+      "opcoes": ["Colors: Black, Gold, Blue, Rose-pink", "Shoe size: US 5 a US 12"],
+      "criado_em": "2026-07-17",
+      "num_imagens": 5
+    }
+  },
+  "bloco5_oferta": {
+    "fonte": "WebFetch na home (elunvo.com) e na PDP da campeã (pearl-flower-closed-toe-mule-flats)",
+    "headline_home": "'Easy by design' — 'Soft texture, effortless movement, and warm-weather pieces designed to be worn on repeat.'",
+    "promessa_pdp_campeao": "'Feminine Charm Meets Everyday Comfort' — foco em elegância + conforto para o dia a dia, uso em praia, compras, brunch, passeios e resort",
+    "preco_ancoragem": {
+      "padrao": "desconto de 50% em praticamente todo o catálogo (amostra de 30 produtos = 100% com exatamente 50% de desconto sobre compare_at_price)",
+      "exemplo_campeao": "de $73.98 por $36.99 (50% off)",
+      "observacao": "desconto uniforme de 50% em toda a loja é âncora de preço falsa/padrão (não é promoção real, é preço de tabela)"
+    },
+    "bundles_bogo": "não identificado nenhuma oferta de bundle, kit ou BOGO na home nem na PDP campeã",
+    "garantia": "não identificado texto de garantia/money-back na home nem na PDP campeã",
+    "frete_gratis_a_partir_de": "$50 (banner 'FREE SHIPPING OVER $50' fixo no header)",
+    "urgencia": "nenhum elemento de urgência identificado (sem contador, sem 'X pessoas vendo', sem estoque baixo, sem timer) — nem na home nem na PDP campeã",
+    "prazo_envio": {
+      "delivery_time": "7-19 business days (política de envio)",
+      "processing_time": "1-3 dias em média (varia por produto), mais o tempo de QC/checagem de qualidade antes do envio"
+    },
+    "parcelamento_bnpl": "não identificado Klarna/Afterpay/Shop Pay Installments explicitamente citado; checkout aceita Visa, Mastercard, Amex, Discover, Diners Club, Apple Pay, Google Pay, PayPal e Shop Pay (sem BNPL dedicado detectado)"
+  },
+  "bloco6_prova_social": {
+    "fonte": "JSON-LD (schema.org/Product + AggregateRating) na PDP de Pearl Flower Closed Toe Mule Flats",
+    "aggregate_rating": {
+      "ratingValue": 5.0,
+      "reviewCount": 8
+    },
+    "pedidos_estimados": "não é possível estimar pedidos totais a partir de 8 reviews com confiabilidade (amostra baixa); loja no ar há apenas ~5 semanas, então o volume de reviews acumulado é naturalmente baixo. 5.0 estrelas cravado com só 8 reviews sugere reviews recém-importados/plantados junto com o produto (comum em apps de review automático que puxam avaliações de fornecedor), não prova social orgânica acumulada.",
+    "cruzamento_idade_dominio_x_loja": "domínio indexado no Wayback desde 2024-09-26, mas a loja Elunvo (catálogo, produtos, tema atual) só foi ao ar em 2026-06-29 — ou seja, não há nenhuma alegação de 'X anos no mercado' na loja (correto, pois seria falsa), mas o domínio em si é mais velho que o negócio atual, reforçando a hipótese de domínio comprado/reaproveitado."
+  },
+  "bloco7_funil": {
+    "sitemap": "https://elunvo.com/sitemap.xml → sitemapindex com sitemap_products_1.xml, sitemap_pages_1.xml, sitemap_collections_1.xml, sitemap_blogs_1.xml e sitemap_agentic_discovery.xml (sitemap novo, específico para descoberta por agentes de IA)",
+    "advertorial_ou_quiz": "não encontrado nenhum indício de advertorial ou quiz dedicado nos sitemaps (sem sitemap de blog com conteúdo relevante além do padrão Shopify; funil aparente é direto anúncio → PDP → checkout nativo Shopify, sem página de pré-venda)",
+    "prazo_envio_pdp": "7-19 dias úteis de entrega + 1-3 dias de processamento (mesma política de shipping-policy)",
+    "bumps_carrinho": "não capturado — script de print falhou ao gerar o screenshot de carrinho (goto /cart/{variant}:1 não retornou print válido em 2 tentativas); não foi possível confirmar visualmente upsell/bump no carrinho"
+  },
+  "bloco8_tech": {
+    "plataforma": "Shopify (header 'powered-by: Shopify', tema OS2.0, theme_id 189966352706)",
+    "pixel_meta": {
+      "pixel_id": "1499172028609786",
+      "pixel_type": "facebook_pixel",
+      "fonte": "webPixelsConfigList embutido no HTML da home"
+    },
+    "apps_detectados": {
+      "reviews": "app de reviews não identificado por nome (sem match de judge.me/loox/yotpo/okendo/stamped no grep do HTML) apesar de haver aggregateRating na PDP — provavelmente um app de review menos comum ou nativo/white-label",
+      "klaviyo": "não detectado",
+      "vitals_triplewhale_gorgias": "não detectado",
+      "bold": "falso positivo no grep (match veio de string de tradução 'Bahalandyrmak'/'boldy', não de app Bold Commerce)",
+      "klarna_afterpay_shoppay_recharge": "não detectado nenhuma menção literal a Klarna/Afterpay; Shop Pay presente apenas como método de pagamento nativo do Shopify Payments (não confirmado app de parcelamento dedicado)",
+      "tiktok_pinterest": "menções a 'tiktok' e 'pinterest' no HTML, mas os links de exemplo capturados no grep de redes sociais apontam para as contas genéricas do PRÓPRIO Shopify (ver bloco9) — não confirma pixel/app ativo da loja para essas plataformas, pode ser só ícone de compartilhamento padrão do tema"
+    },
+    "shopify_payments_ativo": true,
+    "observacao": "stack enxuto: parece ser tema padrão Shopify + Meta Pixel, sem pilha pesada de apps de CRO (sem reviews de marca conhecida, sem upsell app, sem heatmap/analytics de terceiro detectado). Compatível com loja recém-lançada de baixo investimento em ferramental."
+  },
+  "bloco9_social": {
+    "metodo": "grep de links de rede social no HTML bruto da home",
+    "links_encontrados": [
+      "https://instagram.com/shopify",
+      "https://www.facebook.com/shopify",
+      "https://www.pinterest.com/shopify",
+      "https://www.youtube.com/user/shopify"
+    ],
+    "observacao": "todos os links encontrados apontam para as contas oficiais do PRÓPRIO SHOPIFY (não da Elunvo) — footer está com o placeholder/fallback padrão do tema, nunca configurado com as redes reais da loja. Confirma, junto com o endereço de retorno placeholder e o campo 'COMPANY' vazio na política de reembolso, que a loja tem zero presença social própria configurada/vinculada e pouquíssimo polimento pós-lançamento."
+  },
+  "bloco10_visual": {
+    "metodo": "inspeção dos nomes de arquivo das imagens em products.json e na PDP campeã",
+    "padrao_encontrado": "nomes de arquivo no padrão 'O1CN0...' — prefixo característico do Alibaba Cloud OSS (CDN usado por Alibaba.com/1688.com/AliExpress para hospedar imagens de produto de fornecedores). Ex: O1CN01pSQ7iu2EHooJ0KpLL__2219445108720-0-cib.jpg",
+    "conclusao": "imagens são FOTOS REAIS de produto, mas baixadas diretamente do CDN de fornecedor chinês (Alibaba/1688), não são fotografia própria da marca nem geradas por IA. Dropshipping clássico: catálogo importado com as mesmas imagens do fornecedor.",
+    "excecao": "produto campeão tem 1 imagem adicional fora do padrão Alibaba, com nome UUID (39ec3560-0781-4b78-a310-d1a39d15797e_....png) — provavelmente um gráfico de tabela de tamanhos ou composição de imagem gerada por app de edição/upload manual, mas é exceção, não a regra (4 de 5 imagens do campeão seguem o padrão Alibaba)"
+  },
+  "bloco12_voz_mercado": {
+    "metodo": "WebSearch em Reddit/Amazon/sites de review sobre sandálias elegantes de verão, flats/loafers confortáveis e sandálias com strass/cristal",
+    "observacao_qualidade_busca": "buscas em site:reddit.com não retornaram threads reais do Reddit (resultados dominados por listagens de produto da Walmart); dados abaixo vêm do que foi possível extrair de snippets de review e de um artigo de review especializado",
+    "desejos_objecoes_identificados": [
+      {
+        "tema": "toe box largo / não beliscar os dedos",
+        "detalhe": "artigo 'The Best Stylish Barefoot Loafers That Don't Pinch Your Toes' (Anya's Reviews) trata como diferencial central loafers que não apertam a ponta do pé — dor recorrente da categoria loafer/flat",
+        "fonte": "https://anyasreviews.com/barefoot-loafers-that-dont-pinch-your-toes/"
+      },
+      {
+        "tema": "tamanho estreito / pé estreito escorrega",
+        "detalhe": "reviews de sandálias com strass no padrão 'true to size, however slimmer feet might slide through the foot strap' e 'true to size but might be a bit loose for narrow width foot' — objeção comum de ajuste em sandálias com tira",
+        "fonte": "resultados de busca Amazon (Aquapillar Rhinestone Crystal Dress Sandal / Aquapillar Rhinestone Jelly Toe Ring Sandals)"
+      },
+      {
+        "tema": "mule que solta do calcanhar",
+        "detalhe": "mules costumam ter reclamação recorrente de escorregar do calcanhar (heel slip) por serem slip-on sem fixação — padrão de categoria, não específico de uma marca",
+        "fonte": "inferência a partir de padrão de reviews de mules em Walmart/varejo consultado"
+      },
+      {
+        "tema": "conforto para uso o dia inteiro / caminhada",
+        "detalhe": "reviews positivas de mules e loafers destacam 'memory foam footbeds', 'non-skid soles' e solado acolchoado como diferencial de compra — confirma que 'comfort' é gatilho de decisão relevante na categoria (alinhado com o próprio posicionamento 'Comfort That Looks Beautiful' usado nos ads da Elunvo)",
+        "fonte": "resultados de busca Walmart de mules femininas"
+      }
+    ],
+    "limitacao": "não foi possível minerar linguagem literal de reclamação específica sobre a Elunvo (loja lançada há só ~5 semanas, sem volume de review público/independente fora do site dela mesma); dados acima são da categoria/nicho em geral, não da marca especificamente"
+  },
+  "google_ads_transparency": {
+    "dominio": "elunvo.com",
+    "anuncia_no_google": false,
+    "contagem_anuncios": 0,
+    "status": "0 anúncio encontrado, confirmado pelo próprio contador da página do Google Ads Transparency Center",
+    "url_consulta": "https://adstransparency.google.com/?region=anywhere&domain=elunvo.com",
+    "conclusao": "mídia paga concentrada 100% em Meta Ads; sem investimento detectado em Google Ads/Search/Display/YouTube"
+  },
+  "prints": {
+    "diretorio": "c:/Users/nican/OneDrive/Documentos/MENDES/Mendes OS/global-brand/Pesquisa Mentorados/Pesquisa Sandalias Femininas/paginas/prints/",
+    "arquivos_capturados": [
+      "elunvo-home.jpg",
+      "elunvo-pdp.jpg (PDP de Pearl Flower Closed Toe Mule Flats)"
+    ],
+    "arquivo_nao_capturado": "elunvo-carrinho.jpg — script prints.js falhou em capturar o print de carrinho em 2 tentativas (goto /cart/{variant_id}:1 não completou), bumps de carrinho não confirmados visualmente"
+  },
+  "dados_nao_obtidos": [
+    "Corpo de texto completo (primary text/headline/CTA) e criativo visual/vídeo dos ads via ad_snapshot_url — WebFetch retornou 'socket hang up' (Ads Library exige sessão/JS); ângulo foi inferido só pelo ad_creative_link_title oficial da API",
+    "Screenshot do carrinho com item (elunvo-carrinho.jpg) — falhou 2x no prints.js, upsell/bump de carrinho não confirmado visualmente",
+    "Razão social, CNPJ/EIN, endereço físico da empresa — não publicados em nenhuma página (contact-us, refund-policy trazem só e-mail; campo de empresa e endereço de devolução estão com placeholder não preenchido)",
+    "Telefone de contato — não encontrado",
+    "App de reviews usado por nome (judge.me/loox/yotpo/etc.) — não identificado no grep do HTML apesar de haver aggregateRating ativo na PDP",
+    "Confirmação de pixel/app ativo de TikTok e Pinterest — grep encontrou apenas menções à palavra e aos ícones padrão do tema, sem confirmar tracking ativo",
+    "Volume de pedidos/faturamento estimado — sem contador de vendas, sem app de social proof com número, e reviews (8 unidades) insuficientes para estimativa confiável",
+    "Linguagem literal de reclamação/desejo específica sobre a marca Elunvo (loja muito nova, sem cobertura de review independente fora do próprio site) — bloco 12 traz voz de mercado da categoria, não da marca"
+  ]
+}

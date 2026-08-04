@@ -1,0 +1,50 @@
+{
+ "termos": [
+  "women's sandals",
+  "orthopedic sandals",
+  "arch support sandals"
+ ],
+ "geo": "US",
+ "gerado_em": "2026-08-04",
+ "janela_12m": {
+  "erro": "BOTAO DE EXPORT NAO ENCONTRADO — diagnostico salvo em C:\\Users\\nican\\OneDrive\\Documentos\\MENDES\\Mendes OS\\global-brand\\Pesquisa Mentorados\\Pesquisa Sandalias Femininas\\dados\\trends-12m-US-debug.json e C:\\Users\\nican\\OneDrive\\Documentos\\MENDES\\Mendes OS\\global-brand\\Pesquisa Mentorados\\Pesquisa Sandalias Femininas\\dados\\trends-12m-US-debug.jpg"
+ },
+ "janela_5y": {
+  "csv": "C:\\Users\\nican\\OneDrive\\Documentos\\MENDES\\Mendes OS\\global-brand\\Pesquisa Mentorados\\Pesquisa Sandalias Femininas\\dados\\trends-5y-US.csv",
+  "termos": [
+   {
+    "termo": "women's sandals",
+    "direcao": "crescente",
+    "razao": 18.93,
+    "media_primeiros_90d": 1.1,
+    "media_ultimos_90d": 20.4,
+    "pico": {
+     "data": "2026-04-12",
+     "valor": 100
+    }
+   },
+   {
+    "termo": "orthopedic sandals",
+    "direcao": "crescente",
+    "razao": 1.54,
+    "media_primeiros_90d": 0.5,
+    "media_ultimos_90d": 0.8,
+    "pico": {
+     "data": "2026-04-05",
+     "valor": 2
+    }
+   },
+   {
+    "termo": "arch support sandals",
+    "direcao": "crescente",
+    "razao": 2.38,
+    "media_primeiros_90d": 0.5,
+    "media_ultimos_90d": 1.2,
+    "pico": {
+     "data": "2026-04-05",
+     "valor": 3
+    }
+   }
+  ]
+ }
+}

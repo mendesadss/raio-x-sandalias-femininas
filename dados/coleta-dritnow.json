@@ -1,0 +1,252 @@
+{
+  "loja": "Dritnow",
+  "dominio": "dritnow.com",
+  "page_id_meta": "101273125559540",
+  "data_coleta": "2026-08-04",
+  "nicho": "sandalias/calcado de conforto feminino",
+
+  "bloco1_identificacao": {
+    "plataforma": "Shopline (myshopline.com) — NAO e Shopify",
+    "evidencia_plataforma": [
+      "Cookies na home: store_id=1653453906794, merchant_id=2000113872",
+      "Assets servidos por front.myshopline.com, img.myshopline.com, img-va.myshopline.com, cdn.myshopline.com",
+      "Objetos JS window.Shopline.* em toda a pagina; app de review nativo 'plugin-product-comment'",
+      "/products.json retorna 404 (endpoint Shopify nao existe no Shopline) — confirmado com e sem User-Agent de navegador"
+    ],
+    "idade_dominio_wayback": "primeiro snapshot em 2022-08-25 (dominio ja existia, mas conteudo daquela epoca nao foi auditado em detalhe)",
+    "historico_lastmod_produtos_sitemap": "lastmod mais antigo encontrado no sitemap de produtos = 2024-10-17; a maioria dos lastmod se concentra em 2026 (catalogo girando/atualizando constantemente)",
+    "empresa_endereco": {
+      "email_suporte": "support@dritnow.com",
+      "endereco_fisico_no_site": "NAO publicado em /pages/contact-us nem /pages/about-us (so formulario + e-mail)",
+      "fonte_externa_scamdetector": "cita razao social 'HONG KONG JIHUAN ELECTRONIC COMMERCE' associada ao endereco informado, mas marcada como NAO verificavel no Google Maps pelo proprio site de checagem"
+    },
+    "sinais_de_marca_serial_pivot_generico": {
+      "about_us_texto_nao_customizado": "Pagina /pages/about-us contem o texto literal: \"Founded in 2018, viagebra has achieved rapid development on a global scale in the past few years, and we have won the recognition and trust of customers in Ameriaca, Europe, and Australia. Viagebra offers trendy styles, avant-garde...\" — cita marca 'viagebra' (nao e Dritnow) e tem erro de digitacao ('Ameriaca'). E copy de template de tema Shopline nunca editado.",
+      "facebook_page_diz_fundacao_diferente": "Pagina do Facebook (facebook.com/p/Dritnow-100071243474043/) declara 'founded in 2020' — inconsistente com o '2018' do proprio site",
+      "aliases_encontrados_via_trustpilot": ["WILDVOY", "ECOSUSIINC", "DRITNOW"],
+      "collections_orfas_de_nichos_anteriores_no_sitemap": ["gardening", "home-improvement", "kitchen", "garden-ornaments", "mother's-day", "halloween", "merry-chrismas", "mug", "iphone-case", "2026-calendar", "🍀gnome", "happy-paradise", "hot", "dress"],
+      "conteudo_antigo_do_facebook": "Videos na mesma pagina promovem produtos sem nenhuma relacao com calcado: 'Texas Fence Fixer' (ferramenta de reparo de cerca) e 'EDC Pocket Utility Knife' — confirma que a mesma pagina/pixel ja vendeu ferramentas/gadgets antes de virar loja de sapato feminino"
+    }
+  },
+
+  "bloco2_midia_paga": {
+    "fonte": "mcp ads_library_search, page_ids=[101273125559540]",
+    "ads_ativos_confirmados": 42,
+    "ads_historico_informado_pelo_usuario": 208,
+    "taxa_sobrevivencia_informada": "20%",
+    "janela_dias_ativos": 27.99,
+    "ads_por_dia": 1.5,
+    "titulos_unicos_no_conjunto_ativo": 7,
+    "fator_duplicacao": 6.0,
+    "observacao_duplicacao": "Cada criativo ativo roda sob ~6 ad IDs distintos em media (mesmo titulo/link, IDs diferentes) — padrao tipico de teste de posicionamento/publico ou Advantage+ criando multiplas entradas para o mesmo creative, nao 42 criativos unicos.",
+    "top_longevidade_vencedores_provaveis": [
+      {
+        "titulo": "Women's Breathable Cutout Comfort Mules – Lightweight Slip-On Walking Clogs",
+        "criacao": "2026-07-07",
+        "dias_rodando": 28,
+        "ad_id": "27993777540215676",
+        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=27993777540215676",
+        "angulo": "Mule vazado/respiravel, foco em conforto + facilidade de calcar (slip-on), e o criativo mais antigo ainda ativo — provavel vencedor evergreen atual"
+      },
+      {
+        "titulo": "Vintage Triple Strap Mary Jane Flats – Round Toe Fall Shoes for Women",
+        "criacao": "2026-07-28",
+        "dias_rodando": 7,
+        "ad_id": "859515610378850",
+        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=859515610378850",
+        "angulo": "Estetica vintage/retro (Mary Jane com 3 tiras) + gatilho sazonal 'Fall' (outono) — produto campeao citado no briefing"
+      },
+      {
+        "titulo": "Bohemian Beaded Mary Jane Flats – Vintage Soft Sole Comfort Shoes for Women",
+        "criacao": "2026-07-31",
+        "dias_rodando": 4,
+        "ad_id": "850284951356109",
+        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=850284951356109",
+        "angulo": "Variacao boho/artesanal da mesma familia Mary Jane vintage"
+      },
+      {
+        "titulo": "Women's Vintage Bow Ballet Flats",
+        "criacao": "2026-07-31",
+        "dias_rodando": 4,
+        "ad_id": "1283989114791381",
+        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1283989114791381",
+        "angulo": "Sapatilha balé com laco, mesma estetica vintage/feminina"
+      },
+      {
+        "titulo": "Women's Warm Slip-On Winter Shoes – Soft Lining, Lightweight & Supportive; Women's Comfortable Embroidered Walking Flats-Autumn Vintage Floral Flats; Women's Retro Floral Embroidery Shoes",
+        "criacao": "2026-08-03 (lote lancado em bloco, refrescado novamente em 2026-08-04)",
+        "dias_rodando": "1-2",
+        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1000116932982784",
+        "angulo": "Leque de testes recentes: inverno/forro quente, bordado floral outonal, sapato retro floral — testagem ativa de multiplas variantes visuais da mesma proposta 'conforto + estetica vintage'"
+      }
+    ],
+    "achado_importante": "O produto 'Summer Comfort Sandals cross-strap', citado no briefing como campeao observado anteriormente (pesquisa Clogs Conforto), NAO aparece no conjunto de 42 ads ATIVOS atuais. Busca historica (ad_active_status=ALL) encontrou uma familia de anuncios similares — 'Women's Summer Wedge Sandals – New Arrival Comfort Slip-Ons' — mas com ad_creation_time entre 2025-09-20 e 2025-09-24, ja INATIVOS ha quase um ano. Ou seja, o angulo de sandalia de verao ja girou e foi substituido pela familia Mary Jane/Mules/vintage como atual foco de teste.",
+    "titulos_unicos_lista_completa": [
+      "Women's Breathable Cutout Comfort Mules – Lightweight Slip-On Walking Clogs",
+      "Vintage Triple Strap Mary Jane Flats – Round Toe Fall Shoes for Women",
+      "Bohemian Beaded Mary Jane Flats – Vintage Soft Sole Comfort Shoes for Women",
+      "Women's Vintage Bow Ballet Flats",
+      "Women's Warm Slip-On Winter Shoes – Soft Lining, Lightweight & Supportive",
+      "Women's Comfortable Embroidered Walking Flats-Autumn Vintage Floral Flats",
+      "Women's Retro Floral Embroidery Shoes"
+    ],
+    "google_ads_transparency": "Rodado via gads-transparency.js — resultado: dritnow.com NAO anuncia no Google Ads (contador = 0, confirmado). Canal exclusivo de midia paga e Meta."
+  },
+
+  "bloco4_catalogo": {
+    "fonte": "sitemap_products_1.xml (products.json bloqueado/404 por ser Shopline, nao Shopify)",
+    "numero_produtos_unicos_sitemap": 353,
+    "amostra_precos_verificada_individualmente": [
+      { "produto": "Women's Summer Comfort Sandals – Lightweight Cross Strap Walking Shoes", "preco_usd": 29.99, "compare_at_usd": 55.99, "desconto_pct": 46.4 },
+      { "produto": "Vintage Triple Strap Mary Jane Flats – Round Toe Fall Shoes for Women", "preco_usd": 29.99, "compare_at_usd": 55.99, "desconto_pct": 46.4 },
+      { "produto": "Women's Comfort Velcro Orthopedic Sandals", "preco_usd": 29.99, "compare_at_usd": 59.00, "desconto_pct": 49.2 },
+      { "produto": "Express Shipping-$9.99 (produto de bump, nao e calcado)", "preco_usd": 9.99, "compare_at_usd": null, "desconto_pct": null }
+    ],
+    "padrao_de_preco": "Catalogo aparenta ser MONO-PRECO: praticamente todos os itens principais (visto tambem na grade da home, ~24 produtos amostrados visualmente) sao vendidos a ~$29.99 com compare-at entre $55.99 e $59.00 (44-49% off). Excecao e o produto de bump 'Express Shipping' a $9.99.",
+    "vendor_product_type_estruturado": "NAO obtido — dependeria do endpoint products.json, que esta bloqueado nessa plataforma",
+    "collections_atuais_relevantes_ao_nicho": ["best-seller", "new-arrivals", "shoes", "winter-shoes", "winter"],
+    "collections_orfas_outros_nichos": ["gardening", "home-improvement", "kitchen", "garden-ornaments", "mother's-day", "halloween", "merry-chrismas", "mug", "iphone-case", "2026-calendar", "🍀gnome"]
+  },
+
+  "bloco5_oferta": {
+    "fonte": "WebFetch bloqueado por Cloudflare (403); dados extraidos via curl com User-Agent de navegador + screenshots Playwright da home e da PDP campea (Vintage Triple Strap Mary Jane Flats)",
+    "preco_pdp_campea": "R$152,38 BRL (~US$29,99) vs R$254,63 BRL riscado (~US$55,99) — Save $26 / ~46% off",
+    "headline_pdp": "Comfortable, perfect fit, arch support design, relief plantar fasciitis.",
+    "promessa": "Walk in the clouds, take you away from the crowd | #1 Highest quality | Non-slip | Posture correction | Even pressure distribution",
+    "claims_de_produto": [
+      "THREE-ARCH SUPPORT (suporte de tres arcos)",
+      "Anatomical orthotic insole / cushioning sole with air pockets",
+      "Corrects posture, relieves plantar fasciitis pain",
+      "90 day guarantee (mencionado no rodape da descricao)"
+    ],
+    "inconsistencia_de_politica_encontrada": "A mesma secao de descricao promete simultaneamente 'return policy within 15 days' E '90 day guarantee' — textos de garantia conflitantes, tipico de copy de template nao revisada.",
+    "bundle_desconto_por_quantidade": "Buy 2 get 5% off · Buy 4 get 10-15% off (o topo da PDP mostra 'Buy 4 get 15% OFF', mas dentro do drawer do carrinho aparece 'Buy 4 get 10% OFF' — inconsistencia entre os dois textos)",
+    "frete_gratis_a_partir_de": "US$49 (banner fixo no topo do site)",
+    "urgencia": {
+      "real": "Countdown timer ativo dentro do carrinho: 'Hurry up! Sale Ends in 19:39:47'",
+      "falsa_ou_permanente": "Banners na home com prazos fixos distantes: 'UP TO 35% OFF – DEADLINE: NOV 30TH' e 'UP TO 40% OFF – DEADLINE: DEC 30TH'",
+      "prova_social_de_pressao": "Widget 'X Visitors are browsing our store' (60 no momento da captura) + popup rotativo de compra recente por cidade"
+    },
+    "parcelamento_bnpl": "NAO encontrado Klarna/Afterpay/Shop Pay/Sezzle — bandeiras aceitas no rodape: Visa, Mastercard, Maestro, Visa Electron, JCB, PayPal (+ 2 icones nao identificados)",
+    "prazo_de_envio_declarado": "NAO visualizado diretamente na PDP; existe pagina dedicada /pages/shipping-delivery no sitemap, nao aberta em detalhe",
+    "screenshots": ["dritnow-home.jpg", "dritnow-pdp.jpg", "dritnow-carrinho.jpg"]
+  },
+
+  "bloco6_prova_social": {
+    "json_ld_pdp_campea_1_summer_sandals": { "ratingValue": "0", "reviewCount": "0" },
+    "json_ld_pdp_campea_2_mary_jane": { "ratingValue": "0", "reviewCount": "0" },
+    "confirmacao_visual": "Screenshot da PDP mostra literalmente 'Write your first review' abaixo do produto — confirma que sao 0 reviews reais nesse SKU, apesar de ser o criativo com ad ativo ha ate 28 dias.",
+    "pedidos_estimados": "Nao calculavel pelo metodo reviews/1-3% — nao ha reviews publicas no proprio site nos produtos campeoes analisados.",
+    "reputacao_externa_fontes_terceiras": {
+      "trustpilot": "27 avaliacoes, majoritariamente NEGATIVAS — reclamacoes de pedido nao entregue, cobranca sem rastreio real, reembolso de politica de 30 dias 'no questions asked' negado, suporte sem resposta",
+      "scamdoc": "Trust score de 1% (muito baixo)",
+      "scam_detector": "Classificado como 'Suspicious'/provavel golpe; cita razao social nao verificavel (HONG KONG JIHUAN ELECTRONIC COMMERCE)",
+      "reclamacoes_de_produto_citadas": "Sapatos chegaram em 'material vinilico barato' e tamanho errado; empresa ofereceu apenas 10% de reembolso em vez de devolucao integral"
+    },
+    "cruzamento_de_datas_vs_alegacao": "Site (texto de template) alega fundacao em 2018; Facebook da marca alega fundacao em 2020; nenhuma das duas alegacoes bate com o dominio (Wayback 2022) nem com o inicio do nicho atual de calcado (sitemap de produtos so tem lastmod a partir de 2024-10). Inconsistente em toda parte — sinal de operacao serial que reaproveita texto institucional generico."
+  },
+
+  "bloco7_funil": {
+    "sitemap_paginas": [
+      "/pages/shipping-delivery", "/pages/faqs", "/pages/about-us", "/pages/return-refund-policy",
+      "/pages/terms-conditions", "/pages/track-your-package", "/pages/contact-us", "/pages/privacy-policy",
+      "/pages/notice-on-delayed-delivery-of-logistics", "/pages/get-your-discount-code", "/pages/back-orders", "/pages/order-tracking"
+    ],
+    "advertorial_ou_quiz_dedicado": "NAO encontrado no sitemap — funil e loja direta (anuncio -> PDP -> carrinho -> checkout), sem pagina de pre-venda separada",
+    "bump_identificado": "Produto avulso 'Express Shipping-$9.99' vendido como item de catalogo — funciona como order bump de frete expresso oferecido separadamente",
+    "upsell_no_carrinho": "Drawer nativo Shopline mostra progress bar 'Buy X more to get Y% off' (desconto por quantidade) + campo de cupom, dentro do proprio carrinho lateral",
+    "checkout_completo": "NAO executado (nao solicitado pela tarefa); carrinho testado via automacao Playwright (adicionar ao carrinho funcionou e revelou os elementos acima)"
+  },
+
+  "bloco8_tech": {
+    "plataforma": "Shopline (myshopline.com) — confirmado por cookies e por todos os assets do CDN",
+    "meta_pixel_id": "1349081218932044",
+    "meta_pixel_observacao": "NAO aparece no HTML estatico (curl) porque o Shopline carrega pixels via webPixelsManager dinamico; obtido por sniffing de rede com Playwright (requisicoes para facebook.com/tr e connect.facebook.net/signals/config/1349081218932044). Advanced Matching ativo (parametro 'hme' = e-mail hasheado).",
+    "pinterest_tag_id": "2614113701105",
+    "pinterest_observacao": "Visivel tanto no HTML estatico (pintrk) quanto confirmado via sniffing de rede (ct.pinterest.com)",
+    "nao_encontrados": [
+      "Klaviyo", "Judge.me", "Loox", "Yotpo", "Okendo", "Stamped", "Vitals", "TripleWhale",
+      "Gorgias", "Klarna", "Afterpay", "Shop Pay", "Recharge", "Bold", "Hotjar", "Clarity",
+      "TikTok Pixel", "Snapchat Pixel", "GTM/gtag"
+    ],
+    "apps_nativos_shopline_detectados": [
+      "plugin-product-comment (reviews nativo, sem app terceirizado)",
+      "sales-cart / sales-popup-plugin / sales-pop-plugin / sales-gift-plugin (popups de venda/prova social)",
+      "cart-upsell-plugin (upsell no carrinho)",
+      "discount-style-plugin",
+      "all-in-one-plugin",
+      "conversionBooster / promotionLabel"
+    ]
+  },
+
+  "bloco9_social": {
+    "links_no_site": "NENHUM link de rede social no header/footer do site (sem Instagram, Facebook, TikTok, YouTube ou Pinterest visivel para o visitante)",
+    "presenca_externa_encontrada_via_busca": {
+      "facebook": "facebook.com/p/Dritnow-100071243474043/ — 2.168 curtidas",
+      "conteudo_do_facebook": "Contem videos de produtos SEM relacao com calcado (ex.: 'Texas Fence Fixer', 'EDC Pocket Utility Knife') — evidencia visual de pivot de nicho da mesma pagina/pixel",
+      "instagram_proprio": "Nao identificado",
+      "tiktok_proprio": "Nao identificado"
+    }
+  },
+
+  "bloco10_visual": {
+    "origem_das_imagens": "Nomes de arquivo no CDN Shopline seguem padrao de catalogo de fornecedor (ex.: 'SKU-06-11.jpeg', '-08-27.jpeg', '10001-520.jpeg', '87457e94-5e88-43b3-9a2c-31199d0aee5a-(1).png') — SEM nenhum padrao de imagem gerada por IA (nao ha 'nano-banana', 'hf_', 'ChatGPT_Image'). Sao fotos reais de produto/modelo, provavelmente fornecidas pelo fornecedor/fabrica.",
+    "estilo_fotografico": "Modelo real usando o calcado em cenario lifestyle externo (varanda de madeira com tapete, escadas) no hero da home; fotos de produto na PDP tambem usam modelo real em cenario natural/externo (tapete de fibra, chao de madeira)."
+  },
+
+  "bloco12_voz_mercado": {
+    "fonte_comparavel_amazon_walmart": "PowerStep ArchWear Orthotic Sandals — 4,3 estrelas em 424 avaliacoes; feedback recorrente: 'sufficient support for comfortable wear' mas tambem dor inicial de adaptacao ('after wearing them for several hours her feet ached, but after a week her feet became used to the support')",
+    "reclamacoes_recorrentes_em_sandalias_de_conforto_genericas": [
+      "'runs narrow even in the wide size' — Comfortiva Reading (Zappos)",
+      "'arch support too flat, no longer believes arch support is important' — Keen Rose Sandals (Zappos)",
+      "'built-in arch support too uncomfortable' para quem tem pe chato — Finn Comfort Sylt Soft (Zappos)",
+      "Padrao positivo quando bate: sandalia funciona bem para pe estreito/arco alto quando o cliente pede numeracao menor (Taos Footwear The Show)"
+    ],
+    "desejo_central_do_mercado": "Suporte de arco real (nao raso, nao 'forcado/obstrutivo') que alivie dor de fascite plantar sem desconforto de adaptacao longo — exatamente o ponto que o angulo 'THREE-ARCH SUPPORT / relief plantar fasciitis' do Dritnow tenta capturar.",
+    "fontes": [
+      "https://www.forbes.com/sites/forbes-personal-shopper/article/the-best-sandals-for-plantar-fasciitis/",
+      "https://www.zappos.com/product/review/8654601 (Comfortiva Reading)",
+      "https://www.zappos.com/product/review/8075415 (KEEN Rose)",
+      "https://www.zappos.com/product/review/101093 (Finn Comfort Sylt Soft)",
+      "https://www.zappos.com/product/review/9483009 (Taos Footwear The Show)"
+    ]
+  },
+
+  "reputacao_externa_resumo": {
+    "achado_critico": "Dritnow tem forte sinal de operacao de baixa idoneidade: Trustpilot com 27 reviews majoritariamente negativas, ScamDoc trust score de 1%, Scam Detector classificando como suspeito, aliases anteriores (WILDVOY, ECOSUSIINC) e reclamacoes de reembolso parcial/nao-entrega. Isso coexiste com volume real de midia paga ativa (42 ads, ritmo de 1,5 anuncios/dia) — ou seja, a operacao continua rodando trafego apesar da reputacao ruim, padrao classico de loja dropship 'queima e roda' que pivota de nicho e de nome quando a reputacao degrada.",
+    "fontes": [
+      "https://www.scam-detector.com/validator/dritnow-com-review/",
+      "https://www.scamdoc.com/view/949554",
+      "https://www.trustpilot.com/review/dritnow.com",
+      "https://www.facebook.com/p/Dritnow-100071243474043/"
+    ]
+  },
+
+  "dados_nao_obtidos": [
+    {
+      "dado": "products.json / catalogo estruturado via API (vendor, product_type, todas as variantes)",
+      "motivo": "Loja roda em Shopline, nao Shopify — endpoint /products.json nao existe (retorna 403 sem UA, 404 com UA de navegador)",
+      "tentativas": ["curl direto", "curl com User-Agent de navegador Chrome", "tentativa de /collections/best-seller/products.json (mesmo padrao, nao tentado por já ter confirmado que o endpoint Shopify nao existe na plataforma)"]
+    },
+    {
+      "dado": "Endereco fisico/legal completo da empresa",
+      "motivo": "Nao publicado nas paginas proprias do site (so e-mail e formulario)",
+      "tentativas": ["WebFetch em /pages/contact-us (bloqueado por Cloudflare, 403)", "curl com UA de navegador + grep no HTML (sem endereco)", "WebFetch em /pages/about-us (bloqueado por Cloudflare, 403)", "busca externa (scam-detector cita razao social nao verificavel)"]
+    },
+    {
+      "dado": "Prazo de envio explicito em dias na PDP",
+      "motivo": "Nao aparece na PDP nem no drawer de carrinho capturados; pagina dedicada existe (/pages/shipping-delivery) mas nao foi aberta em detalhe por orcamento de tempo",
+      "tentativas": ["Screenshot completo da PDP e do carrinho (nao contem essa informacao)"]
+    },
+    {
+      "dado": "Checkout completo (frete real por pais, metodo de pagamento final)",
+      "motivo": "Fora do escopo pedido pela tarefa (nao solicitado)",
+      "tentativas": []
+    },
+    {
+      "dado": "WebFetch direto em qualquer URL do dominio",
+      "motivo": "Cloudflare bloqueia com 403 tanto a ferramenta WebFetch quanto curl sem User-Agent de navegador",
+      "tentativas": ["WebFetch em /pages/contact-us (403)", "WebFetch em /pages/about-us (403)", "contornado com sucesso via curl + User-Agent de navegador Chrome para todas as paginas necessarias"]
+    }
+  ]
+}

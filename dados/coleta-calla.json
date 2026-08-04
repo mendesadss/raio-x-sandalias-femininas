@@ -1,0 +1,76 @@
+{
+  "loja": "Calla Shoes",
+  "dominio": "callashoes.com",
+  "tipo": "MARCA REAL (produção própria) - teto de veredito OBSERVAR, nunca MODELAR",
+  "coletado_em": "2026-08-04",
+  "identificacao": {
+    "fundacao": "2016",
+    "anos_de_mercado": "~10 anos (2016-2026)",
+    "fundadora": "Jennifer Bailey",
+    "historia_origem": "Bailey é sofredora de bunion desde sempre. O estopim foi não conseguir achar um salto confortável pro próprio casamento por causa do bunion; fundou a marca grávida do segundo filho, num momento em que tinha acabado de perder o emprego (layoff durante a licença-maternidade).",
+    "sede": "Newton-le-Willows, Reino Unido (design em inglaterra)",
+    "producao": "Fabricação artesanal em Porto, Portugal ('handmade in Portugal by master shoemakers'), couro europeu (kid leather)",
+    "alcance": "Site cita atender clientes em 50+ países (texto institucional, possivelmente datado)",
+    "premio": "Oprah Daily 2025 Footwear O-Wards: o modelo Rebecca Loafer (Neutral Leather) venceu 'Best for Work' na categoria 'Best for Bunions'. É prêmio de marca/linha, não específico de sandália.",
+    "posicionamento_meta_ads": "Nome da fan page no Meta Ads Library: 'Calla - luxury comfort footwear' (page_id 819330194828569) - confirma o posicionamento 'luxury comfort' já citado no brief.",
+    "operacao_paga_real": "MESMO sendo marca com fábrica própria, roda tráfego pago pesado: 214 anúncios ativos globalmente, 89 ativos rodando nos EUA (moeda USD confirmada), 746 anúncios veiculados no histórico total. Ou seja: nicho de bunion/comfort shoes sustenta operação de Meta Ads em escala mesmo pra marca estabelecida - não é um mercado saturado a ponto de ninguém mais anunciar."
+  },
+  "catalogo_oferta": {
+    "estrutura": "Duas linhas de sandália distintas na loja: (1) coleção 'comfy-sandals' (46 produtos) = sandálias de salto/ocasião, ex. 'Emily' com salto de 3.5 polegadas, preço $119-349, média $255; (2) coleção 'sandals' (22 produtos na API, 93 listados no site incluindo variações de filtro) = sandálias RASAS pra bunion/pé largo ('Flat Summer', 'Espadrille', 'Wedge Summer'), preço $96-299, média $211.64.",
+    "ticket": "Ticket alto/premium em toda a linha. Nenhum produto de sandália abaixo de $96. A linha 'flat sandal' do nicho bunion vai de $139 a $299.",
+    "produto_campeao_tag_oficial_best_seller": {
+      "nome": "Emily - Black Leather / High-Shine Silver Leather Heeled Sandals",
+      "preco": "$299.00",
+      "observacao": "É sandália de SALTO (3.5in) pra ocasião formal, não a sandália rasa do nicho 'comfort/bunion' que é o foco desta pesquisa. Tem 2 colorways com a tag best-seller."
+    },
+    "produto_campeao_flagship_do_nicho_flat_sandal": {
+      "nome": "Ruby",
+      "preco": "$279-299 conforme a cor",
+      "colorways": 7,
+      "observacao": "Não tem a tag 'best-seller' no feed, mas é disparado o modelo com mais variação de cor da linha de sandália rasa (7 cores vs 1-3 dos demais), com o preço mais alto da linha - é o modelo-âncora/flagship da categoria bunion-sandal."
+    }
+  },
+  "anatomia_vencedor": {
+    "produto_analisado": "Ruby (flagship da linha de sandália rasa pra bunion)",
+    "headline_categoria": "Women's Sandals for Bunions & Problem Feet",
+    "subheadline_promessa": "Breezy, beautiful, and built for comfort! Sunshine-ready sandals you'll love! Made with premium materials for a soft, cushioned feel - perfect for wide feet & bunions.",
+    "headline_produto": "Comfy [Cor] Leather Sandals for Bunions and Wide Feet",
+    "copy_produto_literal": "If you've ever wanted to wear a pair of 'barely there' sandals but knew that it was impossible because your bunion would be exposed for all to see - then we have the solution with the 'Ruby'... The cleverly positioned strap will cover bunions perfectly and the arch supported, cushioned insole will make sure your feet are comfy all day.",
+    "angulo_central": "Resolver o conflito 'sandália bonita e minimalista' vs 'esconder o bunion'. A promessa não é só conforto genérico, é permitir que a mulher use um modelo de sandália que ela achava impossível de usar (barely-there/tiras finas) por causa da deformidade.",
+    "mecanismo_nomeado": "'Hidden moleskin hallux panel' - um forro de moleskin escondido especificamente na região do hallux (dedão/bunion), somado a 'arch supported cushioned insole' e 'strategically positioned strap' que cobre o bunion. É uma feature com nome próprio, quase uma micro-tecnologia proprietária - dá pra copiar a estrutura (nomear um componente específico do produto) mesmo sem ter o mecanismo real.",
+    "sistema_de_largura": "Numeração própria de largura W-WW (wide/extra wide) em vez de apenas 'wide fit' genérico - linguagem técnica que sinaliza precisão médica/ortopédica.",
+    "prova_de_autoridade": "'Approved by podiatrists' (selo citado na página de categoria) + prêmio Oprah Daily O-Wards (nível de marca) + fabricação artesanal em Portugal citada como prova de qualidade.",
+    "camada_educacional_seo_confianca": [
+      "Why are normal sandals bad for bunions?",
+      "What sandals can you wear if you have bunions?",
+      "Can bunions be corrected with sandals?"
+    ],
+    "extensao_da_promessa": "Página de categoria expande o público além de bunion: 'Some women also find these sandals help with pain due to plantar fasciitis, swollen feet, flat feet, hammertoes, bunionettes, and hallux rigidus' - uma promessa central (bunion) que se estende pra vários problemas de pé adjacentes, ampliando o TAM sem trocar de produto."
+  },
+  "prova_social": {
+    "rating_produto_ruby_cognac": "4.3 estrelas / 7 reviews (schema.org aggregateRating na PDP - amostra pequena, é rating por SKU/cor individual, não da marca)",
+    "trustpilot_callashoes_co_uk": "~4 estrelas, número de reviews varia por fonte consultada (32 citado numa fonte, 18 noutra) - sinal de que a nota é sólida mas o volume de review não é gigante pra uma marca de 10 anos",
+    "premio_imprensa": "Oprah Daily 2025 Footwear O-Wards (categoria Best for Bunions, modelo Rebecca Loafer)",
+    "alcance_declarado": "50+ países atendidos (texto institucional do site, não verificado)"
+  },
+  "voz_mercado": {
+    "elogios_literais": [
+      "'like clouds for your feet' (sobre conforto pra bunion/pé largo)",
+      "'super comfy... removable soles and stylish design' (cliente que comprou 3 pares)",
+      "'make my wide feet appear slimmer' (sobre o design da sandália Ruby especificamente)"
+    ],
+    "objecoes_literais": [
+      "'very expensive, very uncomfortable, hurt immediately on first outing' - preço alto combinado com decepção de conforto logo no primeiro uso",
+      "'incredibly thin/unpadded soles' - reclamação de sola fina apesar da promessa de acolchoamento",
+      "sola desgasta mais rápido que o esperado após alguns meses de uso; caimento inconsistente (salto solto atrás, apertado na frente)",
+      "prazo de envio longo e disponibilidade de tamanho limitada (loja é UK-based, fricção de logística pra fora do Reino Unido)"
+    ],
+    "leitura": "O maior risco de percepção da marca não é o ângulo (bunion/wide-feet é validado e ressoa), é a entrega física: preço premium ($150-300) cria expectativa alta de conforto que uma parte dos clientes sente que não foi cumprida. Isso é uma oportunidade de ângulo pro mentorado: prometer o mesmo conforto/discrição pro bunion com prova mais crível de acolchoamento (e não cobrar ticket de marca de nicho médico britânica)."
+  },
+  "dados_nao_obtidos": [
+    "Contagem exata e confiável do catálogo total (products.json via API retornou 244 produtos ativos; a página de collection 'all' do site indica 456 - divergência não investigada a fundo por ser dado secundário)",
+    "Volume de tráfego do site (SimilarWeb/SEMrush não consultado, fora do escopo desta coleta leve)",
+    "Detalhe de segmentação/país predominante dos 89 anúncios ativos nos EUA (não abri os criativos individuais, só a contagem e os títulos)",
+    "Confirmação em primeira mão de reviews no Reddit (busca não trouxe threads específicos sobre Calla; a voz de mercado usada veio de Trustpilot/agregadores)"
+  ]
+}

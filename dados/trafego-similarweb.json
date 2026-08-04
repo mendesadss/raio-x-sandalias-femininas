@@ -1,0 +1,124 @@
+{
+ "dritnow.com": {
+  "visitas": "12K",
+  "rankGlobal": "2,118,833",
+  "rankPais": "535,992",
+  "rankCategoria": "778",
+  "bounce": "92.59%",
+  "pagesPerVisit": "1.38",
+  "duracao": "00:00:06",
+  "rank3mAtras": "2,689,038",
+  "rankAtual": "2,118,833",
+  "paises": [
+   {
+    "pais": "United States",
+    "pct": "100%"
+   }
+  ],
+  "status": "OK",
+  "print": "prints/sw-dritnow_com.jpg",
+  "dominio": "dritnow.com"
+ },
+ "solesocietyhub.com": {
+  "visitas": "20K",
+  "rankGlobal": "11,012,969",
+  "rankPais": null,
+  "rankCategoria": null,
+  "bounce": "48.01%",
+  "pagesPerVisit": "1.24",
+  "duracao": "00:00:02",
+  "paises": [
+   {
+    "pais": "United States",
+    "pct": "81.21%"
+   },
+   {
+    "pais": "Canada",
+    "pct": "18.79%"
+   }
+  ],
+  "status": "OK",
+  "print": "prints/sw-solesocietyhub_com.jpg",
+  "dominio": "solesocietyhub.com"
+ },
+ "bijone.com": {
+  "status": "ERRO: page.evaluate: Execution context was destroyed, most likely because of",
+  "dominio": "bijone.com"
+ },
+ "elunvo.com": {
+  "visitas": null,
+  "rankGlobal": null,
+  "rankPais": null,
+  "rankCategoria": null,
+  "bounce": null,
+  "pagesPerVisit": null,
+  "duracao": null,
+  "status": "SEM DADOS",
+  "print": "prints/sw-elunvo_com.jpg",
+  "dominio": "elunvo.com"
+ },
+ "graceease.com": {
+  "visitas": "20K",
+  "rankGlobal": null,
+  "rankPais": null,
+  "rankCategoria": null,
+  "bounce": null,
+  "pagesPerVisit": null,
+  "duracao": null,
+  "status": "OK",
+  "print": "prints/sw-graceease_com.jpg",
+  "dominio": "graceease.com"
+ },
+ "coastavelle.com": {
+  "visitas": null,
+  "rankGlobal": null,
+  "rankPais": null,
+  "rankCategoria": null,
+  "bounce": null,
+  "pagesPerVisit": null,
+  "duracao": null,
+  "status": "SEM DADOS",
+  "print": "prints/sw-coastavelle_com.jpg",
+  "dominio": "coastavelle.com"
+ },
+ "callashoes.com": {
+  "visitas": "40.5K",
+  "rankGlobal": "763,819",
+  "rankPais": "187,444",
+  "rankCategoria": "5,249",
+  "bounce": "56%",
+  "pagesPerVisit": "1.98",
+  "duracao": "00:00:47",
+  "rank3mAtras": "777,189",
+  "rankAtual": "763,819",
+  "paises": [
+   {
+    "pais": "United States",
+    "pct": "86.85%"
+   },
+   {
+    "pais": "United Kingdom",
+    "pct": "4.31%"
+   },
+   {
+    "pais": "Canada",
+    "pct": "3.93%"
+   },
+   {
+    "pais": "Netherlands",
+    "pct": "2.72%"
+   },
+   {
+    "pais": "Pakistan",
+    "pct": "1.82%"
+   },
+   {
+    "pais": "Others",
+    "pct": "0.38%"
+   }
+  ],
+  "status": "OK",
+  "print": "prints/sw-callashoes_com.jpg",
+  "dominio": "callashoes.com"
+ }
+}

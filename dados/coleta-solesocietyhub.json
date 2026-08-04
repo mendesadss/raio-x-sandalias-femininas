@@ -1,0 +1,196 @@
+{
+  "loja": "Solesocietyhub",
+  "dominio": "solesocietyhub.com",
+  "page_id_meta": "639626562577958",
+  "data_coleta": "2026-08-04",
+  "FORA_DO_ESCOPO": true,
+  "motivo_fora_do_escopo": "Catalogo real (239 produtos, via sitemap_products_1.xml) e uma loja generica de calcado de conforto DOMINADA por produtos MASCULINOS (booth/loafer/oxford/sneaker masculino = maioria esmagadora do catalogo; contagem por keyword no handle: 'mens'/'men-' aparece em ~172 URLs vs 'womens'/'women-' em ~18). A colecao 'Women Shoes' tem so 21 itens (quase todos loafer/sneaker/tenis ortopedico feminino) e dentro dela existe APENAS 1 sandalia feminina de verdade: 'Women's Hollow Leather Wide Toe Box Wedge Sandals' (US$39.99). Os outros 7 produtos com 'sandal' no handle sao MASCULINOS. O produto cujo handle menciona 'heel-pain-relief' ('proven-plantar-fasciitis-arch-support-foot-and-heel-pain-relief') na verdade abre como 'New Collection 2026 - Men's Waterproof and Breathable Orthopedic Shoes' -- e um SAPATO MASCULINO, nao uma sandalia nem um insole feminino. O angulo de anuncio 'Love Heels Again' nao corresponde a nenhum produto literal de salto/heel no catalogo (unico match de 'heel' e esse sapato masculino). Ou seja: a loja NAO e uma especialista em sandalia feminina -- e uma operacao ampla de dropship de calcado de conforto/ortopedico, com foco real em botas e mocassins masculinos, testando dezenas de angulos e produtos (inclusive 'sandalia feminina') via Meta Ads sem que isso reflita o produto/nicho principal da loja. Os dados abaixo foram coletados e sao factuais, mas NAO devem ser usados como benchmark do nicho 'sandalias femininas' -- servem no maximo como evidencia de padrao operacional (mídia paga em volume massivo, catalogo template, plataforma ShopLine) para a secao de mercado/oportunidade.",
+  "bloco1_identificacao": {
+    "http_status_curl_default_ua": "403 Forbidden (bloqueado pelo Cloudflare Bot Management -- cookie __cf_bm, sem UA de navegador)",
+    "http_status_browser_ua": "200 OK (com User-Agent Chrome desktop)",
+    "servidor": "Cloudflare (CF-RAY presente, HSTS ativo, HTTP/3 via alt-svc)",
+    "wayback_primeira_captura": "2025-11-26T22:57:20Z (timestamp 20251126225720)",
+    "idade_dominio_estimada": "~8 meses (nov/2025 a ago/2026)",
+    "plataforma_ecommerce": "SHOPLINE (NAO e Shopify) -- confirmado em 2 fontes independentes: (1) robots.txt tem o comentario literal '#we use Shopline as our ecommerce platform'; (2) a pagina de bloqueio do Cloudflare, quando acessada sem UA de navegador, revela o dominio real por tras do CDN: 'myshopline.shop'. Isso explica por que /products.json (rota Shopify) nao retorna JSON valido -- essa rota nao existe no ShopLine.",
+    "merchant_id_shopline": "2011350432",
+    "nome_empresa_declarado": "Solesocietyhub",
+    "endereco_declarado": "Pagina /pages/contact-us declara escritorio principal em 'Nancy, France' com logistica em EUA/Asia/Europa -- MAS este texto e boilerplate de template NAO editado: fala em 'a team... passionate about the gardening and everything that revolves around the green world', 'attachment to the green world', e cita a marca 'Norater' (nome de outra empresa, nao relacionada a calcados). Ou seja, a pagina Sobre/Contato inteira foi copiada de um template de e-commerce de JARDINAGEM e nunca foi customizada -- o endereco na Franca nao tem credibilidade nenhuma.",
+    "email_suporte": "support@solesocietyhub.com",
+    "copyright_rodape": "© 2026 | Solesocietyhub",
+    "evidencia_adicional_template_clonado": "Na PDP da sandalia feminina (unico produto real do nicho), o texto de politica de frete/devolucao residual diz 'Thank you for shopping at shoeeszone' e cita e-mail 'service@shoeeszone.co' -- outro nome de loja (shoeeszone) deixado no template, reforcando que o site foi montado a partir de um template generico de calcado reaproveitado em multiplas lojas, com pouquissima curadoria de conteudo."
+  },
+  "bloco2_midia_paga": {
+    "metodo": "mcp ads_library_search, page_ids=[639626562577958], ad_active_status=ACTIVE, limit=50 (maximo da ferramenta)",
+    "ativos_totais_confirmados_pelo_usuario": 78,
+    "amostra_coletada": 50,
+    "historico_total_ads_conhecido": 57044,
+    "taxa_sobrevivencia": "0.14% (78/57044) -- extremamente baixa",
+    "janela_criacao_amostra": {
+      "mais_antigo": "2026-07-31T08:26:53Z",
+      "mais_recente": "2026-08-04T16:16:49Z",
+      "janela_dias": 4.33,
+      "interpretacao": "TODOS os 50 anuncios ativos amostrados foram criados dentro de uma janela de ~4,3 dias (ultima semana). Combinado com o historico de 57 mil anuncios e sobrevivencia de 0,14%, isso indica uma operacao de teste de criativos em VOLUME MASSIVO E CONTINUO (spray-and-test), nao uma campanha curada -- consistente com agencia de midia rodando duplicatas em escala, nao com uma marca especialista testando iteracoes de um produto."
+    },
+    "duplicacao": "Na amostra de 50 ads ativos, existem apenas ~11 titulos/copies unicos, cada um replicado em 4 a 8 IDs de anuncio diferentes com ad_creation_time quase identico (minutos de diferenca) -- fator de duplicacao ~4,5x. Isso e tipico de teste de multiplas combinacoes de publico/posicionamento com a MESMA copy, nao de iteracao criativa real.",
+    "angulos_e_ganchos_identificados": [
+      {"copy": "Don't just treat foot pain – prevent it. Eco-friendly, glue-free, and heavenly underfoot. Limited double discount: 5% off + free shipping on 2", "categoria_provavel": "insole/insert (linguagem 'glue-free' e tipica de insole, nao de calcado)", "id_exemplo": "27872928919014339", "snapshot": "https://www.facebook.com/ads/library/?id=27872928919014339"},
+      {"copy": "Love Heels Again – No Pain, All Gain. Get 5% off when you buy 2 pairs + ship for free!", "categoria_provavel": "sandalia/salto feminino (angulo do briefing) -- MAS sem produto literal 'heels' no catalogo; provavelmente aponta pra wedge sandal ou pro sapato ortopedico masculino mal rotulado", "id_exemplo": "1355858196082603", "snapshot": "https://www.facebook.com/ads/library/?id=1355858196082603"},
+      {"copy": "Best Sandals for Women with Bunions – Arch Support & Posture Correction. Buy 2 pairs: 5% off + free shipping!", "categoria_provavel": "sandalia feminina (o unico angulo que bate com o produto real 'Wedge Sandals')", "id_exemplo": "1557248515863316", "snapshot": "https://www.facebook.com/ads/library/?id=1557248515863316"},
+      {"copy": "The Most Comfortable Leather Wedge Sandals You'll Ever Own. Buy 2 pairs and enjoy an extra 5% off + free shipping!", "categoria_provavel": "sandalia feminina (wedge) -- bate com o produto real", "id_exemplo": "1571317177954129", "snapshot": "https://www.facebook.com/ads/library/?id=1571317177954129"},
+      {"copy": "Waterproof & Slip-Resistant Genuine Leather Boots | All-Day Comfort", "categoria_provavel": "bota (unissex/masculina)", "id_exemplo": "982882838124266", "snapshot": "https://www.facebook.com/ads/library/?id=982882838124266"},
+      {"copy": "The Last Loafers You'll Ever Buy.", "categoria_provavel": "mocassim masculino", "id_exemplo": "1376265747971701", "snapshot": "https://www.facebook.com/ads/library/?id=1376265747971701"},
+      {"copy": "Don't Miss Our Christmas Boot Bundle! Wide-Width, 100% Waterproof & Anti-Slip.", "categoria_provavel": "bota (sazonal)", "id_exemplo": "1781823016183789", "snapshot": "https://www.facebook.com/ads/library/?id=1781823016183789"},
+      {"copy": "Never Worry Wet Socks Again!", "categoria_provavel": "meias/impermeabilizacao (fora do escopo calcado)", "id_exemplo": "27587231674303367", "snapshot": "https://www.facebook.com/ads/library/?id=27587231674303367"},
+      {"copy": "No More Aching Arches — EXTRA 5% OFF + Free Shipping When You Buy 2 Pairs!", "categoria_provavel": "generico/insole", "id_exemplo": "2053098479426683", "snapshot": "https://www.facebook.com/ads/library/?id=2053098479426683"},
+      {"copy": "Walk on Clouds All Day – No More Aching Feet!", "categoria_provavel": "generico conforto", "id_exemplo": "1523640146175344", "snapshot": "https://www.facebook.com/ads/library/?id=1523640146175344"},
+      {"copy": "Step into Comfort, Save in Style! 5% OFF 2 Pairs, 10% OFF 3 Pairs — Today Only!", "categoria_provavel": "generico", "id_exemplo": "1381465107382882", "snapshot": "https://www.facebook.com/ads/library/?id=1381465107382882"}
+    ],
+    "criativos_maior_longevidade_na_amostra": [
+      {"copy": "Walk on Clouds All Day – No More Aching Feet!", "ad_creation_time": "2026-07-31T08:26:53Z", "id": "37694802003467220", "snapshot": "https://www.facebook.com/ads/library/?id=37694802003467220"},
+      {"copy": "No More Aching Arches — EXTRA 5% OFF...", "ad_creation_time": "2026-07-31T08:52:21Z", "id": "4424951361080683", "snapshot": "https://www.facebook.com/ads/library/?id=4424951361080683"}
+    ],
+    "observacao": "Mesmo os 'vencedores' (maior longevidade) sao angulos GENERICOS de conforto/dor no pe, nao especificos de sandalia feminina -- reforca que o angulo sandalia e um entre varios testados, nao o carro-chefe."
+  },
+  "bloco4_catalogo": {
+    "plataforma": "ShopLine (rota /products.json do Shopify nao existe; catalogo obtido via /sitemap_products_1.xml)",
+    "n_produtos_total_sitemap": 239,
+    "n_produtos_colecao_women_shoes": 21,
+    "n_produtos_sandalia_feminina_real": 1,
+    "produto_sandalia_feminina": {
+      "titulo": "Women's Hollow Leather Wide Toe Box Wedge Sandals",
+      "handle": "womens-hollow-leather-wide-toe-box-wedge-sandalsa6bb7333-7f1f-464b-9dbb-1670838346db",
+      "preco_promocional": "US$ 39.99",
+      "preco_ancora_riscado": "US$ 75.99",
+      "desconto_mostrado": "Save $36.00 USD (~47%)",
+      "altura_salto": "6cm (wedge)",
+      "cores": ["Brown", "Green"],
+      "tamanhos": ["US4/UK2/EU35", "US5/UK3/EU36", "US6/UK4/EU37", "US7/UK5/EU38", "US8/UK6/EU39", "US8.5/UK6.5/EU40"],
+      "imagem": "https://img-va.myshopline.com/image/store/1752469097542/b55fb4c4e65d3d3cb78440472522dbdb.jpg?w=750&h=750",
+      "colecao": "Women Shoes"
+    },
+    "contagem_categoria_por_keyword_no_handle_url": {
+      "mens_ou_men-": "~172 URLs (maioria esmagadora do catalogo)",
+      "womens_ou_women-": "~18 URLs",
+      "loafer": 74,
+      "boot": 64,
+      "sneaker": 21,
+      "oxford": 11,
+      "sandal": 8,
+      "sock": 7,
+      "insole": 4,
+      "wedge": 2,
+      "heel": 1,
+      "pump": 1
+    },
+    "detalhe_sandal_8_urls": "7 dos 8 produtos com 'sandal' no handle sao MASCULINOS (ex: mens-handmade-cowhide-2-in-1-sandals-by-garb, garb-mens-genuine-leather-mesh-breathable-slip-on-sandals, mens-hand-stitched-outdoor-casual-beach-sandals). Apenas 1 e feminino (o wedge sandal acima).",
+    "produto_heel_investigado": {
+      "handle": "proven-plantar-fasciitis-arch-support-foot-and-heel-pain-relief",
+      "titulo_real_na_pagina": "New Collection 2026 - Men's Waterproof and Breathable Orthopedic Shoes",
+      "conclusao": "O unico match de 'heel' no catalogo e um SAPATO MASCULINO ortopedico, nao um insole nem uma sandalia/salto feminino. O nome do handle (com 'heel-pain-relief') nao bate com o produto real vinculado a ele -- outro sinal de descuido/reaproveitamento de URLs entre produtos."
+    },
+    "colecao_bestseller_quebrada": "O item de menu 'Bestseller' (/collections/bestseller) NAO mostra uma curadoria de mais vendidos -- redireciona/renderiza como 'All Products' com os mesmos 239 itens do catalogo completo, ordenados por padrao (o primeiro item generico e um tenis masculino). Ou seja, nao ha selecao real de campeoes de venda exposta no site.",
+    "precos_colecao_women_shoes": {
+      "faixa_promocional": "US$ 36.98 a US$ 44.98",
+      "faixa_ancora_riscada": "US$ 49.90 a US$ 159.99",
+      "padrao": "100% dos itens aparecem em 'On sale' -- desconto permanente, nao promocao pontual"
+    },
+    "marca_fornecedor_recorrente": "Dezenas de handles de produtos masculinos trazem o token 'garb' (ex: garb-mens-handmade-cowhide-orthopedic-outdoor-loafers), sugerindo catalogo White label vindo de um fornecedor/agregador chamado 'Garb' -- tipico de dropship por catalogo atacadista, nao design proprio."
+  },
+  "bloco5_oferta": {
+    "headline_home": "Where Quality Meets Your Comfort",
+    "subheadline_secao": "Experience Healthier & Painless Feet",
+    "pilares_promessa_home": ["Wide Toe Box (liberdade pro pe)", "Thin Soles (contato barefoot)", "Build Foot Strength (fortalece musculos do pe)"],
+    "banner_topo_site": "30-day postage paid returns",
+    "mecanica_promocional_dominante": "Buy 2 Get 5% OFF + FREE Shipping (as vezes 'Buy 3 Get 10% off') -- desconto percentual pequeno (5-10%) mascarado por linguagem de urgencia forte ('Limited Time', 'Last Day', 'Today Only') em quase todo titulo de produto e anuncio",
+    "ancoragem_preco": "Todo produto exibe preco riscado ~2x maior que o preco de venda (desconto de ~45-70% simulado), permanente em 100% do catalogo",
+    "garantia": {
+      "inconsistencia_encontrada": true,
+      "pdp_sapato_masculino_diz": "60-Day Money-Back Guarantee (nos badges de rodape) + '30 days no risk money back guarantee' (no corpo do texto) -- dois prazos diferentes na MESMA pagina",
+      "pdp_sandalia_feminina_diz": "30-day return policy",
+      "interpretacao": "Prazos de garantia batem de forma inconsistente entre secoes da mesma pagina e entre produtos -- evidencia de conteudo template colado sem revisao"
+    },
+    "frete": {
+      "gratis_condicao": "Atrelado a comprar 2 unidades (nao ha piso de frete gratis por valor de carrinho)",
+      "prazo_pdp_sapato_masculino": "5-8 business days worldwide (Global Insured Shipping)",
+      "prazo_pdp_sandalia_feminina": "12-20 Working Days (USA); 20-40 dias pra outros paises, via Yanwen/Yuntu",
+      "inconsistencia": "Prazos de entrega divergem fortemente entre PDPs (5-8 dias vs 12-20+ dias) -- mais um sinal de copy nao padronizada/nao revisada"
+    },
+    "bnpl_parcelamento": "Nao encontrado (sem Klarna, Afterpay, Shop Pay Installments no tech stack)",
+    "selos_confianca_pdp": ["Secure Payment", "Quality Guarantee", "24/7 Customer support", "\"dFacebook Verified Local Vendor\" (typo residual 'd' antes de Facebook -- selo generico/nao verificavel)"],
+    "metodos_pagamento_citados": "Visa, Mastercard, AMex, Discover, Apple Pay, PayPal"
+  },
+  "bloco6_prova_social": {
+    "app_de_reviews_instalado": false,
+    "apps_verificados_e_ausentes": ["judge.me", "loox", "yotpo", "okendo", "stamped.io", "ali reviews", "opinew"],
+    "aggregateRating_no_jsonld": "Ausente -- o JSON-LD da PDP da sandalia feminina so tem os schemas 'Organization' e 'Product' (sem Review/AggregateRating)",
+    "texto_prova_social_generico_sem_numero": "'99% of reviewers recommend this product' e '⭐100% Satisfaction Guaranteed' aparecem como selos fixos de copy, SEM contagem real de avaliacoes ou estrelas exibida -- nao e verificavel, nao permite estimar pedidos",
+    "pedidos_estimados": "Nao foi possivel calcular (sem aggregateRating/contagem de reviews em nenhuma PDP verificada)",
+    "alegacao_anos_no_mercado": "Nenhuma no site publico; a pagina de Contato tem texto de 'experiencia' de equipe, mas e boilerplate copiado de outro nicho (jardinagem, marca 'Norater') -- nao serve como prova real de tempo de operacao. Dado real de idade e o dominio (~8 meses via Wayback), incompativel com qualquer alegacao implicita de marca estabelecida."
+  },
+  "bloco7_funil": {
+    "sitemap_estrutura": "sitemap.xml aponta so pra 3 sub-sitemaps: sitemap_page_1.xml, sitemap_products_1.xml, sitemap_collections_1.xml -- sem indicio de advertorial ou quiz como pagina separada indexada",
+    "quiz_ou_advertorial_encontrado": false,
+    "mecanica_de_funil_observada": "O funil e direto anuncio -> PDP -> checkout ShopLine nativo; a oferta de 'Buy 2 / Buy 3' funciona como o unico mecanismo de upsell (quantity break), sem bump/upsell dedicado visivel na PDP",
+    "checkout": "Nao foi possivel automatizar add-to-cart via API porque o ShopLine usa rotas de carrinho proprias, diferentes do padrao Shopify /cart/add e /cart/{variant_id}:{qty} que o script de prints tentou (retornou 'carrinho: nao capturado')",
+    "prazo_envio": "Ver inconsistencia detalhada no bloco5_oferta.frete (5-8 dias vs 12-20+ dias dependendo da pagina)"
+  },
+  "bloco8_tech": {
+    "plataforma_ecommerce": "ShopLine (myshopline.com / myshopline.shop) -- confirmado via robots.txt e via pagina de bloqueio do Cloudflare",
+    "cdn_imagens": "img-va.myshopline.com",
+    "protecao_bot": "Cloudflare (bloqueia requests sem User-Agent de navegador com 403; cookie __cf_bm)",
+    "pixel_meta_facebook": {
+      "quantidade": 4,
+      "ids": ["1451827836284308", "2791672314449686", "1048804443301529", "2150629155737180"],
+      "interpretacao": "4 pixels do Facebook rodando simultaneamente na mesma loja e incomum para uma marca unica -- tipico de operacao gerida por agencia com multiplas contas de anuncio/clientes apontando pro mesmo pixel de conversao, ou de testes paralelos de atribuicao em escala."
+    },
+    "google_tag_manager": "Explicitamente desativado no config de eventos da propria loja (\"gtm\":false)",
+    "google_analytics": "Nao configurado (\"ga\":[] no config de eventos)",
+    "tiktok_pixel": "Nao encontrado no HTML (mesmo com o app de canais do ShopLine tendo mencao a 'tiktok' na lista de integracoes disponiveis, nao ha pixel ativo detectado)",
+    "apps_ausentes": ["Klaviyo", "Gorgias", "Klarna", "Afterpay", "Shop Pay", "Recharge", "Bold", "Hotjar", "Microsoft Clarity", "review apps (ver bloco6)"],
+    "google_ads_transparency": "0 anuncios encontrados (rodado via script gads-transparency.js) -- a loja NAO anuncia no Google, midia 100% concentrada em Meta/Facebook",
+    "similarweb_referencia_ja_coletada_por_outro_processo": "20K visitas/mes, bounce 48.01%, 1.24 paginas/visita, duracao media 00:00:02, trafego 81.21% EUA / 18.79% Canada (arquivo trafego-similarweb.json, ja coletado em paralelo -- nao duplicado aqui)"
+  },
+  "bloco9_social": {
+    "links_sociais_encontrados": [],
+    "evidencia": "JSON-LD Organization da loja tem o campo 'sameAs' preenchido com 13 strings VAZIAS -- ou seja, o template reservou 13 slots pra redes sociais e nenhum foi preenchido. Nenhum link de Instagram/Facebook/TikTok/Pinterest/YouTube foi encontrado no HTML da home nem do rodape.",
+    "interpretacao": "Loja sem qualquer presenca social organica vinculada -- opera 100% em cima de trafego pago direto pro checkout, sem construir audiencia organica ou pagina de marca."
+  },
+  "bloco10_visual": {
+    "cdn": "img-va.myshopline.com",
+    "padrao_nome_arquivo": "Hash opaco (ex: b55fb4c4e65d3d3cb78440472522dbdb.jpg) -- nao da pra inferir IA vs foto real so pelo nome do arquivo",
+    "indicio_indireto": "Handles de produto trazem o token de marca/fornecedor 'garb' repetido em dezenas de mocassins/botas masculinas (ex: garb-mens-handmade-cowhide-orthopedic-outdoor-loafers-garb-59), sugerindo fotos de catalogo de fornecedor atacadista (fotografia real de produto), nao geracao por IA por item.",
+    "screenshots_capturados": [
+      "paginas/prints/solesocietyhub-home.jpg",
+      "paginas/prints/solesocietyhub-pdp.jpg (PDP da sandalia feminina 'Wedge Sandals')"
+    ],
+    "observacao": "Nao foi feita analise visual pixel a pixel das imagens (fora do escopo do que da pra automatizar via grep de HTML); recomenda-se revisao manual dos 2 prints salvos pra veredito final de qualidade visual."
+  },
+  "bloco12_voz_mercado": {
+    "metodo": "WebSearch (Reddit/Amazon/imprensa de consumo) sobre sandalias/calcados de alivio de dor no pe e insoles pra fasciite plantar",
+    "desejos_e_beneficios_buscados": [
+      "Alivio real e sustentado de dor no arco/calcanhar ao ficar em pe/andar o dia todo (tema recorrente nas duas buscas)",
+      "Suporte de arco que reduz dor irradiada pra joelho/quadril/lombar, nao so no pe",
+      "Conseguir caminhar longas distancias (ex: relato de mais de 70 milhas/semana) sem dor, mesmo com artrite"
+    ],
+    "objecoes_e_frustacoes_literais": [
+      "Insoles genericos sao 'melhores que gel basico, mas nao uma solucao milagrosa' -- expectativa de cura total frequentemente frustrada",
+      "Problema de caimento: insoles descritos como estreitos demais ou curtos demais pra numeracoes maiores (ex: masculino 12+), com o dedo sobrando pra fora do insole",
+      "Sandalias/calcados de conforto ajudam mais em quadros LEVES/moderados de dor; para dor severa, efeito e parcial"
+    ],
+    "fontes": [
+      "https://www.aol.com/news/vionic-recovery-shoe-214457107.html",
+      "https://www.aol.com/thousands-reviewers-found-most-comfortable-174744677.html",
+      "https://www.amazon.com/Heel-That-Pain-Orthotic-Fasciitis/product-reviews/B00DUG0CQS",
+      "https://www.amazon.com/Plantar-Fasciitis-Insoles-Supports-Orthotics/dp/B075YH3D7N"
+    ]
+  },
+  "dados_nao_obtidos": [
+    "aggregateRating / numero real de avaliacoes (nenhuma PDP verificada tem review app instalado)",
+    "pedidos estimados (depende de reviews, indisponivel)",
+    "carrinho com item via automacao (ShopLine usa rotas de checkout proprias, nao compativeis com o padrao Shopify que o script prints.js usa para /cart/add)",
+    "products.json completo estilo Shopify (rota nao existe no ShopLine; catalogo foi reconstruido via sitemap_products_1.xml, que da titulo/handle/url mas nao inventory/SKU/variant id em massa)",
+    "vendor/product_type estruturado por produto (ShopLine nao expoe esse campo publicamente como o Shopify faz)",
+    "conteudo real da pagina inicial/PDP em texto renderizado por curl puro (bloqueado por Cloudflare 403 sem UA de navegador -- contornado com UA de Chrome desktop)",
+    "confirmacao de endereco fisico real da empresa (o unico texto disponivel e boilerplate de outro nicho/marca)"
+  ]
+}

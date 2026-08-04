@@ -1,0 +1,293 @@
+{
+  "loja": "Bijone",
+  "dominio": "bijone.com",
+  "nicho": "Calçado feminino multi-tipo (sandália, salto, bota, casual, tênis) — sandálias/conforto como parte do mix, não exclusivo",
+  "page_id_meta": "945096938682491",
+  "coletado_em": "2026-08-04",
+  "tipo_preliminar": "DROPSHIP (não marca) — private label superficial (vendor 'Bijone' em 100% do catálogo) sobre sourcing de fornecedor chinês (Alibaba/1688), sem fábrica/estoque próprio aparente",
+
+  "bloco1_identificacao": {
+    "http_headers": {
+      "status": 200,
+      "server": "cloudflare",
+      "powered_by": "Shopify",
+      "content_language": "en-US",
+      "shopify_theme_id": "188492480798",
+      "observacao": "shopify-complexity-score alto (4480), tema custom/pesado, não é tema padrão vazio"
+    },
+    "idade_do_dominio_wayback": {
+      "primeiro_snapshot_geral": "2007-12-24 (bijone.com:80/ — status 200, domínio já existia há quase 20 anos)",
+      "snapshot_intermediario": "2021-12-23 e 2021-11-27 — domínio nesse período tinha 'for_sale_lander.css' e favicons genéricos = ERA DOMÍNIO PARKED/À VENDA em 2021-2022, não loja ativa",
+      "leitura": "Domínio ANTIGO (aged domain, ~18 anos de registro) mas comprado/reaproveitado por revenda de domínio parked; a loja Shopify atual É NOVA — ver published_at do catálogo abaixo. Aged domain é tática comum pra herdar autoridade/confiança de SEO/anti-spam, não indica empresa antiga."
+    },
+    "idade_real_da_loja_via_catalogo": {
+      "produto_mais_antigo_published_at": "2026-05-16T17:21:57+08:00",
+      "produto_mais_recente_published_at": "2026-08-04T10:25:42+08:00",
+      "leitura": "Loja Shopify no ar há aproximadamente 11 semanas (desde 16/05/2026 até a data da coleta 04/08/2026) — operação recente, publicando produtos novos continuamente até o dia da coleta (mesmo dia)."
+    },
+    "empresa_endereco": {
+      "pagina_contact_padrao": "/pages/contact retorna 404 — não existe nesse slug",
+      "pagina_contact_real": "/pages/contact-us (existe, linkada no menu)",
+      "pagina_about_us": "/pages/about-us existe (200), mas é texto institucional genérico de template (sem nome de razão social, sem CNPJ/EIN, sem endereço físico)",
+      "email_suporte": "service@Bijone.com (único dado de contato encontrado em about-us, refund-policy e terms-of-service)",
+      "endereco_fisico": "NÃO ENCONTRADO em nenhuma página (about-us, contact-us não lido em profundidade adicional, refund-policy, terms-of-service) — apenas o e-mail se repete",
+      "razao_social": "Terms of Service usa apenas o nome comercial 'Bijone' na Section 22 (Governing Law: 'the jurisdiction where Bijone is headquartered'), sem citar LLC/Inc./endereço — texto puramente template do Shopify sem preenchimento de dados legais reais"
+    },
+    "whois": "Não obtido (RDAP redirecionou sem retornar payload; não insistido por ser dado secundário face ao Wayback, que já responde a pergunta de idade)"
+  },
+
+  "bloco2_midia_paga": {
+    "fonte": "mcp ads_library_search, page_ids=945096938682491, ad_active_status=ACTIVE, limit=50 (máximo da chamada)",
+    "total_ativo_confirmado_pela_ferramenta": 87,
+    "total_historico_conhecido_previamente": 1097,
+    "sobrevivencia_historica": "~7.9% (87/1097) — rotação agressiva confirmada pelos dados coletados",
+    "amostra_coletada": "50 de 87 anúncios ativos (57% da conta ativa; ferramenta não expõe paginação/offset pra puxar o restante)",
+    "janela_observada_na_amostra": {
+      "primeira_data_criacao_na_amostra": "2026-07-25",
+      "ultima_data_criacao_na_amostra": "2026-08-04 (dia da coleta)",
+      "janela_dias": 10,
+      "ads_por_dia_media_na_amostra": "5 anúncios/dia em média (50 em 10 dias), mas distribuição é em RAJADAS por lote, não constante: 07-25=6, 07-26=5, 07-30=2, 08-01=3, 08-02=1, 08-03=9, 08-04=24 (lote do próprio dia da coleta)",
+      "leitura": "Padrão de upload em lote quase diário (não um punhado de anúncios artesanais, e sim produção contínua tipo catálogo dinâmico/teste em massa). Lote de hoje (08-04) sozinho tem 24 anúncios novos, quase metade da amostra."
+    },
+    "titulos_unicos_na_amostra": 41,
+    "fator_duplicacao_na_amostra": "50/41 ≈ 1.22x (nota: é fator dentro da amostra de 50; o fator real da conta inteira com 87 ativos pode ser diferente, não foi possível puxar os 37 restantes)",
+    "formato_do_texto_do_anuncio": "Só o campo ad_creative_link_title foi retornado pela API (sem corpo/primary text). Padrão 100% consistente: '[Descritor/Cor] [Produto] [emoji]' — ex: 'Non-Slip Sneakers 👟✨', 'Soft Buckle Ankle Boots 🤎✨'. Nenhum anúncio na amostra trouxe preço, desconto, urgência ou prova social no título — sugere que a copy pesada (se existir) está só na imagem/vídeo do criativo, não no texto indexado pela API.",
+    "anuncio_black_cork_wedge_sandals": {
+      "encontrado": true,
+      "ad_id": "1574185077736496",
+      "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1574185077736496",
+      "titulo_verbatim": "Black Cork Wedge Sandals 🖤✨",
+      "criado_em": "2026-08-04 08:45 UTC",
+      "inicio_veiculacao": "2026-08-04 17:54 UTC",
+      "ALERTA": "Este criativo NÃO é um vencedor comprovado de longevidade — foi criado horas antes da coleta (mesmo dia), faz parte do lote de 24 anúncios novos publicados hoje. É um teste em andamento, não um anúncio provado. Cruzar com catálogo: produto mais próximo em nome é 'Women's Platform Wedge Sandals with Crisscross Straps – Cork Wedge Summer Shoes' (handle womens-platform-wedge-sandals-with-crisscross-straps-cork-wedge-summer-shoes, $49.99, cores Black/White/Brown) — sem reviews (aggregateRating nulo no JSON-LD)."
+    },
+    "criativos_de_maior_longevidade_prováveis_vencedores": [
+      {
+        "titulo": "Cute Bow Clogs ✨",
+        "relancamentos": 5,
+        "janela_ativa_dias": 10,
+        "status": "ainda ativo hoje",
+        "ad_snapshot_urls": ["https://www.facebook.com/ads/library/?id=3350961458416574", "https://www.facebook.com/ads/library/?id=2231634671022487"],
+        "angulo": "Estético/impulso (bow decorativo + emoji), sem claim de conforto/dor — provável produto de catálogo dinâmico"
+      },
+      {
+        "titulo": "Super Comfy Chunky Sneakers 👟✨",
+        "relancamentos": 4,
+        "janela_ativa_dias": 9,
+        "status": "ainda ativo hoje",
+        "ad_snapshot_urls": ["https://www.facebook.com/ads/library/?id=2052526925385200", "https://www.facebook.com/ads/library/?id=2274974916666429"],
+        "angulo": "Híbrido conforto + tendência (chunky/dad-shoe)"
+      },
+      {
+        "titulo": "Non-Slip Sneakers 👟✨",
+        "relancamentos": 0,
+        "janela_ativa_dias": 10,
+        "status": "único ad_id ativo continuamente há 10 dias sem precisar relançar — sinal mais forte de 'evergreen winner' da amostra",
+        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1057868056722206",
+        "angulo": "Funcional/segurança (antiderrapante), não estético"
+      },
+      {
+        "titulo": "Soft Closed-Toe Sandals 🖤✨",
+        "relancamentos": 0,
+        "janela_ativa_dias": 9,
+        "status": "ativo continuamente",
+        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1055764687413545",
+        "angulo": "Conforto ('soft') + cobertura (closed-toe)"
+      },
+      {
+        "titulo": "Soft Buckle Ankle Boots 🤎✨",
+        "relancamentos": 2,
+        "janela_ativa_dias": 5,
+        "status": "ativo",
+        "ad_snapshot_urls": ["https://www.facebook.com/ads/library/?id=1809447350040169", "https://www.facebook.com/ads/library/?id=1368643915424860"],
+        "angulo": "Conforto + detalhe de estilo (fivela); bota sendo empurrada fora de temporada (verão no hemisfério norte), pode ser geo-targeting pro hemisfério sul"
+      }
+    ],
+    "google_ads": {
+      "anuncia_no_google": false,
+      "fonte": "gads-transparency.js — Central de Transparência de Anúncios Google, domínio bijone.com, 0 anúncio encontrado (confirmado pelo próprio contador da página)",
+      "leitura": "Estratégia 100% Meta Ads, sem presença no Google Ads"
+    }
+  },
+
+  "bloco4_catalogo": {
+    "fonte": "products.json (3 páginas, limit=250 cada)",
+    "total_produtos": 582,
+    "total_variantes": 21751,
+    "preco_min": 19.99,
+    "preco_max": 125.99,
+    "preco_mediana": 42.99,
+    "preco_medio": 45.48,
+    "vendor": "Bijone (100% dos 582 produtos — private label sobre catálogo de fornecedor)",
+    "product_type": "campo vazio em 100% dos produtos (não preenchido na Shopify)",
+    "tags_observadas": "Tag genérica \"Women's Shoes\" + literalmente a string \"null\" como tag em produtos amostrados — resíduo de automação/ferramenta de import (bug de app de dropship que grava 'null' como string em vez de omitir)",
+    "distribuicao_por_categoria_via_titulo": {
+      "sandal_slide_flipflop": 331,
+      "flat_loafer": 178,
+      "heel_pump": 168,
+      "wedge": 120,
+      "sneaker_running": 62,
+      "boot": 12,
+      "cork_sole": 9,
+      "obs": "Categorias se sobrepõem (ex: wedge sandal conta em sandal E wedge); confirma catálogo MULTI-TIPO como já sabido, sandália é a maior fatia mas longe de ser exclusiva"
+    },
+    "sku_pattern": "SKUs com data embutida, ex: 'Llh-20260522-130' — 22/05/2026 é a data de criação do lote no fornecedor/app, consistente com o published_at do produto (22/05/2026). Padrão típico de apps de automação de dropship (AutoDS/Dsers/Zopi/Yakkyofy).",
+    "best_sellers_collection": {
+      "endpoint": "/collections/best-sellers/products.json",
+      "total_retornado": "582 (250+250+82 — mesmas 3 páginas do catálogo total)",
+      "leitura": "A coleção 'best-sellers' devolve o CATÁLOGO INTEIRO, não uma curadoria real de mais vendidos — não dá pra confiar nela como sinal de best-seller genuíno. Usamos a ORDEM (1º item da API) como proxy mais provável de best-seller real (Shopify pode ordenar automaticamente por vendas quando a auto-collection tem esse sort configurado), mas é sinal fraco, não confirmado."
+    },
+    "produto_campeao_provavel": {
+      "titulo": "Classic Leather Loafers for Women – Comfortable Slip-On Flats with Gold Buckle Detail",
+      "handle": "classic-leather-loafers-for-women-comfortable-slip-on-flats-with-gold-buckle-detail",
+      "preco": 32.99,
+      "preco_original": 65.98,
+      "desconto": "50% (Save $32.99)",
+      "obs": "1º item retornado tanto em /products.json quanto em /collections/best-sellers/products.json — mas NÃO é sandália, é mocassim/loafer. O campeão do catálogo geral não é do nicho sandália."
+    },
+    "produto_cork_wedge_cruzado_com_anuncio": {
+      "titulo": "Women's Platform Wedge Sandals with Crisscross Straps – Cork Wedge Summer Shoes",
+      "handle": "womens-platform-wedge-sandals-with-crisscross-straps-cork-wedge-summer-shoes",
+      "preco": 49.99,
+      "cores": ["Black", "White", "Brown"],
+      "tamanhos": ["6","7","7.5","8","8.5","9","10"],
+      "obs": "Candidato mais próximo ao anúncio 'Black Cork Wedge Sandals' (tem variante Black). Existe também 'Comfortable Beige Cork Wedge Platform Thong Sandals' com variante Black entre as opções — não dá pra confirmar 100% qual dos dois é o produto exato do anúncio, o Shopify não expõe esse link direto."
+    }
+  },
+
+  "bloco5_oferta": {
+    "fonte": "WebFetch na home (bijone.com) e na PDP do campeão provável (classic leather loafers)",
+    "headline_hero": "Não há headline/subheadline textual de hero — home é orientada a grid de produto com botão 'Shop now', sem promessa de marca em texto",
+    "value_proposition_explicita": "Nenhuma frase de posicionamento de marca encontrada; a promessa vem só dos títulos de produto individuais (ex: 'Comfortable', 'Breathable')",
+    "price_anchoring": "Padrão em quase todo produto: preço 'Regular' riscado + 'Sale price' com ~40-50% de desconto (ex: loafer campeão: Regular $65.98 → Sale $32.99, 'Save $32.99'). É desconto permanente de catálogo, não campanha pontual.",
+    "bundle_quantidade": {
+      "buy_2": "10% off",
+      "buy_3": "15% off",
+      "buy_4": "20% off",
+      "buy_5": "25% off",
+      "obs": "Banner fixo em toda PDP, com emoji 🎁. Não é BOGO clássico, é desconto escalonado por quantidade — incentivo a comprar mais de um par/SKU."
+    },
+    "frete_gratis_a_partir_de": "$50",
+    "urgencia_escassez": "Nenhuma detectada — sem contador, sem 'últimas unidades', sem 'X pessoas vendo'",
+    "garantia": "Nenhum selo de garantia visível perto do botão de compra. Política de devolução só linkada no rodapé (ver bloco7).",
+    "parcelamento_bnpl": "Shop Pay Installments (nativo Shopify) confirmado no HTML da PDP — não há Klarna/Afterpay/Sezzle/Affirm detectados",
+    "prazo_de_envio_na_pdp": "Não exibido diretamente na PDP (nem estimativa de dias); só aparece na página de shipping-policy (ver bloco7)",
+    "navegacao_menu_topo": ["Home", "Best Sellers", "Sandals", "Casual Shoes", "High heel", "Boots", "Women's Shoes", "Contact Us"],
+    "trust_badges": "Nenhum selo de segurança/pagamento em destaque, nenhuma menção 'as seen in' ou imprensa"
+  },
+
+  "bloco6_prova_social": {
+    "fonte": "JSON-LD (schema.org Product) extraído diretamente do HTML das PDPs via curl+parse",
+    "produto_campeao_loafer": {
+      "aggregateRating": {"ratingValue": "1.5", "reviewCount": "2"},
+      "leitura": "Nota BAIXA (1.5/5) com amostra mínima (2 reviews) — não é prova social forte, é praticamente ausência de prova social validada. Não aparece nem visível no HTML renderizado da PDP (widget de review não carrega no fetch estático), então o consumidor real provavelmente nem vê isso, mas o dado estrutural (schema) existe e está ruim."
+    },
+    "produto_cork_wedge": {
+      "aggregateRating": null,
+      "leitura": "ZERO reviews — nem nota nem contagem no schema.org. Produto sem qualquer prova social."
+    },
+    "pedidos_estimados": "Não é possível estimar — nenhum dado de vendas/pedidos exposto (nem no schema, nem em texto de página)",
+    "cruzamento_idade_dominio_x_alegacao": "Nenhuma alegação de 'X anos no mercado' encontrada em nenhuma página (about-us, home, PDP) — a loja não reivindica tempo de mercado, o que é coerente com ser uma operação nova (~11 semanas) sobre um domínio aged sem histórico de marca."
+  },
+
+  "bloco7_funil": {
+    "sitemap": {
+      "estrutura": "sitemapindex padrão Shopify: sitemap_products_1.xml, sitemap_pages_1.xml, sitemap_collections_1.xml, sitemap_blogs_1.xml, sitemap_agentic_discovery.xml",
+      "advertorial_ou_quiz": "NENHUM funil de advertorial ou quiz identificado — sitemap só tem produto/coleção/página/blog padrão de loja direta. Tráfego provavelmente vai direto pro anúncio → PDP (ou home), sem pre-lander."
+    },
+    "prazo_de_envio": {
+      "fonte": "/policies/shipping-policy",
+      "prazo": "10-25 dias úteis (usual), com ressalva de 'allow 1-4 weeks' em certos casos",
+      "internacional": "Envia mundialmente ('bijone ships products worldwide every day')",
+      "leitura": "Prazo longo típico de dropship direto da China, sem estoque local"
+    },
+    "cancelamento_e_devolucao": {
+      "cancelamento": "Só aceita cancelamento com reembolso total se solicitado em até 24h após a compra; depois disso não cancela mais (pedido já processado no 'warehouse')",
+      "devolucao": "Política de 30 dias, mas o CLIENTE paga o frete de devolução ('please ship the item yourself and bear the shipping costs') — fricção real pro consumidor, sem devolução grátis",
+      "excecao_ue": "14 dias de cooling-off pra pedidos enviados à União Europeia (padrão legal, não diferencial de marca)"
+    },
+    "bumps_no_carrinho": "Não capturado via print (captura de carrinho falhou no script — 'nao capturado' nos dois produtos testados); desconto por quantidade (bloco5) é a única mecânica de upsell confirmada, exibida já na PDP"
+  },
+
+  "bloco8_tech": {
+    "plataforma": "Shopify (confirmado via header 'powered-by: Shopify' e estrutura de tema)",
+    "cdn_seguranca": "Cloudflare na frente (server: cloudflare, CSP e HSTS ativos)",
+    "stack_detectado_via_grep": {
+      "tiktok_pixel": "Presente (múltiplas ocorrências de 'tiktok' no HTML — provável TikTok Pixel/Catalog integrado)",
+      "pinterest_tag": "Presente (múltiplas ocorrências de 'pinterest')",
+      "bold": "1 ocorrência — possível app Bold (upsell/subscription), não confirmado qual módulo",
+      "meta_pixel": "Presença INFERIDA mas ID não extraível via HTML estático — Shopify hoje injeta o Meta/Facebook Pixel via Web Pixels Manager (sandbox assíncrono, 'shopify-pixel'), que não aparece como 'fbq(' inline no HTML cru. Confirma-se indiretamente pela ligação ativa com a página do Meta Ads Library (945096938682491) e pelos 87 anúncios ativos rodando.",
+      "reviews_app": "Não identificado (judge.me/loox/yotpo/okendo/stamped não deram match) — condiz com a ausência quase total de reviews visível no bloco6",
+      "klaviyo_hotjar_clarity_gorgias_triplewhale_recharge": "Nenhum match encontrado no grep",
+      "bnpl": "Shop Pay Installments (nativo Shopify) confirmado na PDP — sem Klarna/Afterpay/Affirm/Sezzle"
+    }
+  },
+
+  "bloco9_social": {
+    "links_encontrados_no_footer_home": {
+      "instagram": "https://instagram.com/shopify",
+      "facebook": "https://www.facebook.com/shopify",
+      "pinterest": "https://www.pinterest.com/shopify",
+      "tiktok": "https://www.tiktok.com/@shopify",
+      "youtube": "https://www.youtube.com/user/shopify"
+    },
+    "ALERTA_CRITICO": "TODOS os 5 links sociais do rodapé são o LINK PADRÃO DE DEMONSTRAÇÃO DO SHOPIFY (@shopify), não perfis reais da Bijone. A loja nunca configurou suas próprias redes sociais — zero presença social orgânica própria identificável. Isso reforça o perfil de operação 100% tráfego pago (Meta Ads), sem investimento em marca/comunidade."
+  },
+
+  "bloco10_visual": {
+    "origem_das_imagens": {
+      "padrao_alibaba_1688": "51.4% dos produtos (299/582) têm a 1ª imagem com nome de arquivo no padrão 'O1CNxxxxx...-cib.jpg' — esse é o padrão de nomenclatura do CDN da Alibaba/1688.com (prefixo O1CN = Object Storage da Alibaba, sufixo '-cib' comum em imagens de listing 1688). Confirma fotos de fornecedor puxadas direto do catálogo chinês, sem produção própria.",
+      "outros_padroes": "Os demais ~48.6% têm nomes em hash MD5-like ou UUID genérico (ex: '851572c7c7883c7342442165230d8c50_...png'), consistentes com re-upload/processamento via app de import, não necessariamente fonte diferente — mesma origem provável, só sem preservar o nome original do CDN Alibaba."
+    },
+    "achado_notavel": {
+      "arquivo": "FB_Ad_Copy_Title_for_Product_5_88315e84-c601-46f1-b333-1fea93876807.png",
+      "produto": "Women's Open-Toe Platform Wedge Sandals",
+      "leitura": "Um arquivo literalmente nomeado 'FB_Ad_Copy_Title_for_Product_5' foi carregado na GALERIA DE PRODUTO por engano (ou por um pipeline automatizado que gera criativo de anúncio e produto na mesma leva). Isso expõe o processo interno: a operação usa alguma ferramenta/automação que gera 'copy de título de anúncio pro Facebook' em lote por produto (Product_5, etc.) — evidência direta de produção de anúncio em escala/automatizada, coerente com o padrão de títulos '[Descritor] [Produto] [emoji]' 100% uniforme visto no bloco2."
+    }
+  },
+
+  "bloco12_voz_mercado": {
+    "metodo": "WebSearch (não há acesso direto a threads de Reddit específicos sobre Bijone — marca nova demais pra ter menções próprias; busca focou no nicho geral wedge/cork sandals)",
+    "desejos_e_elogios_recorrentes": [
+      "Sandálias wedge são vistas como opção que dá altura sem sacrificar conforto — 'comfortable to walk in despite the high heel because of the wedge design' (Amazon Essentials Wedge Sandals review, 4.1 estrelas)",
+      "Solado de cortiça (cork) é valorizado por moldar ao formato do pé com o uso e por absorver impacto — 'cork footbeds naturally conform to the shape of your foot... shock-absorbing properties reduce pressure' (Aerothotic / WalkJogRun, comparativos de cork sandals)",
+      "Tiras ajustáveis e suporte de arco são citados como diferencial de conforto em sandálias de cortiça (Taos Footwear, Northblanc)"
+    ],
+    "objecoes_recorrentes": [
+      "Fit é a maior reclamação em wedge sandals — problema de ajuste é mais citado que desconforto em si",
+      "Durabilidade do material questionada em algumas reviews ('fabric is not super durable')",
+      "Especificamente sobre calçado importado da China (categoria em que a Bijone se encaixa via sourcing Alibaba/1688): numeração roda pequena e é sobretudo problema de LARGURA, não só comprimento — a maioria dos vendedores só informa o comprimento, então pé largo aperta mesmo com comprimento certo",
+      "Lojas que exibem guia de tamanho de forma proeminente reportam 60-70% menos reclamações de tamanho — Bijone tem 'sizing tip' textual na PDP mas não um guia visual robusto"
+    ],
+    "fontes": [
+      "https://www.consumerability.com/step-into-comfort-a-review-of-amazon-essentials-womens-wedge-sandals/",
+      "https://www.aerothotic.com/blogs/worth-the-read/best-cork-sole-sandals-for-walking-and-style",
+      "https://www.walkjogrun.net/best-cork-shoes-reviewed/",
+      "https://taosfootwear.com/collections/cork-support",
+      "https://www.dropshippinghustle.com/aliexpress-dropshipping-problems/",
+      "https://www.dailyfulfill.com/chinese-shoe-size-to-us-eu-uk-size-chart-2026/"
+    ]
+  },
+
+  "prints_capturados": {
+    "diretorio": "paginas/prints/",
+    "arquivos": [
+      "bijone-home.jpg",
+      "bijone-pdp.jpg (PDP do loafer campeão)",
+      "bijone-cork-home.jpg",
+      "bijone-cork-pdp.jpg (PDP da sandália wedge cork cruzada com o anúncio)"
+    ],
+    "carrinho": "Não capturado nos dois casos — script de print reportou 'nao capturado' (falha silenciosa na etapa de add-to-cart, não investigada a fundo por ser dado secundário)"
+  },
+
+  "dados_nao_obtidos": [
+    "Endereço físico / razão social da empresa (só e-mail service@Bijone.com em todas as páginas legais)",
+    "WHOIS do domínio (RDAP não retornou payload; Wayback supre parcialmente a pergunta de idade)",
+    "Pixel ID exato do Meta (Shopify injeta via Web Pixels Manager sandbox, não aparece em HTML estático — presença inferida indiretamente pelos 87 anúncios ativos)",
+    "Corpo/primary text dos anúncios ativos (API do Meta Ads Library só devolveu o campo de título; sem texto principal/descrição)",
+    "Os 37 anúncios ativos restantes fora da amostra de 50 (ferramenta não expõe paginação/offset)",
+    "Print de carrinho com item (falhou silenciosamente no script de captura para os 2 produtos testados)",
+    "Confirmação 100% de qual produto exato do catálogo corresponde ao anúncio 'Black Cork Wedge Sandals' (2 candidatos plausíveis com variante Black, sem link direto exposto entre ad e SKU)",
+    "Menções diretas a Bijone em Reddit/fóruns (marca nova demais para ter threads próprios; voz de mercado é do nicho geral, não da marca)"
+  ]
+}

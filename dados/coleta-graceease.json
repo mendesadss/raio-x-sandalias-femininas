@@ -1,0 +1,262 @@
+{
+  "loja": "Grace & Ease",
+  "dominio": "graceease.com",
+  "meta_page_id": "100380093026697",
+  "data_coleta": "2026-08-04",
+  "investigacao_prioritaria_sobrevivencia_100pct": {
+    "pergunta": "258 ativos / 258 no historico = 100% de sobrevivencia e real (operacao nova) ou peculiaridade de amostra?",
+    "veredito": "REAL - operacao recem-lancada. O dominio E antigo (ativo desde pelo menos nov/2017), mas a LOJA atual (Shopify, 3 produtos) tem no maximo 14 dias de vida. Nao houve tempo de acumular churn de criativo.",
+    "evidencia_produto_mais_antigo": {
+      "handle": "tank-top",
+      "created_at": "2026-07-21T10:21:42-04:00",
+      "created_at_utc": "2026-07-21T14:21:42Z",
+      "dias_antes_da_coleta": 14
+    },
+    "evidencia_produto_shoes": {
+      "handle": "shoes",
+      "created_at": "2026-07-28T06:16:55-04:00",
+      "dias_antes_da_coleta": 7
+    },
+    "evidencia_produto_mais_recente": {
+      "handle": "shaper-tank",
+      "created_at": "2026-08-04T06:00:41-04:00",
+      "nota": "criado no MESMO DIA da coleta - e um duplicado do tank-top (mesmas imagens, mesmo preco), provavel listing espelho pra rodar anuncio separado"
+    },
+    "evidencia_ads_library": {
+      "amostra_50_mais_recentes_ad_creation_time_min": "2026-08-02T18:05:08Z",
+      "amostra_50_mais_recentes_ad_creation_time_max": "2026-08-04T11:54:46Z",
+      "nota": "ferramenta MCP nao pagina alem de 50 registros; a amostra cobre so o burst mais recente (ultimas ~42h), entao a janela real de 258 anuncios comeca antes disso - mas limitada pela idade do produto mais antigo (21/jul), ou seja no MAXIMO 14 dias de conta rodando anuncio"
+    },
+    "evidencia_dominio": {
+      "primeiro_snapshot_wayback": "2017-11-13",
+      "natureza_original_do_dominio": "blog pessoal 'Grace and Ease' sobre jornada de cancer de mama (posts de 2017 a 2021)",
+      "historico_intermediario": "por volta de 2024 o dominio redirecionava (301) pra sites chineses (ex: 023qiye.com, cassino/spam '9159jinsha'); ultimo crawl do Wayback em 17/10/2025 AINDA mostrava o site de spam chines, nao a loja Shopify",
+      "conclusao": "dominio expirado foi comprado como 'aged domain' (dominio antigo com historico, bom pra SEO/trust) e SOMENTE relancado como loja de dropshipping entre out/2025 e jul/2026, quase certamente na mesma janela dos produtos criados (21-28/jul/2026). A marca 'Grace & Ease' provavelmente foi escolhida DE PROPOSITO por ja combinar com o nome do blog original (conforto, delicadeza) - coincidencia favoravel de nicho, nao acidente"
+    },
+    "conclusao_final": "O 100% de sobrevivencia NAO indica criativo excepcional nem escala sustentada - indica que a conta e o catalogo tem 1-2 semanas de idade e ainda nao passou pelo primeiro ciclo natural de kill de anuncio fraco. E esperado que o numero de anuncios inativos comece a subir nas proximas semanas. A idade 'de marca estabelecida' que o dominio aparenta (~9 anos) e artificial/comprada, nao organica."
+  },
+  "bloco1_identificacao": {
+    "http_status": 200,
+    "servidor": "Cloudflare + Shopify (header 'powered-by: Shopify', 'shopify-complexity-score: 2990')",
+    "localizacao_default_detectada": "Tailandia (cookie localization=TH, cart_currency=THB) quando acessado sem geo dos EUA - loja usa Shopify Markets, mercado catch-all cai em THB; forcando ?country=US o preco correto em USD aparece",
+    "wayback_primeiro_snapshot": "2017-11-13T10:01:45Z",
+    "wayback_natureza_historica": "blog pessoal sobre cancer de mama (2017-2021), depois dominio passou por redirecionamentos pra sites chineses de spam/cassino (2024-2025), loja Shopify atual e MUITO recente (ver investigacao prioritaria)",
+    "produto_mais_antigo_published_at": "2026-07-21T10:21:43-04:00",
+    "produto_mais_antigo_handle": "tank-top",
+    "empresa_contato": {
+      "nome_legal_exibido": "Grace & Ease",
+      "endereco_fisico": "NAO DIVULGADO na pagina /pages/contact",
+      "email_suporte": "contact@graceease.com",
+      "telefone": "NAO DIVULGADO",
+      "horario_atendimento": "Mon-Fri 9:00am-6:00pm",
+      "cnpj_ein": "NAO DIVULGADO"
+    }
+  },
+  "bloco2_midia_paga": {
+    "estimated_total_count_ads_library": 258,
+    "amostra_coletada": 50,
+    "limitacao_ferramenta": "MCP ads_library_search nao oferece parametro de paginacao/cursor; limit maximo 50. ad_active_status=ACTIVE e ad_active_status=ALL (ambos limit=50) retornaram exatamente o MESMO conjunto de 50 IDs na mesma ordem - nenhum anuncio inativo apareceu na amostra, consistente com a alegacao de 100% de sobrevivencia, mas nao prova ausencia de inativos fora da amostra dos 50 mais recentes",
+    "janela_amostra_ad_creation_time": {
+      "min": "2026-08-02T18:05:08Z",
+      "max": "2026-08-04T11:54:46Z",
+      "janela_dias": 1.75
+    },
+    "ads_por_dia_na_amostra": 28.6,
+    "ads_por_dia_estimado_desde_produto_mais_antigo": "258 / 14 dias = ~18.4 ads/dia (assumindo que a campanha comecou perto da criacao do primeiro produto)",
+    "titulos_unicos_na_amostra_de_50": {
+      "Tank Top with Built-In Bra": 22,
+      "No More Foot Pain!": 21,
+      "Buy 2 Get 1 Free": 5,
+      "variantes_com_titulo_duplicado_no_mesmo_anuncio (ex: 'No More Foot Pain! | No More Foot Pain!')": 2
+    },
+    "fator_duplicacao": "3 conceitos de criativo distintos cobrindo 50 IDs de anuncio = ~16.7x de duplicacao por conceito nesta amostra; extrapolado pros 258 totais, sugere estrutura de MUITOS ad sets/anuncios clonados testando o mesmo punhado de criativos (tipico de teste amplo com Advantage+ ou spray-and-pray de segmentacao, nao de diversidade real de criativo)",
+    "top_5_criativos_maior_longevidade_na_amostra": [
+      {
+        "id": "1381955250700369",
+        "titulo": "No More Foot Pain!",
+        "angulo": "dor funcional do pe -> alivio direto, headline de claim",
+        "ad_creation_time": "2026-08-02T18:05:08Z",
+        "ad_delivery_start_time": "2026-08-02T21:19:52Z",
+        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1381955250700369"
+      },
+      {
+        "id": "4136759529955162",
+        "titulo": "No More Foot Pain!",
+        "angulo": "mesmo angulo, ad set clonado",
+        "ad_creation_time": "2026-08-02T18:05:13Z",
+        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=4136759529955162"
+      },
+      {
+        "id": "3057229154482311",
+        "titulo": "No More Foot Pain!",
+        "angulo": "mesmo angulo, ad set clonado",
+        "ad_creation_time": "2026-08-02T18:05:15Z",
+        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=3057229154482311"
+      },
+      {
+        "id": "1288231386583060",
+        "titulo": "Tank Top with Built-In Bra",
+        "angulo": "shapewear 2-em-1 (sutia embutido) - conveniencia/praticidade",
+        "ad_creation_time": "2026-08-03T11:43:27Z",
+        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1288231386583060"
+      },
+      {
+        "id": "997285400008404",
+        "titulo": "Buy 2 Get 1 Free",
+        "angulo": "promocao de bundle/valor empilhado pro tank top",
+        "ad_creation_time": "2026-08-04T11:54:28Z",
+        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=997285400008404"
+      }
+    ],
+    "google_ads_transparency": {
+      "anuncia_no_google": false,
+      "detalhe": "contador = 0, confirmado via script gads-transparency.js - marca 100% dependente de Meta Ads, sem presenca no Google Ads Transparency Center"
+    }
+  },
+  "bloco4_catalogo": {
+    "num_produtos_total": 3,
+    "produtos": [
+      {
+        "handle": "tank-top",
+        "titulo": "Built-In Bra Comfort Shaper Tank",
+        "product_type": "(vazio)",
+        "vendor": "Grace & Ease",
+        "created_at": "2026-07-21T10:21:42-04:00",
+        "published_at": "2026-07-21T10:21:43-04:00",
+        "variantes": 56,
+        "preco_usd": 24.99,
+        "compare_at_price_usd": 50.00
+      },
+      {
+        "handle": "shoes",
+        "titulo": "Grace & Ease | All-Day Comfort, Zero Foot Pain",
+        "product_type": "(vazio)",
+        "vendor": "Grace & Ease",
+        "created_at": "2026-07-28T06:16:55-04:00",
+        "published_at": "2026-07-28T06:16:57-04:00",
+        "variantes": 100,
+        "preco_usd": 79.90,
+        "compare_at_price_usd": null
+      },
+      {
+        "handle": "shaper-tank",
+        "titulo": "Built-In Bra Comfort Shaper Tank",
+        "product_type": "(vazio)",
+        "vendor": "Grace & Ease",
+        "created_at": "2026-08-04T06:00:41-04:00",
+        "published_at": "2026-08-04T06:01:51-04:00",
+        "variantes": 56,
+        "preco_usd": 24.99,
+        "compare_at_price_usd": 50.00,
+        "nota": "listing DUPLICADO do tank-top: mesmas imagens, mesmo preco, criado no dia da coleta - provavel clone pra rodar novo link de anuncio/pixel limpo"
+      }
+    ],
+    "confirmacao_linha_calcado": "CONFIRMADO - existe sim uma linha de calcado real (handle 'shoes', 100 variantes de tamanho/cor, preco USD 79.90), nao esta FORA_DO_ESCOPO",
+    "product_type_vazio": "campo product_type e tags vieram vazios nos 3 produtos - Shopify sem categorizacao/organizacao de catalogo, tipico de loja montada as pressas",
+    "moeda_nota": "preco default do site (sem geo US) aparece em THB (Baht tailandes, taxa 33.76) via Shopify Markets; precos acima ja convertidos/confirmados em USD forcando ?country=US",
+    "colecao_best_sellers": "NAO EXISTE (/collections/best-sellers/products.json retornou lista vazia)",
+    "colecao_all": "retorna os mesmos 3 produtos - catalogo minusculo confirmado"
+  },
+  "bloco5_oferta": {
+    "headline_home": "Buy 2 Get 1 Free (banner de topo) + 'Summer Sale Ends Today'",
+    "promessa_tank": "Soft support. Flattering fit.",
+    "promessa_shoes": "All-Day Comfort, Zero Foot Pain — mantem os dedos na posicao natural, alivio de dor apos dias longos, calce em segundos, solado acolchoado, wide toe box",
+    "preco_ancoragem": {
+      "tank_top": "de $50.00 por $24.99 (SAVE 50%)",
+      "shoes": "sem preco riscado visivel, preco unico $79.90"
+    },
+    "bundle_bogo": "Buy 2 Get 1 Free no tank top (linha de shapewear)",
+    "garantia": "90-Day Satisfaction Guarantee - devolucao 'no questions asked' se nao servir/nao gostar",
+    "frete_gratis_a_partir_de": "NAO ENCONTRADO / nao anunciado na home nem na PDP",
+    "urgencia": "'Summer Sale Ends Today' + 'High demand - almost sold out!' (ambos textos de escassez artificial tipicos de dropship)",
+    "prazo_envio": "processamento 24-48h, entrega 3-5 dias uteis 'dependendo da localizacao' - prazo agressivamente curto pra afirmar sem especificar origem do estoque (suspeito de nao refletir dropship real da China)",
+    "parcelamento_bnpl": "NAO ENCONTRADO - sem Klarna, Afterpay ou Shop Pay Installments visiveis no HTML"
+  },
+  "bloco6_prova_social": {
+    "json_ld_aggregate_rating_pdp_shoes": {
+      "reviewCount": 90,
+      "ratingValue": 4.61,
+      "fonte": "widget Judge.me, schema.org AggregateRating na PDP /products/shoes"
+    },
+    "texto_home": "'10,000+ Happy Women' + logos de 'Forbes, ELLE Magazine, NBC' (associacao de credibilidade, formato tipico de advertorial - nao confirmado se sao licenciados/reais)",
+    "texto_pdp": "'Trusted by over 10k+ Women' + 'Rated the #1 shoes for Women over 50 in 2026'",
+    "pedidos_estimados": "nao e possivel calcular pedidos reais a partir de 90 reviews de forma confiavel - mas 90 reviews em um produto (shoes) criado ha 7 dias e MATEMATICAMENTE INCOMPATIVEL com volume organico (exigiria dezenas de pedidos/dia com taxa de review de ~1-3% desde o dia 1, o que a loja nao tem historico pra sustentar)",
+    "cruzamento_com_idade_do_dominio": "CONFIRMADO: as 90 reviews com nota 4.61 quase certamente sao reviews IMPORTADAS (recurso comum do Judge.me de puxar reviews de outro produto/AliExpress/loja irma), nao organicas do produto atual - reforca o padrao de 'maturidade comprada' (dominio aged + reviews importadas) sobre uma operacao de fato recem-nascida",
+    "claim_anos_no_mercado": "nao ha claim explicito de 'X anos no mercado' na copy, mas o selo 'Rated #1 ... in 2026' e o volume de reviews sugerem tentativa de parecer estabelecida"
+  },
+  "bloco7_funil": {
+    "sitemap_estrutura": [
+      "sitemap_agentic_discovery.xml",
+      "sitemap_products_1.xml (3 produtos)",
+      "sitemap_pages_1.xml (contact, size-chart, terms-of-service, privacy-policy, track-your-order, size)",
+      "sitemap_collections_1.xml",
+      "sitemap_blogs_1.xml"
+    ],
+    "advertorial_ou_quiz": "NAO ENCONTRADO no sitemap - loja vai direto de anuncio pra PDP, sem advertorial/quiz intermediario",
+    "prazo_envio_pdp": "24-48h processamento, 3-5 dias uteis entrega",
+    "bumps_carrinho": "NAO CAPTURADO - script de print falhou ao adicionar item ao carrinho automaticamente (etapa 'carrinho' retornou erro); nao foi possivel confirmar order bumps via automacao nesta rodada",
+    "paginas_institucionais": ["pages/contact", "pages/size-chart", "pages/terms-of-service", "pages/privacy-policy", "pages/track-your-order", "pages/size"]
+  },
+  "bloco8_tech": {
+    "reviews_app": "Judge.me (confirmado, 11-17 ocorrencias no HTML + schema.org AggregateRating)",
+    "pinterest_tag": "presente (1 ocorrencia 'Pinterest' no HTML, provavel Pinterest conversion tag)",
+    "bold_app": "FALSO POSITIVO - as 3 ocorrencias de 'bold' eram CSS 'font-weight:bold', nao o app Bold",
+    "klaviyo_yotpo_okendo_stamped_vitals_triplewhale_gorgias_klarna_afterpay_shoppay_recharge_hotjar_clarity_tiktok_snap_gtag_gtm": "NAO ENCONTRADOS no HTML estatico (grep). Ressalva: Shopify hoje carrega Meta Pixel/TikTok Pixel/Klaviyo via 'Web Pixels' sandboxed (Customer Events), que sao injetados dinamicamente via API da Shopify e NAO aparecem no HTML bruto via curl - portanto pixel do Meta quase certamente existe (os anuncios rodam com currency USD e tracking implicito) mas o ID numerico nao pode ser confirmado por este metodo",
+    "meta_pixel_id": "NAO OBTIDO via grep no HTML estatico (limitacao do metodo curl, ver nota acima); encontrado apenas trafego de um proxy de CAPI de terceiro: 'pixel.wetracked.io/ftgt18-dc.myshopify.com/events.js' (ferramenta de server-side tracking/CAPI proxy)",
+    "tema_shopify_theme_id": "156742680749 (via header server-timing)",
+    "shopify_complexity_score": 2990
+  },
+  "bloco9_social": {
+    "links_sociais_no_html": "NENHUM link clicavel para facebook.com/instagram.com/tiktok.com/pinterest.com encontrado no HTML da home via grep",
+    "mencao_textual": "'@graceease' aparece como texto na pagina (provavel placeholder de handle de Instagram), mas sem link ativo detectado",
+    "conclusao": "presenca social organica praticamente inexistente/nao divulgada - operacao 100% direcionada por trafego pago (Meta Ads), sem construir perfil social proprio visivel"
+  },
+  "bloco10_visual": {
+    "origem_imagens_tank_top": [
+      "SUMMER_SALE_PRICING_25.jpg, SUMMER_SALE_PRICING_20/22/23/17.jpg - artes promocionais genericas de preco",
+      "hf_20260530_020441_...webp e hf_20260301_152941_...jpg - nomenclatura 'hf_YYYYMMDD_HHMMSS' e o padrao de export do HIGGSFIELD (gerador de imagem/video IA) - imagem gerada por IA confirmada pelo nome do arquivo",
+      "natives_10.jpg, 10.jpg, 8.jpg - possiveis fotos nativas/UGC",
+      "23.png...24.png, 20_*.png, 21_*.png com sufixo UUID - graficos/infograficos (tabela de tamanho, comparativo)"
+    ],
+    "origem_imagens_shoes": [
+      "STIFF_RIGID_SOLE.jpg / _4 / _6 - nome tecnico, parece foto de produto real focada no solado (possivel selling point 'nao e rigido' via comparacao)",
+      "cloud-walk-blue_*.webp, cloud-walk-pastel-pink_*.webp, cloud-walk-full-black.webp, cloud-walk-full-white.webp - nome 'cloud-walk' sugere ser o NOME DO PRODUTO NO CATALOGO DO FORNECEDOR (ex: AliExpress/1688), forte indicio de dropshipping de produto de terceiro com nome generico, nao private label desenhado do zero",
+      "1.jpg a 14.jpg numerados - fotos de catalogo padrao de fornecedor"
+    ],
+    "conclusao": "mix de fotos reais de fornecedor (nome 'cloud-walk' entrega a origem) + imagens de lifestyle geradas por IA via Higgsfield + artes promocionais genericas - catalogo tipico de dropshipping, sem producao fotografica propria"
+  },
+  "bloco12_voz_mercado": {
+    "nota_metodologica": "como a loja graceease.com e nova demais pra ter reviews organicas rastreaveis, a pesquisa foi feita no NICHO (calcado de conforto/plantar fasciitis/wide toe box pra mulheres) e nao no produto especifico",
+    "achados": [
+      {
+        "insight": "consumidoras de calcado 'wide toe box' / zero drop valorizam alivio real de dor no pe e perna ao trocar de calcado convencional, e citam alivio perceptivel como principal motivo de satisfacao",
+        "fonte": "resultados de busca sobre calcados barefoot/wide toe box (Walmart + reviews agregadas)"
+      },
+      {
+        "insight": "objecao recorrente no nicho: 'nao e tao largo quanto anunciado' (expectativa vs realidade de largura do calcado) - risco direto pro claim 'wide toe box' da Grace & Ease",
+        "fonte": "reviews de produtos similares (L-RUN, marcas genericas de calcado barefoot)"
+      },
+      {
+        "insight": "calcados finos demais sao criticados por falta de protecao termica em climas frios - risco se a Grace & Ease usar o mesmo material leve de verao o ano todo",
+        "fonte": "reviews agregadas de calcados zero-drop"
+      },
+      {
+        "insight": "dominios com prefixo 'Grace-' (Graceandjax.com, grace-and-liv.com, grace-shop.com, gracesusu.com) aparecem repetidamente em sites de checagem de golpe (ScamAdviser/Scam Detector) com notas de confianca baixissimas e reclamacoes de nao-entrega/produto errado - sugere um PADRAO/TEMPLATE de nome de loja reaproveitado por operadores de dropshipping no nicho de moda/conforto feminino, do qual graceease.com parece fazer parte (mesma convencao de nome, mesmo publico-alvo)",
+        "fonte": "WebSearch em gridinsoft.com, scamadviser.com, scam-detector.com"
+      },
+      {
+        "insight": "nao foi possivel encontrar discussao especifica no Reddit sobre 'zero foot pain shoes' (termo de marca, nao de nicho generico) nem sobre graceease.com diretamente - loja recente demais pra ter pegada digital de reclamacao ainda",
+        "fonte": "WebSearch (sem resultados diretos)"
+      }
+    ]
+  },
+  "dados_nao_obtidos": [
+    "Meta Pixel ID numerico exato (Shopify carrega via Web Pixels sandbox, invisivel a curl estatico)",
+    "Endereco fisico / CNPJ-EIN da empresa (nao divulgado em nenhuma pagina institucional)",
+    "Print do carrinho com item (falha no script de automacao - 'carrinho: nao capturado')",
+    "Bumps/upsell de carrinho (dependia do print acima)",
+    "WHOIS formal do registrador (usado Wayback CDX como proxy de idade do dominio, nao WHOIS direto)",
+    "Amostra completa dos 258 anuncios (ferramenta MCP limitada a 50 resultados por chamada, sem paginacao) - portanto 'oldest ad' exato entre os 258 nao foi isolado, apenas o mais antigo dos 50 mais recentes",
+    "Reviews organicas especificas do produto/loja (Reddit/foruns) - loja nova demais pra ter pegada de reclamacao real"
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "loja": "Coastavelle",
+  "dominio": "coastavelle.com",
+  "page_id_meta": "1315308691670234",
+  "data_coleta": "2026-08-04",
+  "contaminacao_amostra": true,
+  "pct_catalogo_sandalia": "3.8%",
+  "observacao_contaminacao": "Catalogo geral (products.json, 53 produtos): 49 vestidos de coquetel/formatura/festa (92.5%), 2 calcados (3.8%: 1 sandalia fisherman + 1 sapato ortopedico), 2 itens aleatorios de casa/decoracao (bubble machine, arvore de ovos de Pascoa) sem nenhuma relacao com moda. E claramente uma loja generalista de dropshipping chines com catalogo importado em massa. PORE M: toda a midia paga historica (494 anuncios no Meta Ads Library, ad_active_status=ALL) e 100% concentrada na sandalia fisherman - busca por 'dress' e por 'orthopedic' (o outro produto de calcado) retornou zero anuncios. Ou seja, o catalogo esta contaminado mas o investimento em trafego pago nunca foi.",
+
+  "bloco_1_identificacao": {
+    "http_headers": {
+      "server": "cloudflare",
+      "powered_by": "Shopify",
+      "shopify_complexity_score": 2750,
+      "shopify_complexity_score_v2": 275,
+      "content_language_default": "en-TW",
+      "localization_cookie_default": "TW",
+      "theme_id": "188909617446"
+    },
+    "wayback_machine": "Sem nenhum snapshot (cdx retornou [] para coastavelle.com e www.coastavelle.com) - dominio nunca foi rastreado pelo Wayback, consistente com loja muito nova",
+    "primeiro_produto_criado_em": "2026-05-25T03:53:09-04:00",
+    "produto_mais_recente_criado_em": "2026-07-23T06:29:50-04:00 (a sandalia fisherman, unico produto de calcado 'novo' - o resto do catalogo de vestidos e todo do mesmo dia 25/05)",
+    "idade_estimada_loja": "~10 semanas (desde 25/05/2026 ate a data da coleta)",
+    "nome_marca_exibido": "Coasta Velle (site) / Coastavelle (dominio, sem espaco)",
+    "marca_no_schema_org_produto": "Morgansc (nome de marca generico usado no JSON-LD do produto, sem nenhuma relacao com Skechers)",
+    "contato": {
+      "email_encontrado": "elenastrosinmau@outlook.com",
+      "tipo_email": "Outlook pessoal, nao corporativo",
+      "empresa_llc_encontrada": null,
+      "endereco_fisico_encontrado": null,
+      "observacao": "Nenhuma razao social, LLC ou endereco fisico aparece em /pages/contact, /policies/terms-of-service ou /policies/refund-policy. Contato e so um e-mail pessoal - forte indicio de operacao informal/individual, nao empresa registrada"
+    },
+    "sinais_de_operador_chines": [
+      "Colecao unica do catalogo se chama '首頁' (= 'Home' em chines) no collections.json",
+      "URL do blog e '/blogs/最新消息' (= 'Latest News' em chines)",
+      "Cookie localization=TW e content-language: en-TW por padrao no primeiro acesso",
+      "Descricao do produto campeao (sandalia) tem artefatos de widget do Google Translate coladas no HTML ('译文：Product Showcase', classes tw-data-text/Y2IQFc, id=tw-target-text) - sinal de que o texto foi traduzido via ferramenta de tradutor do navegador a partir de fonte em chines"
+    ]
+  },
+
+  "bloco_2_midia_paga": {
+    "fonte": "mcp ads_library_search, page_id 1315308691670234",
+    "estimated_total_count_ALL": 494,
+    "estimated_total_count_ACTIVE": 119,
+    "obs_vs_numero_informado": "Usuario informou 111 ativos / 482 historico; API retornou 119 ativos / 494 historico no momento da coleta (04/08/2026) - diferenca pequena, provavelmente a campanha cresceu nas ultimas horas (ver achado abaixo)",
+    "achado_critico": "TODOS os 50 anuncios retornados na amostra (tanto com ad_active_status=ACTIVE quanto ALL) tem o mesmo titulo exato: '\ud83d\udd25SKECHERS Summer Best Seller\ud83d\udd25Women's Summer Fisherman Sandals'. E todos foram CRIADOS HOJE (04/08/2026), dentro de uma janela de 67 segundos (15:47:13 a 15:48:20 UTC), e comecaram a rodar entre 18:00 e 19:53 UTC do mesmo dia. Isso e um burst de duplicacao/escala de uma campanha nova, lancada nas ultimas horas, no dia exato da coleta - nao da pra ver o historico de criativos mais antigos porque a ferramenta nao pagina alem dos 50 mais recentes, e os 50 mais recentes ja sao 100% de hoje.",
+    "titulos_unicos_na_amostra": 1,
+    "fator_duplicacao": "50 IDs de anuncio distintos para 1 titulo/criativo unico so na amostra de 50; considerando o total de 119 ativos com o mesmo padrao, o fator de duplicacao efetivo e de ~119x sobre 1 conceito - tipico de Advantage+/catalogo dinamico clonando o mesmo produto em varios ad sets",
+    "janela_dias_visivel": "~1 dia (tudo criado e iniciado em 04/08/2026); impossivel calcular ads_por_dia real de uma janela maior por limite de paginacao da ferramenta (so retorna as 50 mais recentes, nao ha offset)",
+    "pct_amostra_calcado": "100% (50/50) dos anuncios ativos amostrados sao da sandalia fisherman; 0% mencionam vestido ou qualquer outro produto",
+    "busca_search_terms_dress": "0 resultados (page_id + search_terms='dress', ad_active_status=ALL) - a pagina NUNCA anunciou vestido, apesar do catalogo ser 92% vestido",
+    "busca_search_terms_orthopedic": "0 resultados - o segundo produto de calcado (Orthopedic Leather Shoes) tambem nunca recebeu anuncio proprio",
+    "conclusao_midia_paga": "100% do investimento em Meta Ads da pagina, historico e atual, esta e sempre esteve na sandalia fisherman. O catalogo de vestidos parece ser 'peso morto' de importacao em massa que nunca foi testado em trafego pago.",
+    "criativos_maior_longevidade_na_amostra": [
+      {"ad_id": "1043638535286920", "ad_delivery_start_time": "2026-08-04T18:00:04Z", "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1043638535286920", "titulo": "SKECHERS Summer Best Seller - Women's Summer Fisherman Sandals"},
+      {"ad_id": "1743527676838001", "ad_delivery_start_time": "2026-08-04T18:14:09Z", "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1743527676838001", "titulo": "SKECHERS Summer Best Seller - Women's Summer Fisherman Sandals"},
+      {"ad_id": "845758048490951", "ad_delivery_start_time": "2026-08-04T18:16:20Z", "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=845758048490951", "titulo": "SKECHERS Summer Best Seller - Women's Summer Fisherman Sandals"},
+      {"ad_id": "1359920499662341", "ad_delivery_start_time": "2026-08-04T18:16:46Z", "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1359920499662341", "titulo": "SKECHERS Summer Best Seller - Women's Summer Fisherman Sandals"},
+      {"ad_id": "1664543537972075", "ad_delivery_start_time": "2026-08-04T18:17:11Z", "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1664543537972075", "titulo": "SKECHERS Summer Best Seller - Women's Summer Fisherman Sandals"}
+    ],
+    "angulo_hook_decodificado": "Nome do produto no anuncio usa 'SKECHERS' (marca real, sem relacao com o produto vendido) + 'Summer Best Seller' (prova social falsa/generica) + 'Fisherman Sandals' (categoria de produto). E brand-jacking: a pagina usa o reconhecimento da marca Skechers para ganhar cliques, mas o produto real entregue e de uma 'marca' generica sem registro ('Morgansc' no schema.org), fabricado por qualquer fornecedor de dropship. O texto primario do criativo (hook/copy) nao pode ser lido: WebFetch no ad_snapshot_url falhou (socket hang up, pagina exige renderizacao JS/login do Facebook)."
+  },
+
+  "bloco_4_catalogo": {
+    "total_produtos": 53,
+    "total_produtos_calcado": 2,
+    "produtos_calcado": [
+      {
+        "titulo": "\ud83d\udc9d 50% OFF Today Only! \u2b50 Slip-ins Summits Crochet Knit Sandals",
+        "handle": "\ud83d\udc9d-50-off-today-only-\u2b50-slip-ins-summits-crochet-knit-sandals",
+        "criado_em": "2026-07-23T06:29:50-04:00",
+        "preco": 29.98,
+        "compare_at_price": 59.98,
+        "desconto_ancorado": "50%",
+        "variantes": "300 (5 cores x 20 numeracoes x 3 larguras Standard/Wide/Extra Wide)",
+        "categoria_schema": "Sandals",
+        "marca_schema": "Morgansc",
+        "e_o_produto_do_anuncio_skechers": true
+      },
+      {
+        "titulo": "Stylish Orthopedic Leather Shoes - All-Day Comfort for Women",
+        "handle": "stylish-orthopedic-leather-shoes-all-day-comfort-for-women",
+        "criado_em": "2026-06-10T02:24:04-04:00",
+        "preco": 14.98,
+        "compare_at_price": null,
+        "variantes": "56 (4 cores x 14 numeracoes)",
+        "nunca_recebeu_anuncio": true
+      }
+    ],
+    "preco_calcado_min": 14.98,
+    "preco_calcado_max": 29.98,
+    "preco_calcado_mediana_por_sku": 22.48,
+    "colecoes": {
+      "total": 1,
+      "detalhe": "So existe a colecao 'frontpage' (titulo '首頁' = Home em chines), com apenas 1 produto associado (um vestido). Nao existe colecao 'best-sellers' nem organizacao de catalogo por categoria - o catalogo esta essencialmente desorganizado/sem curadoria."
+    },
+    "endpoint_best_sellers": "https://coastavelle.com/collections/best-sellers/products.json retornou vazio ({\"products\":[]}) - colecao nao existe"
+  },
+
+  "bloco_5_oferta": {
+    "fonte": "WebFetch/curl na PDP da sandalia (produto campeao de calcado, unico anunciado)",
+    "headline_titulo_produto": "\ud83d\udc9d 50% OFF Today Only! \u2b50 Slip-ins Summits Crochet Knit Sandals",
+    "preco": "US$ 29.98",
+    "ancoragem_preco": "compare_at US$ 59.98 (corte de 50%, mas o desconto esta cravado no titulo do produto, nao e uma promocao real/temporaria - 'Today Only' e falso, o preco e permanente)",
+    "promessas_bullets": [
+      "Fast Dispatch - Orders ship within 24 hours after payment",
+      "30-Day Money-Back Guarantee - hassle-free returns and full refund",
+      "Dedicated Customer Support - 24/7"
+    ],
+    "copy_institucional": "'Why You'll Love Shopping With Us' + 'Why Customers Choose Us' com bullets genericos de fabrica direta, sem preco premium, sem markup - linguagem tipica de template de dropshipping, nao especifica do produto",
+    "bundles_bogo": "Nao encontrado no body_html da PDP (pode existir via app de upsell renderizado em JS, nao capturado)",
+    "frete_gratis_a_partir_de": "Nao encontrado (nao aparece texto 'free shipping' na PDP)",
+    "garantia": "30 dias money-back",
+    "prazo_envio": "Despacho em 24h apos pagamento; prazo de entrega ate o cliente nao especificado no texto coletado",
+    "parcelamento_bnpl": "Apenas Shop Pay (nativo Shopify) detectado no HTML; sem Klarna/Afterpay/Sezzle/Affirm",
+    "urgencia": "Titulo do produto simula urgencia ('Today Only') de forma permanente/estatica, sem contador regressivo visivel no HTML estatico"
+  },
+
+  "bloco_6_prova_social": {
+    "fonte": "JSON-LD (schema.org/Product e ProductGroup) na PDP da sandalia",
+    "aggregateRating_encontrado": false,
+    "reviewCount_encontrado": false,
+    "app_de_reviews_detectado": "Nenhum (judge.me, loox, yotpo, okendo, stamped, reviews.io, ali reviews - todos ausentes no HTML)",
+    "conclusao": "Zero prova social visivel na PDP - nem estrelas, nem contagem de avaliacoes, nem selo de review app. Pedidos estimados: nao calculavel, sem rating/reviewCount para estimar"
+  },
+
+  "bloco_7_funil": {
+    "sitemap_estrutura": {
+      "produtos": "sitemap_products_1.xml",
+      "paginas": ["pages/contact", "pages/data-sharing-opt-out"],
+      "colecoes": ["collections/frontpage"],
+      "blog": "blogs/最新消息 (= 'Latest News', nome padrao do tema em chines, sem evidencia de posts de conteudo)"
+    },
+    "advertorial_ou_quiz": "Nenhum encontrado - nao ha pagina de advertorial nem quiz no sitemap. Modelo e anuncio -> direto para PDP/coleção",
+    "google_ads_transparency": "NAO ANUNCIA no Google (contador = 0, confirmado via script gads-transparency.js)"
+  },
+
+  "bloco_8_tech_stack": {
+    "hosting_cdn": "Shopify + Cloudflare, servido de gcp-us-east1",
+    "pixel_manager": "Shopify Web Pixels Manager nativo (webPixelsConfigList com IDs internos '3047915814', 'shopify-app-pixel', 'shopify-custom-pixel') - o Meta Pixel real provavelmente esta configurado via este gerenciador sandboxed, cujo ID numerico do Facebook nao aparece no HTML estatico (carregado via JS isolado)",
+    "app_pixel_facebook_detectado_em_bloco_de_tema": "shopify://apps/parkour-facebook-pixel (referencia de app-block no tema, indicando uso de um app chamado/relacionado a 'Parkour' para pixel do Facebook)",
+    "meta_pixel_id_numerico": "Nao obtido (sandboxed, ver dados_nao_obtidos)",
+    "ga4_gtm_ids": "Nao encontrados no HTML estatico",
+    "klaviyo": false,
+    "reviews_app": "Nenhum detectado",
+    "bnpl": "Apenas Shop Pay nativo; sem Klarna/Afterpay/Sezzle/Affirm",
+    "outros": "Nenhuma menção a Hotjar, Clarity, Gorgias, TripleWhale, Vitals, Bold, Recharge no HTML estatico"
+  },
+
+  "bloco_9_social": {
+    "links_sociais_no_rodape_home": "Nenhum encontrado via grep no HTML da home (Instagram/Facebook/TikTok/Pinterest/Twitter ausentes)",
+    "observacao": "Loja nao expoe nenhuma rede social no rodape - consistente com operacao thin/recente focada 100% em trafego pago direto"
+  },
+
+  "bloco_10_visual": {
+    "origem_das_imagens_produto_campeao": "Imagens da sandalia sao geradas por IA: nomes de arquivo no CDN da Shopify seguem o padrao 'ChatGPT_Image_2026_7_22...' e 'ChatGPT_Image_2026_7_23...' (11 imagens do produto), confirmando que as fotos foram criadas com ChatGPT/DALL-E e nao sao fotografia real de produto nem fotos oficiais da Skechers",
+    "implicacao": "Reforca a leitura de brand-jacking: a loja usa o nome 'SKECHERS' no anuncio para emprestar credibilidade, mas nem a marca (schema.org diz 'Morgansc') nem as imagens (geradas por IA) tem qualquer vinculo real com a Skechers oficial"
+  },
+
+  "bloco_12_voz_do_mercado": {
+    "fonte": "WebSearch",
+    "objecoes_desejos": [
+      "Conforto no dia a dia e bem avaliado em geral para sandalias fisherman, com elogios a caminhadas na cidade sem desconforto (Rothy's Fisherman Sandal citada como referencia de conforto e ajuste)",
+      "Reclamacao recorrente: calcanhar escorregando/deslizando dentro da sandalia mesmo com a tira no ajuste mais apertado",
+      "Reclamacao de numeracao: alguns modelos veem grandes (rodam maior que o esperado), outros correm pequenos - inconsistencia de tamanho e uma dor recorrente",
+      "Para o publico com pe largo/fasciite plantar, a demanda e especificamente por 'wide width' + arch support + solado acolchoado - varios concorrentes (Walmart) disputam esse angulo com avaliacoes baixas ou inexistentes (ex: um item com 2.9 de 7 avaliacoes), sinal de categoria ainda mal atendida",
+      "Modelos com suporte ortopedico/arco (orthopedic, plantar fasciitis relief) aparecem com forte demanda de busca mas prova social fraca nos concorrentes citados"
+    ],
+    "fontes_citadas": [
+      "https://rothys.com/products/womens-fisherman-sandal-black",
+      "https://themomedit.com/freda-salvador-fisherman-sandals-review/",
+      "https://www.barkingdogshoes.com/6-comfortable-fisherman-sandals-for-spring-2025/",
+      "https://www.walmart.com/ip/5629816435",
+      "https://www.walmart.com/ip/16492919425"
+    ]
+  },
+
+  "google_ads_transparency": {
+    "resultado": "coastavelle.com NAO ANUNCIA no Google Ads (contador = 0, confirmado)"
+  },
+
+  "prints": {
+    "pasta": "c:/Users/nican/OneDrive/Documentos/MENDES/Mendes OS/global-brand/Pesquisa Mentorados/Pesquisa Sandalias Femininas/paginas/prints/",
+    "arquivos": [
+      "coastavelle-home.jpg (home da loja, mostra o catalogo generalista de vestidos)",
+      "coastavelle-pdp.jpg (PDP da sandalia fisherman, produto campeao de calcado e unico anunciado)"
+    ],
+    "carrinho": "Nao capturado (falha silenciosa no script ao tentar adicionar item ao carrinho)"
+  },
+
+  "dados_nao_obtidos": [
+    "Texto primario (hook/primary text) dos criativos de anuncio: WebFetch no ad_snapshot_url falhou (socket hang up) - Facebook Ads Library exige renderizacao JS/possivel login",
+    "ID numerico exato do Meta Pixel: carregado via Shopify Web Pixels Manager sandboxed, nao aparece no HTML estatico",
+    "ID de GA4/GTM: nao encontrado no HTML estatico (pode estar via Pixels Manager tambem)",
+    "Razao social, LLC ou endereco fisico da empresa: nao publicado em nenhuma pagina de politica",
+    "Print do carrinho com item: falha silenciosa no script prints.js",
+    "Historico de criativos de anuncio mais antigos (antes de hoje 04/08/2026): a ferramenta ads_library_search nao pagina alem dos 50 resultados mais recentes, e os 50 mais recentes sao 100% de hoje - nao da pra ver o que rodava antes do burst de hoje",
+    "Free shipping threshold: nao encontrado no HTML estatico da PDP",
+    "Bundles/BOGO: nao encontrado no body_html, pode existir via app de upsell renderizado em JS"
+  ]
+}

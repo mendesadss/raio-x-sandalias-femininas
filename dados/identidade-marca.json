@@ -1,0 +1,167 @@
+{
+  "nome_marca": "Arcelle",
+  "justificativa_nome": "Arcelle carrega \"arc\" no começo (o arco do pé, o mecanismo central da oferta: suporte de arco real) mas termina em \"-elle\", sufixo leve e feminino que puxa o nome pra longe de qualquer coisa clínica ou ortopédica. É curto (7 letras), fácil de pronunciar em inglês, funciona limpo em domínio (arcelleshoes.com), embalagem e Instagram. A cadência é a mesma de marcas DTC premium de calçado feminino que o mercado americano já associa a conforto elegante (Margaux, Rothy's, Birdies) sem copiar nenhuma delas. Resume o posicionamento em uma palavra: suporte de verdade (arc) com leveza estética (elle).",
+  "verificacao_colisao": "Checado contra as 8 lojas/marcas desta pesquisa (Dritnow, Bijone, Elunvo, Grace & Ease, Coastavelle, Solesocietyhub, Calla, Morgansc) e contra os nomes de todas as pesquisas anteriores salvas em 'Pesquisa Mentorados' (Oswin Hyde, DiVinch, Nimbao, Orthora, Bronoir, Northend, HIKE, Voya, WideStep, Rosland, Peak, Project Cloud, Vogany, May Anthony, Tulas, Frankly Collective, VegaRing, MyLove, Getnamenecklace, Oriana, Lunavere, CAW, Jewelri, Unveiled, Storeedyta, Luxujewelry, Humbler, Anchora, Lunara, Melaniva, Neo Saints, Solenne, Vorik, Serena, TallBoy, Tuckaway, Valuan Time, Vyprro) — nenhuma colisão. Antes de chegar em 'Arcelle', testei e DESCARTEI por colisão real: 'Willowmere' (colide com a marca real Willow Shoes, calçado feminino), 'Featherwell' (colide com Feather Footwear, mesmo posicionamento de leveza/conforto), 'Solmira' (marca de moda ativa em solmirastore.com/solmirawear.com), 'Lucerna' (Calzados Lucerna, loja de sandálias na Argentina), 'Marabelle' (House of Marabelle vende calçado), 'Calyra' (nome de modelo usado por Vince Camuto e Aldo, mais uma loja calyra.co.uk) e 'Velura' (família de marcas de calçado de conforto/barefoot quase idênticas: Vellora, Velora, Veloura, Verlura — o MESMO ângulo 'wide toe box + alívio de dor' que estamos usando, risco alto de confusão). WebSearch de 'Arcelle shoes brand' e 'Arcelle trademark' não trouxe nenhuma marca de calçado ativa com esse nome; o vizinho fonético mais próximo é 'Arche', marca francesa de luxo fundada em 1960 (nome, grafia e som diferentes — 'arsh' vs 'ar-SEL' — sem risco real de confusão, mas registro aqui por transparência). Esta é uma checagem rápida de mercado via WebSearch, não uma busca formal de marca registrada: antes de protocolar o nome oficialmente, rodar o USPTO TESS (uspto.gov/trademarks) e checar disponibilidade de domínio/@ nas redes.",
+
+  "paleta": {
+    "bg": "#FBF6F1",
+    "bg2": "#F3E7DC",
+    "primary": "#C2694F",
+    "accent": "#E8927C",
+    "ink": "#3A2E28",
+    "good": "#6B8E5A",
+    "line": "#E4D5C7"
+  },
+  "_nota_paleta": "Terracota + nude + coral suave sobre creme quente. Propositalmente SEM nenhum azul (evita a leitura 'clínica/hospitalar' que o nicho de calçado ortopédico costuma ter); 'good' é um verde sálvia abafado, não um verde-sucesso saturado de dashboard, pra continuar dentro do clima quente/feminino da marca mesmo em selos de confiança.",
+
+  "fontes": {
+    "titulo": { "nome": "Cormorant Garamond", "handle": "cormorant_n5" },
+    "corpo": { "nome": "Inter", "handle": "inter_n4" }
+  },
+
+  "announcement": "Free US Shipping Over $40 · 30-Day Comfort Guarantee",
+
+  "colecoes": [
+    {
+      "handle": "comfort-sandals",
+      "titulo": "Comfort Sandals",
+      "descricao_html": "<p>The core of Arcelle: sandals built around real arch support and a wide, unpinched toe box — styled so nobody can tell they're doing your feet a favor.</p>"
+    },
+    {
+      "handle": "wedges-mules",
+      "titulo": "Wedges & Mules",
+      "descricao_html": "<p>Same comfort-first build, dressed up for the days you want a little lift or a slip-on you can step into without looking down.</p>"
+    }
+  ],
+
+  "produtos": [
+    {
+      "handle": "arch-ease-thong-sandal",
+      "titulo": "Arch Ease Thong Sandal",
+      "tipo": "Sandals",
+      "tags": ["Arch Support", "Everyday"],
+      "colecao": "comfort-sandals",
+      "preco": "39.90",
+      "de": "68.00",
+      "sku": "AR-01",
+      "descricao_html": "<p>A simple thong sandal with one job: get you through a full day on your feet without the ache. The footbed is built to cradle the natural arches of your foot instead of flattening them out, and the toe post sits soft against the skin instead of digging in.</p><ul><li>Contoured footbed with built-in arch support</li><li>Soft, cushioned toe post — no pinching between the toes</li><li>Lightweight, flexible outsole with non-slip tread</li><li>Wipes clean, holds up to everyday wear</li></ul><p>Looks like a regular strappy sandal. Feels like the ones your podiatrist would actually approve of, if you asked.</p>",
+      "seo_titulo": "Arch Ease Thong Sandal – Women's Arch Support Sandals | Arcelle",
+      "seo_descricao": "Everyday thong sandal with real arch support and a soft, no-pinch toe post. Comfort that doesn't look orthopedic. Free US shipping over $40.",
+      "pdp": {
+        "eyebrow": "Everyday Arch Support",
+        "lede": "The sandal you reach for on the days your feet do the most walking, soft strap, real arch support, nothing about it looks orthopedic.",
+        "proof": "\"Sufficient support for comfortable wear\" — the exact line shoppers reach for when an arch-support sandal actually works (PowerStep ArchWear Orthotic Sandals review, Amazon).",
+        "season": "Summer Comfort Sale, ends when the season does"
+      },
+      "link_fornecedor": "https://www.aliexpress.com/w/wholesale-womens-arch-support-flip-flops.html?SortType=total_tranpro_desc"
+    },
+    {
+      "handle": "cushion-strap-slide",
+      "titulo": "Cushion Strap Slide",
+      "tipo": "Sandals",
+      "tags": ["Slide", "Cushioned"],
+      "colecao": "comfort-sandals",
+      "preco": "36.90",
+      "de": "62.00",
+      "sku": "AR-02",
+      "descricao_html": "<p>The slip-on you keep by the door. One wide strap over a thick, cushioned footbed, so you can go from the driveway to the grocery store without ever bending down to buckle anything.</p><ul><li>Single wide strap, easy on and off</li><li>Thick cushioned footbed to soften every step on hard floors</li><li>Textured, non-slip outsole</li><li>True-to-size fit</li></ul><p>Not a shower slide. Not a house shoe. The one pair that quietly does both jobs well.</p>",
+      "seo_titulo": "Cushion Strap Slide – Women's Cushioned Slide Sandals | Arcelle",
+      "seo_descricao": "One-strap slide sandal with a thick cushioned footbed and non-slip sole. Easy on, easy off, comfortable all day. Free US shipping over $40.",
+      "pdp": {
+        "eyebrow": "Grab-and-Go Comfort",
+        "lede": "The pair by the door you never have to think about, slip it on and your feet stop being part of the decision.",
+        "proof": "",
+        "season": "Summer Comfort Sale, ends when the season does"
+      },
+      "link_fornecedor": "https://www.aliexpress.com/w/wholesale-womens-cushioned-slide-sandals.html?SortType=total_tranpro_desc"
+    },
+    {
+      "handle": "wide-fit-ankle-wrap-sandal",
+      "titulo": "Wide Fit Ankle Wrap Sandal",
+      "tipo": "Sandals",
+      "tags": ["Wide Fit", "Adjustable"],
+      "colecao": "comfort-sandals",
+      "preco": "42.90",
+      "de": "72.00",
+      "sku": "AR-03",
+      "descricao_html": "<p>Built for feet that have never quite fit the standard sandal: a wide toe box that doesn't squeeze, plus an adjustable ankle wrap so you can loosen it past a bunion or a wider instep instead of fighting a fixed strap all day.</p><ul><li>Wide, rounded toe box, room for the toes to sit flat</li><li>Adjustable ankle wrap strap, dial in your own fit</li><li>Cushioned insole with light arch support</li><li>Soft strap lining, no rubbing on the top of the foot</li></ul><p>We sized this one generously on purpose. If you've ever sized up just to survive a strap, this is the sandal that doesn't ask you to.</p>",
+      "seo_titulo": "Wide Fit Ankle Wrap Sandal – Adjustable Comfort Sandal | Arcelle",
+      "seo_descricao": "Wide toe box sandal with an adjustable ankle wrap and cushioned insole. Room to breathe, support where it counts. Free US shipping over $40.",
+      "pdp": {
+        "eyebrow": "For Wider, Wider-Than-Average Feet",
+        "lede": "Adjustable enough to loosen past a bunion or a wide instep, so the strap fits your foot instead of the other way around.",
+        "proof": "",
+        "season": "Summer Comfort Sale, ends when the season does"
+      },
+      "link_fornecedor": "https://www.aliexpress.com/w/wholesale-womens-wide-fit-ankle-strap-sandals.html?SortType=total_tranpro_desc"
+    },
+    {
+      "handle": "cork-wedge-sandal",
+      "titulo": "Cork Wedge Sandal",
+      "tipo": "Sandals",
+      "tags": ["Wedge", "Occasion"],
+      "colecao": "wedges-mules",
+      "preco": "44.90",
+      "de": "76.00",
+      "sku": "AR-04",
+      "descricao_html": "<p>Height without the trade-off. The cork wedge molds to your foot over time instead of staying stiff, and it absorbs impact the way a flat sandal never can, so you get the lift of a heel with the forgiveness of a flat.</p><ul><li>Cork wedge sole, shock-absorbing, shapes to your foot with wear</li><li>Adjustable buckle strap across the ankle</li><li>Padded footbed under the ball of the foot</li><li>Stable, wider wedge base, easier to walk in than a heel</li></ul><p>The sandal you can actually wear from lunch to standing through dinner.</p>",
+      "seo_titulo": "Cork Wedge Sandal – Women's Comfortable Wedge Sandals | Arcelle",
+      "seo_descricao": "Cork wedge sandal with a padded footbed and adjustable strap. Comfortable enough to wear all day, dressy enough for going out. Free US shipping over $40.",
+      "pdp": {
+        "eyebrow": "Dressed-Up, Still Comfortable",
+        "lede": "Enough lift to feel dressed up, enough cushion that your feet don't file a complaint by 6pm.",
+        "proof": "\"Comfortable to walk in despite the high heel because of the wedge design\" — Amazon Essentials Wedge Sandals review, 4.1 stars.",
+        "season": "New Season Introductory Price"
+      },
+      "link_fornecedor": "https://www.aliexpress.com/w/wholesale-womens-cork-wedge-sandals.html?SortType=total_tranpro_desc"
+    },
+    {
+      "handle": "woven-slip-on-mule",
+      "titulo": "Woven Slip-On Mule",
+      "tipo": "Mules",
+      "tags": ["Mule", "Slip-On"],
+      "colecao": "wedges-mules",
+      "preco": "38.90",
+      "de": "65.00",
+      "sku": "AR-05",
+      "descricao_html": "<p>A backless mule with a woven upper, cushioned footbed, and a low block heel that keeps it stable enough for a full day of errands, not just a photo.</p><ul><li>Woven upper, breathable, flexes with your foot</li><li>Cushioned insole under the ball of the foot</li><li>Low, stable block heel, easy to walk in</li><li>Snug enough at the heel to stay on without a strap</li></ul><p>Step in, go. No buckle, no strap, no bending down.</p>",
+      "seo_titulo": "Woven Slip-On Mule – Women's Comfortable Mule Sandals | Arcelle",
+      "seo_descricao": "Woven slip-on mule with a cushioned footbed and stable low heel. No strap, no buckle, just step in and go. Free US shipping over $40.",
+      "pdp": {
+        "eyebrow": "No Strap, No Buckle",
+        "lede": "The pair you can step into on your way out the door and still look like you planned the outfit.",
+        "proof": "",
+        "season": "New Season Introductory Price"
+      },
+      "link_fornecedor": "https://www.aliexpress.com/w/wholesale-womens-woven-mule-slip-on-flat.html?SortType=total_tranpro_desc"
+    }
+  ],
+
+  "_nota_pdp_proof": "3 dos 5 produtos ficaram com pdp.proof vazio (\"\") de propósito: a Voz do Mercado coletada nos coleta-*.json desta pesquisa trouxe citações reais aplicáveis a sandália de suporte de arco (produto 1) e a wedge de cortiça (produto 4), mas nenhuma citação literal específica sobre slide, sandália de tira ajustável larga ou mule vazada — só insights resumidos, não frases citáveis. Preencher esses 3 com uma passada por /copywriting ou nova pesquisa de review antes do lançamento, em vez de inventar aspas.",
+
+  "addons": [
+    {
+      "handle": "extra-cushion-insoles",
+      "titulo": "Extra Cushion Insole Pair",
+      "preco": "12.90",
+      "de": "19.90",
+      "sku": "AR-INS"
+    },
+    {
+      "handle": "sole-protector-kit",
+      "titulo": "Sole Protector Kit (Adhesive Traction Pads)",
+      "preco": "9.90",
+      "de": "14.90",
+      "sku": "AR-PRO"
+    },
+    {
+      "handle": "suede-fabric-protector-spray",
+      "titulo": "Suede & Fabric Protector Spray",
+      "preco": "14.90",
+      "de": "19.90",
+      "sku": "AR-SPR"
+    }
+  ],
+
+  "bump_pdp": { "handle": "extra-cushion-insoles" }
+}
